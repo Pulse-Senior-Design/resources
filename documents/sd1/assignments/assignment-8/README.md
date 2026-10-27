@@ -1,7 +1,6 @@
 # Assignment 8
 
 [Assignment_8_Plan.pdf](Assignment_8_Plan.pdf) contains the full submission package.
-Each team member submits the same complete PDF.
 
 The PDF contains these parts in order:
 
@@ -21,11 +20,3 @@ The total planned capacity is 672 team hours.
 - [Tasklist.md](../../../../Tasklist.md) contains the task list at the repository root.
 - [Planning](../../../../Planning/README.md) contains the editable data, generated Markdown, and build script.
 - [Review and sources](../../../../Planning/Review_and_Sources.md) records the review findings and task checks.
-- [assignment-8.md](assignment-8.md) preserves the supplied assignment text.
-
-## Before submission
-
-Check the proposed estimates and dates with the team.
-Check the Week 1 calendar for the report deadline and any other graded work.
-The current Week 14 report date and spring handoff date remain provisional.
-The plan does not claim team approval or a Canvas submission.

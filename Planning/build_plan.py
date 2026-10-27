@@ -1,13 +1,10 @@
 #!/usr/bin/env python3
-"""Build and check the Assignment 8 sources and PDF. Requires reportlab and pypdf."""
+"""Build the plan with Pandoc default styles. Requires pandoc, pdflatex, and pypdf."""
 import json
 from datetime import date
-from html import escape
 from pathlib import Path
 
-from reportlab.lib import colors
-from reportlab.lib.styles import ParagraphStyle
-from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, PageBreak, Table, TableStyle, KeepTogether
+import subprocess
 from pypdf import PdfReader
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -33,9 +30,10 @@ def tasklist():
     return '\n\n'.join(f"{t['id']}. {statement(t)}" for t in TASKS)
 
 
-def table(headers, rows):
-    return '\n'.join(['| ' + ' | '.join(headers) + ' |', '| ' + ' | '.join(['---'] * len(headers)) + ' |'] +
-                     ['| ' + ' | '.join(str(c).replace('\n', '<br>') for c in row) + ' |' for row in rows])
+def table(headers, rows, widths=None):
+    separators = ['-' * n for n in widths] if widths else ['---'] * len(headers)
+    return '\n'.join(['| ' + ' | '.join(headers) + ' |', '| ' + ' | '.join(separators) + ' |'] +
+                     ['| ' + ' | '.join(str(c).replace('\n', ' ') for c in row) + ' |' for row in rows])
 
 
 def timeline_rows():
@@ -106,143 +104,45 @@ def markdown():
                     '\n\n'.join(DATA['basis']))
     sections.append('## 1. Task List (Assignment #5)\n\n' + tasklist())
     sections.append('## 2. Milestones List (Assignment #6)\n\n' + DATA['milestone_note'] + '\n\n' +
-                    table(['ID', 'Date', 'Outcome and status', 'Demonstration and check', 'Verifier', 'Dependencies'],
-                          [[m['id'], m['date'], m['name'] + ' - ' + m['status'], m['check'], m['verifier'], ', '.join(m['dependencies']) or '-'] for m in MILESTONES]))
+                    '\n\n'.join(f"### {m['id']} | {m['date']} | {m['name']}\n\n"
+                    f"**Status:** {m['status']}.\n\n{m['check']}\n\n"
+                    f"**Verifier:** {m['verifier']}. **Dependencies:** {', '.join(m['dependencies']) or 'none'}."
+                    for m in MILESTONES))
     sections.append('## 3. Table 1: Timeline (Assignment #6)\n\n' + '\n\n'.join(DATA['schedule_notes']) + '\n\n' +
-                    table(['Task', 'Statement', 'Owner', 'Start', 'Base finish', '20% reserve window', 'Completion', 'Dependencies', 'Base + reserve'], timeline_rows()) +
-                    '\n\n### Milestone rows\n\n' + table(['ID', 'Milestone', 'Completion', 'Dependencies'],
-                    [[m['id'], m['name'], m['date'], ', '.join(m['dependencies']) or '-'] for m in MILESTONES]) +
-                    '\n\n### Protected blocks and calendar limits\n\n' +
-                    table(['ID', 'Start', 'End', 'Type', 'Purpose and linked risk'], [[b['id'], b['start'], b['end'], b['kind'], b['purpose']] for b in BLOCKS]) +
+                    table(['Task and statement', 'Owner', 'Start', 'Finish', 'Depends'],
+                    [[t['id'] + (' *' if t['critical'] else '') + '. ' + t['statement'], t['owner'], t['start'], t['end'],
+                      ', '.join(t['dependencies']) or 'A8'] for t in TASKS], [40, 16, 16, 16, 12]) +
+                    '\n\n### Table 1: Task reserve details\n\n' +
+                    table(['Task', 'Base finish', '20% reserve window', 'Base + reserve'],
+                    [[t['id'], t['base_end'], t['buffer_start'] + ' to ' + t['end'],
+                    f"{expected(t):g} + {expected(t)*.2:g} h"] for t in TASKS], [10, 22, 48, 20]) +
+                    '\n\n### Table 1: Milestone rows\n\n' + table(['ID', 'Milestone', 'Completion', 'Depends'],
+                    [[m['id'], m['name'], m['date'], ', '.join(m['dependencies']) or '-'] for m in MILESTONES], [10, 50, 20, 20]) +
+                    '\n\n### Table 1: Protected blocks and calendar limits\n\n' +
+                    table(['ID', 'Dates and purpose'], [[b['id'], b['start'] + ' to ' + b['end'] + '. ' + b['kind'] + '. ' + b['purpose']] for b in BLOCKS], [10, 90]) +
                     '\n\n### Critical path\n\n' + DATA['critical_path'])
     sections.append('## 4. Table 2: Effort Matrix (Assignment #6)\n\n' + '\n\n'.join(DATA['effort_notes']) + '\n\n' +
-                    table(['Task', 'Statement'] + MEMBERS + ['Total hours'], effort_rows()) +
+                    'Task IDs refer to the exact statements in the Task List and Table 1.\n\n' +
+                    table(['Task'] + MEMBERS + ['Total h'],
+                    [[r[0]] + r[2:] for r in effort_rows()], [12, 23, 23, 24, 18]) +
                     '\n\n### Estimate inputs\n\nO = optimistic; M = most likely; P = pessimistic. Each value gives total team hours.\n\n' +
-                    table(['Task', 'O', 'M', 'P', 'Expected hours', '20% reserve', 'Planned hours'],
-                    [[t['id'], *t['estimate'], f'{expected(t):g}', f'{expected(t)*.2:g}', f'{expected(t)*1.2:g}'] for t in TASKS]) +
+                    table(['Task', 'O', 'M', 'P', 'Expected h', 'Reserve h', 'Planned h'],
+                    [[t['id'], *t['estimate'], f'{expected(t):g}', f'{expected(t)*.2:g}', f'{expected(t)*1.2:g}'] for t in TASKS], [12, 9, 9, 9, 21, 20, 20]) +
                     '\n\n### Workload control\n\n' + '\n\n'.join(DATA['workload']))
     sections.append('## 5. Work breakdown structure\n\n' + '\n\n'.join(
                     f"### {p['id']}. {p['name']}\n\n" + '\n'.join(
                     f"- {i}. {statement(next(t for t in TASKS if t['id'] == i))}" for i in p['tasks']) for p in DATA['phases']))
     sections.append('## 6. Risk register\n\n' + DATA['risk_note'] + '\n\n' +
-                    table(['ID / category', 'Risk', 'Likelihood / impact', 'Strategy', 'Mitigation', 'Owner', 'Trigger', 'Timeline response'],
-                    [[r['id'] + ' / ' + r['category'], r['risk'], r['likelihood'] + ' / ' + r['impact'], r['strategy'], r['mitigation'], r['owner'], r['trigger'], r['response']] for r in DATA['risks']]))
+                    '\n\n'.join(f"### {r['id']} | {r['category']} | {r['risk']}\n\n"
+                    f"**Likelihood:** {r['likelihood']}. **Impact:** {r['impact']}. **Strategy:** {r['strategy']}.\n\n"
+                    f"**Mitigation:** {r['mitigation']}\n\n**Owner:** {r['owner']}.\n\n"
+                    f"**Trigger:** {r['trigger']}\n\n**Timeline response:** {r['response']}" for r in DATA['risks']))
     return '\n\n'.join(sections) + '\n'
 
 
-INK = colors.HexColor('#152D40')
-TEAL = colors.HexColor('#087E8B')
-PALE = colors.HexColor('#EDF4F6')
-STYLES = {
-    'title': ParagraphStyle('title', fontName='Helvetica-Bold', fontSize=26, leading=30, textColor=INK, spaceAfter=14),
-    'h1': ParagraphStyle('h1', fontName='Helvetica-Bold', fontSize=18, leading=22, textColor=INK, spaceAfter=12),
-    'h2': ParagraphStyle('h2', fontName='Helvetica-Bold', fontSize=12, leading=15, textColor=TEAL, spaceBefore=9, spaceAfter=7),
-    'body': ParagraphStyle('body', fontName='Helvetica', fontSize=10.5, leading=14.5, textColor=INK, spaceAfter=8),
-    'small': ParagraphStyle('small', fontName='Helvetica', fontSize=8.8, leading=12, textColor=INK, spaceAfter=6),
-    'cell': ParagraphStyle('cell', fontName='Helvetica', fontSize=8, leading=10.7, textColor=INK),
-    'head': ParagraphStyle('head', fontName='Helvetica-Bold', fontSize=8, leading=10.5, textColor=colors.white),
-}
-
-
-def para(s, style='body'):
-    return Paragraph(escape(str(s)).replace('\n', '<br/>'), STYLES[style])
-
-
-def pdf_table(headers, rows, widths):
-    data = [[para(c, 'head') for c in headers]] + [[para(c, 'cell') for c in row] for row in rows]
-    t = Table(data, colWidths=widths, repeatRows=1, hAlign='LEFT')
-    t.setStyle(TableStyle([
-        ('BACKGROUND', (0, 0), (-1, 0), INK), ('VALIGN', (0, 0), (-1, -1), 'TOP'),
-        ('ROWBACKGROUNDS', (0, 1), (-1, -1), [colors.white, PALE]),
-        ('LEFTPADDING', (0, 0), (-1, -1), 7), ('RIGHTPADDING', (0, 0), (-1, -1), 7),
-        ('TOPPADDING', (0, 0), (-1, -1), 4), ('BOTTOMPADDING', (0, 0), (-1, -1), 4),
-        ('LINEBELOW', (0, 0), (-1, 0), .6, TEAL),
-    ]))
-    return t
-
-
 def render_pdf():
-    story = []
-    def heading(s): story.append(para(s, 'h1'))
-    def body(s): story.append(para(s))
-    def newpage(s): story.append(PageBreak()); heading(s)
-    story.append(para('PULSE', 'title'))
-    heading('Assignment 8')
-    body('Task List, Milestones, Timeline, and Effort Matrix')
-    story.append(Spacer(1, 12))
-    body('Team: ' + ', '.join(MEMBERS) + '.')
-    body('Advisor: Jeffrey Gundler')
-    body('Plan date: October 27, 2026')
-    body('Due: October 28, 2026, 11:59 p.m. | America/New_York')
-    for s in DATA['basis']: body(s)
-    story.append(Spacer(1, 8))
-    story.append(pdf_table(['Tasks', 'Primary tasks per member', 'Task hours', 'Hours per member'], [['21', '7', '594', '198']], [130]*4))
-    body('Contents: 1. Task List; 2. Milestones List; 3. Table 1, Timeline; 4. Table 2, Effort Matrix; 5. Work breakdown structure; 6. Risk register.')
-    newpage('1. Task List (Assignment #5)')
-    body('C1-C6 retain the exact D0-D2 module names. Each task has one primary owner.')
-    for t in TASKS:
-        story.append(para(f"{t['id']}. {statement(t)}", 'body'))
-    newpage('2. Milestones List (Assignment #6)')
-    body(DATA['milestone_note'])
-    for label, subset in [('Completed course work', [m for m in MILESTONES if m['status'].startswith('Complete')]),
-                          ('Remaining course work and fall gates', [m for m in MILESTONES if not m['status'].startswith('Complete') and m['date'] < '2027']),
-                          ('Implementation semester gates', [m for m in MILESTONES if m['date'] >= '2027'])]:
-        if label != 'Completed course work': newpage('2. Milestones List | continued')
-        story.append(para(label, 'h2'))
-        for m in subset:
-            story.append(KeepTogether([para(f"{m['id']} | {m['date']} | {m['name']}", 'h2'),
-                 para('Status: ' + m['status'] + '. ' + m['check']),
-                 para('Verifier: ' + m['verifier'] + '. Dependencies: ' + (', '.join(m['dependencies']) or 'none') + '.', 'small')]))
-    newpage('3. Table 1: Timeline (Assignment #6)')
-    for s in DATA['schedule_notes']: story.append(para(s, 'small'))
-    for label, subset in [('Fall work', TASKS[:9]), ('Board work', TASKS[9:18]), ('Acceptance and release', TASKS[18:])]:
-        if label != 'Fall work': newpage('3. Table 1 | ' + label)
-        story.append(para(label, 'h2'))
-        rows = [[t['id'] + (' *' if t['critical'] else '') + '\n' + t['owner'], t['statement'],
-                 t['start'] + '\nBase: ' + t['base_end'], t['buffer_start'] + '\nto ' + t['end'],
-                 t['end'] + '\n' + ', '.join(t['dependencies']), f'{expected(t):g} + {expected(t)*.2:g} h'] for t in subset]
-        story.append(pdf_table(['Task / owner', 'Statement', 'Start / base finish', '20% reserve', 'Completion / deps', 'Base + reserve'], rows, [82, 157, 76, 73, 78, 54]))
-        if label == 'Acceptance and release':
-            story.append(para('Critical path', 'h2')); body(DATA['critical_path'])
-    newpage('3. Table 1 | Milestone rows')
-    story.append(pdf_table(['ID', 'Milestone', 'Completion', 'Dependencies'],
-                [[m['id'], m['name'], m['date'], ', '.join(m['dependencies']) or '-'] for m in MILESTONES], [40, 260, 85, 135]))
-    newpage('3. Table 1 | Protected blocks')
-    body('The team uses these blocks for checks and repairs. The team adds no new feature work during a protected block.')
-    story.append(pdf_table(['ID / type', 'Start', 'End', 'Purpose and linked risk'],
-                 [[b['id'] + '\n' + b['kind'], b['start'], b['end'], b['purpose']] for b in BLOCKS], [73, 76, 76, 295]))
-    newpage('4. Table 2: Effort Matrix (Assignment #6)')
-    for s in DATA['effort_notes']: body(s)
-    story.append(pdf_table(['Task', 'Statement', 'Jacob Cohen', 'Sujal Choukse', 'Yatharth Bajaj', 'Total h'], effort_rows(), [42, 230, 62, 62, 68, 56]))
-    story.append(para('Workload control', 'h2'))
-    for s in DATA['workload']: story.append(para(s, 'small'))
-    newpage('4. Table 2 | Estimates and workload')
-    body('O = optimistic; M = most likely; P = pessimistic. Each estimate gives total team hours, before the 20% reserve.')
-    story.append(pdf_table(['Task', 'O', 'M', 'P', 'Expected h', 'Reserve h', 'Planned h'],
-                 [[t['id'], *t['estimate'], f'{expected(t):g}', f'{expected(t)*.2:g}', f'{expected(t)*1.2:g}'] for t in TASKS], [48, 50, 50, 50, 110, 106, 106]))
-    newpage('5. Work breakdown structure')
-    for phase in DATA['phases']:
-        story.append(para(phase['id'] + '. ' + phase['name'], 'h2'))
-        for i in phase['tasks']:
-            t = next(t for t in TASKS if t['id'] == i)
-            story.append(para(i + '. ' + statement(t), 'small'))
-    newpage('6. Risk register')
-    body(DATA['risk_note'])
-    for i, r in enumerate(DATA['risks']):
-        story.append(KeepTogether([para(r['id'] + ' | ' + r['category'] + ' | ' + r['risk'], 'h2'),
-            para('Likelihood: ' + r['likelihood'] + '. Impact: ' + r['impact'] + '. Strategy: ' + r['strategy'] + '.', 'small'),
-            para('Mitigation: ' + r['mitigation'], 'small'),
-            para('Owner: ' + r['owner'] + '. Trigger: ' + r['trigger'], 'small'),
-            para('Timeline response: ' + r['response'], 'small')]))
     path = OUT / 'Assignment_8_Plan.pdf'
-    def footer(c, doc):
-        c.setFillColor(INK); c.setFont('Helvetica', 8)
-        c.drawString(46, 29, 'Pulse | Assignment 8 | 2026-10-27')
-        c.drawRightString(566, 29, str(doc.page))
-    doc = SimpleDocTemplate(str(path), pagesize=(612, 792), leftMargin=46, rightMargin=46,
-                            topMargin=42, bottomMargin=47, title='Pulse - Assignment 8',
-                            author=', '.join(MEMBERS), subject='Task List, Milestones, Timeline, and Effort Matrix')
-    doc.build(story, onFirstPage=footer, onLaterPages=footer)
+    subprocess.run(['pandoc', str(HERE / 'Assignment_8_Plan.md'), '-o', str(path)], check=True)
     reader = PdfReader(path)
     text = '\n'.join(p.extract_text() for p in reader.pages)
     assert all(t['id'] in text for t in TASKS)

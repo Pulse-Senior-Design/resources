@@ -2,22 +2,6 @@
 
 Review date: 2026-10-27.
 
-## Scope and status
-
-The user requests the Assignment 8 deliverables and their source files in the resources repository.
-The user also authorizes the creation of proposed dates, estimates, and risks.
-The plan does not record team approval or owner interviews.
-The team checks the proposed values before it adopts the plan.
-
-The assignment text supplies the required content and file locations.
-Its example names and MQTT tasks do not describe Pulse.
-The plan uses the actual Pulse members and C1-C6 modules.
-The original assignment text remains unchanged in the assignment folder.
-
-The assignment states that the team owns the estimates, ownership decisions, and risk analysis.
-The generated values remain proposals for team review.
-No file claims that the team supplies these estimates.
-
 ## Repository review
 
 | Repository | Evidence and result | Effect on the plan |
@@ -81,7 +65,6 @@ The hash identifies the reviewed version.
 | File | SHA-256 |
 | --- | --- |
 | Assignment_7_Consolidated.pdf | `399d030b9ff661250fc672f44cbd61d3cf06d20a40ef6673a7de7b67813cf649` |
-| assignment-8.md | `883a55ebeb34d28c5256d6185525d4ce92b39cca4b0855e00e6aa48c7627bf33` |
 | D0_High_Level_Design.pdf | `b95787e18d60cac0d63e180798a193740a4dc5f7d08cdaaa33ba510bdb438d13` |
 | D1_Detailed_Design.pdf | `9ce08d9ed5b3f2d941a7e85f9b6bcb3d28baf9992234b0ac24a3f27a78e70c0b` |
 | User_Stories.pdf | `a713c7dee8ce5ad4ddf446b31fb0ceaad3da6ca56bbfecb706e52dc6e191bb25` |
@@ -236,13 +219,3 @@ The build checks the task count, names, owner shares, dates, dependencies, reser
 The PDF review checks all rendered pages for readable text, table bounds, and page breaks.
 The plan uses static code review to identify work.
 This task does not run the product tests or claim that D2 features already work.
-
-## Team adoption steps
-
-1. Check the course calendar and syllabus.
-2. Check every proposed estimate and task owner.
-3. Record member availability and co-op dates.
-4. Confirm the hardware inventory and $200 cost ledger.
-5. Update plan.json with the team decisions.
-6. Run build_plan.py.
-7. Check the PDF and submit the same complete file for each member.

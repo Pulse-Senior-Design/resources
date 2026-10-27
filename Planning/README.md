@@ -14,7 +14,9 @@ The plan covers the remaining fall work and the spring implementation semester.
 
 ## Rebuild
 
-Use Python 3 with `reportlab` and `pypdf`.
+Use Python 3 with `pypdf`, Pandoc, and a LaTeX PDF engine.
+The build uses the default Pandoc template, fonts, margins, and table rules.
+It uses no custom style or template.
 Run this command from any folder:
 
 ```sh
@@ -43,10 +45,6 @@ The dates, estimates, and risks form a proposed plan.
 The team checks these values before it adopts the plan.
 The sources contain no course calendar, syllabus, or member availability record.
 The plan marks provisional course dates and requires these checks at M1.
-
-The Assignment 8 text requires a PDF and committed sources.
-Each member submits the complete PDF separately.
-The team checks the course policy on AI use before submission.
 
 ## Calendar source
 
