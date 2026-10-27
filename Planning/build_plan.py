@@ -100,7 +100,7 @@ def markdown():
     sections = []
     sections.append('# Pulse | Assignment 8\n\nTask List, Milestones, Timeline, and Effort Matrix\n\n'
                     '**Team:** ' + ', '.join(MEMBERS) + '.\n\n**Advisor:** Jeffrey Gundler.\n\n'
-                    '**Plan date:** 2026-10-27. **Assignment deadline:** 2026-10-28, 11:59 p.m., America/New_York.\n\n' +
+                    '**Plan date:** 2026-10-27.\n\n' +
                     '\n\n'.join(DATA['basis']))
     sections.append('## 1. Task List (Assignment #5)\n\n' + tasklist())
     sections.append('## 2. Milestones List (Assignment #6)\n\n' + DATA['milestone_note'] + '\n\n' +

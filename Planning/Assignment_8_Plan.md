@@ -6,7 +6,7 @@ Task List, Milestones, Timeline, and Effort Matrix
 
 **Advisor:** Jeffrey Gundler.
 
-**Plan date:** 2026-10-27. **Assignment deadline:** 2026-10-28, 11:59 p.m., America/New_York.
+**Plan date:** 2026-10-27.
 
 Pulse is a platform-independent IoT communication system for resilient farm sensor networks. The plan covers one Hub and an ESP32-S3 field device.
 
