@@ -52,4 +52,3 @@ The team checks the course policy on AI use before submission.
 
 The [UC calendar](https://www.uc.edu/about/registrar/calendars/academic-year-calendars/2026-2027.html) supplies the term and break dates.
 It does not supply the Senior Design assignment dates.
-

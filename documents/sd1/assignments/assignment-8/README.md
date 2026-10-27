@@ -29,4 +29,3 @@ Check the proposed estimates and dates with the team.
 Check the Week 1 calendar for the report deadline and any other graded work.
 The current Week 14 report date and spring handoff date remain provisional.
 The plan does not claim team approval or a Canvas submission.
-
