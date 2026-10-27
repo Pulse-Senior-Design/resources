@@ -1,0 +1,1041 @@
+{
+  "members": [
+    "Jacob Cohen",
+    "Sujal Choukse",
+    "Yatharth Bajaj"
+  ],
+  "basis": [
+    "Pulse is a platform-independent IoT communication system for resilient farm sensor networks. The plan covers one Hub and an ESP32-S3 field device.",
+    "D0-D2 define the module names and owners. D2 controls the implementation scope. The plan retains the $200 course budget.",
+    "The plan proposes dates, effort estimates, and risks. The team checks these values before it adopts the plan. No estimate records a member interview.",
+    "The source set has no course calendar or syllabus. Historical dates show document or repository evidence, not confirmed submission dates.",
+    "The Week 14 target is November 25, 2026. This target follows the August 24 term start. The team checks the course deadline.",
+    "The implementation plan uses UC spring class dates from January 11 through April 23, 2027. The team checks course-specific deliverables at M1."
+  ],
+  "tasks": [
+    {
+      "id": "T1",
+      "statement": "Develop the C3 Node protocol v2 and signed delivery policy.",
+      "owner": "Jacob Cohen",
+      "start": "2026-10-29",
+      "base_end": "2026-11-05",
+      "buffer_start": "2026-11-06",
+      "end": "2026-11-06",
+      "dependencies": [],
+      "critical": true,
+      "estimate": [
+        15,
+        25,
+        35
+      ],
+      "hours": {
+        "Jacob Cohen": 20,
+        "Sujal Choukse": 5,
+        "Yatharth Bajaj": 5
+      },
+      "check": "Rust and Java vectors agree on v2. Old peers fail compatibility checks. Signed policy fields use new Protobuf tags."
+    },
+    {
+      "id": "T2",
+      "statement": "Specify the C1 Sensor Driver bounds and the hardware inventory.",
+      "owner": "Sujal Choukse",
+      "start": "2026-10-29",
+      "base_end": "2026-11-05",
+      "buffer_start": "2026-11-06",
+      "end": "2026-11-06",
+      "dependencies": [],
+      "critical": false,
+      "estimate": [
+        15,
+        25,
+        35
+      ],
+      "hours": {
+        "Jacob Cohen": 5,
+        "Sujal Choukse": 20,
+        "Yatharth Bajaj": 5
+      },
+      "check": "Record the sensor, bus, RTC, second radio endpoint, owned boards, and purchase costs. Define the five-second deadline and maximum payload."
+    },
+    {
+      "id": "T3",
+      "statement": "Develop the C5 Hub relational schema and duplicate checks.",
+      "owner": "Yatharth Bajaj",
+      "start": "2026-10-29",
+      "base_end": "2026-11-05",
+      "buffer_start": "2026-11-06",
+      "end": "2026-11-06",
+      "dependencies": [],
+      "critical": false,
+      "estimate": [
+        15,
+        25,
+        35
+      ],
+      "hours": {
+        "Jacob Cohen": 5,
+        "Sujal Choukse": 5,
+        "Yatharth Bajaj": 20
+      },
+      "check": "Check Origin, Sensor, Envelope, and Reading constraints. Reject conflicting duplicates. Preserve identical retries and atomic commits."
+    },
+    {
+      "id": "T4",
+      "statement": "Develop the C3 Node durable Linux spool and expiry rules.",
+      "owner": "Jacob Cohen",
+      "start": "2026-11-09",
+      "base_end": "2026-11-18",
+      "buffer_start": "2026-11-19",
+      "end": "2026-11-20",
+      "dependencies": [
+        "T1"
+      ],
+      "critical": true,
+      "estimate": [
+        15,
+        25,
+        35
+      ],
+      "hours": {
+        "Jacob Cohen": 20,
+        "Sujal Choukse": 5,
+        "Yatharth Bajaj": 5
+      },
+      "check": "Persist before acceptance. Recover original deadlines. Check composite keys, full queues, corrupt records, failed cleanup, and retries until expiry."
+    },
+    {
+      "id": "T5",
+      "statement": "Develop the C6 Builder workload and configuration checks.",
+      "owner": "Sujal Choukse",
+      "start": "2026-11-09",
+      "base_end": "2026-11-18",
+      "buffer_start": "2026-11-19",
+      "end": "2026-11-20",
+      "dependencies": [
+        "T1",
+        "T2"
+      ],
+      "critical": false,
+      "estimate": [
+        15,
+        25,
+        35
+      ],
+      "hours": {
+        "Jacob Cohen": 5,
+        "Sujal Choukse": 20,
+        "Yatharth Bajaj": 5
+      },
+      "check": "Check 183 minimum records for three 60-second sensors, reference capacity 256, loopback access, one Hub, driver registry, and power role."
+    },
+    {
+      "id": "T6",
+      "statement": "Develop the C2 Edge held samples and sensor health reports.",
+      "owner": "Yatharth Bajaj",
+      "start": "2026-11-09",
+      "base_end": "2026-11-18",
+      "buffer_start": "2026-11-19",
+      "end": "2026-11-20",
+      "dependencies": [
+        "T1",
+        "T2"
+      ],
+      "critical": false,
+      "estimate": [
+        15,
+        25,
+        35
+      ],
+      "hours": {
+        "Jacob Cohen": 5,
+        "Sujal Choukse": 5,
+        "Yatharth Bajaj": 20
+      },
+      "check": "Keep identical IDs and bytes after uncertain admission. Test queue-full pause, reconnect, stopped sensors, and stale health after 15 seconds."
+    },
+    {
+      "id": "T7",
+      "statement": "Validate the C4 Transport Adapter TCP path and peer checks.",
+      "owner": "Jacob Cohen",
+      "start": "2026-11-30",
+      "base_end": "2026-12-03",
+      "buffer_start": "2026-12-04",
+      "end": "2026-12-04",
+      "dependencies": [
+        "T4"
+      ],
+      "critical": true,
+      "estimate": [
+        9,
+        15,
+        21
+      ],
+      "hours": {
+        "Jacob Cohen": 12,
+        "Sujal Choukse": 3,
+        "Yatharth Bajaj": 3
+      },
+      "check": "Run the pinned Reticulum TCP path through the Python reference daemon. Check wrong-peer receipts, forged origins, and a restarted transit node."
+    },
+    {
+      "id": "T8",
+      "statement": "Develop the C6 Builder atomic output and deployment checks.",
+      "owner": "Sujal Choukse",
+      "start": "2026-11-30",
+      "base_end": "2026-12-03",
+      "buffer_start": "2026-12-04",
+      "end": "2026-12-04",
+      "dependencies": [
+        "T5"
+      ],
+      "critical": false,
+      "estimate": [
+        9,
+        15,
+        21
+      ],
+      "hours": {
+        "Jacob Cohen": 3,
+        "Sujal Choukse": 12,
+        "Yatharth Bajaj": 3
+      },
+      "check": "Publish one complete output directory. Check concurrent writers, disk failure, unchanged inputs, and matching driver registries."
+    },
+    {
+      "id": "T9",
+      "statement": "Develop the C5 Hub rejection and storage health reports.",
+      "owner": "Yatharth Bajaj",
+      "start": "2026-11-30",
+      "base_end": "2026-12-03",
+      "buffer_start": "2026-12-04",
+      "end": "2026-12-04",
+      "dependencies": [
+        "T1",
+        "T3",
+        "T6"
+      ],
+      "critical": false,
+      "estimate": [
+        9,
+        15,
+        21
+      ],
+      "hours": {
+        "Jacob Cohen": 3,
+        "Sujal Choukse": 3,
+        "Yatharth Bajaj": 12
+      },
+      "check": "Send signed FAILED only for permanent trusted errors. Send STORED after commit. Check disk warnings, transient failures, and retention."
+    },
+    {
+      "id": "T10",
+      "statement": "Develop the C3 Node ESP32 queue interface and firmware build.",
+      "owner": "Jacob Cohen",
+      "start": "2027-01-11",
+      "base_end": "2027-01-20",
+      "buffer_start": "2027-01-21",
+      "end": "2027-01-22",
+      "dependencies": [
+        "T7",
+        "T8",
+        "T9",
+        "M3"
+      ],
+      "critical": true,
+      "estimate": [
+        15,
+        25,
+        35
+      ],
+      "hours": {
+        "Jacob Cohen": 20,
+        "Sujal Choukse": 5,
+        "Yatharth Bajaj": 5
+      },
+      "check": "Build the bounded local queue interface for ESP32-S3. Record stack, heap, firmware size, and reproducible board commands."
+    },
+    {
+      "id": "T11",
+      "statement": "Develop the C1 Sensor Driver hardware sampling and fault tests.",
+      "owner": "Sujal Choukse",
+      "start": "2027-01-11",
+      "base_end": "2027-01-20",
+      "buffer_start": "2027-01-21",
+      "end": "2027-01-22",
+      "dependencies": [
+        "T2",
+        "T8"
+      ],
+      "critical": false,
+      "estimate": [
+        15,
+        25,
+        35
+      ],
+      "hours": {
+        "Jacob Cohen": 5,
+        "Sujal Choukse": 20,
+        "Yatharth Bajaj": 5
+      },
+      "check": "Read the selected sensor. Check timeout, invalid values, disconnected bus, fixed payload bounds, and unchanged envelope fields."
+    },
+    {
+      "id": "T12",
+      "statement": "Develop the C5 Hub sensor decoder and trusted device setup.",
+      "owner": "Yatharth Bajaj",
+      "start": "2027-01-11",
+      "base_end": "2027-01-20",
+      "buffer_start": "2027-01-21",
+      "end": "2027-01-22",
+      "dependencies": [
+        "T3",
+        "T9"
+      ],
+      "critical": false,
+      "estimate": [
+        15,
+        25,
+        35
+      ],
+      "hours": {
+        "Jacob Cohen": 5,
+        "Sujal Choukse": 5,
+        "Yatharth Bajaj": 20
+      },
+      "check": "Decode the selected sensor and provision Origin and Sensor rows. Reject unknown sensors and unapproved device identities."
+    },
+    {
+      "id": "T13",
+      "statement": "Develop the C3 Node LittleFS recovery and RTC checks.",
+      "owner": "Jacob Cohen",
+      "start": "2027-01-25",
+      "base_end": "2027-02-02",
+      "buffer_start": "2027-02-03",
+      "end": "2027-02-05",
+      "dependencies": [
+        "T10"
+      ],
+      "critical": true,
+      "estimate": [
+        15,
+        25,
+        35
+      ],
+      "hours": {
+        "Jacob Cohen": 20,
+        "Sujal Choukse": 5,
+        "Yatharth Bajaj": 5
+      },
+      "check": "Check the 2 MiB partition, 256 records, power-loss recovery, clock rollback, oscillator-stop flag, missing RTC, and safe cleanup."
+    },
+    {
+      "id": "T14",
+      "statement": "Develop the C6 Builder board and radio profile checks.",
+      "owner": "Sujal Choukse",
+      "start": "2027-01-25",
+      "base_end": "2027-02-02",
+      "buffer_start": "2027-02-03",
+      "end": "2027-02-05",
+      "dependencies": [
+        "T10",
+        "T11",
+        "T8"
+      ],
+      "critical": false,
+      "estimate": [
+        15,
+        25,
+        35
+      ],
+      "hours": {
+        "Jacob Cohen": 5,
+        "Sujal Choukse": 20,
+        "Yatharth Bajaj": 5
+      },
+      "check": "Bind the encoder revision and overhead to a profile. Reject oversized samples and receipts. Check capacity, UTC setup, and battery forwarding."
+    },
+    {
+      "id": "T15",
+      "statement": "Develop the C2 Edge embedded scheduling and health checks.",
+      "owner": "Yatharth Bajaj",
+      "start": "2027-01-25",
+      "base_end": "2027-02-02",
+      "buffer_start": "2027-02-03",
+      "end": "2027-02-05",
+      "dependencies": [
+        "T6",
+        "T10",
+        "T11"
+      ],
+      "critical": false,
+      "estimate": [
+        15,
+        25,
+        35
+      ],
+      "hours": {
+        "Jacob Cohen": 5,
+        "Sujal Choukse": 5,
+        "Yatharth Bajaj": 20
+      },
+      "check": "Run sensor timers through bounded local queues. Check held samples, skipped ticks, health heartbeats, and reconnect without new IDs."
+    },
+    {
+      "id": "T16",
+      "statement": "Develop the C4 Transport Adapter LoRa scheduler and airtime gate.",
+      "owner": "Jacob Cohen",
+      "start": "2027-02-08",
+      "base_end": "2027-02-16",
+      "buffer_start": "2027-02-17",
+      "end": "2027-02-19",
+      "dependencies": [
+        "T13",
+        "T14"
+      ],
+      "critical": true,
+      "estimate": [
+        15,
+        25,
+        35
+      ],
+      "hours": {
+        "Jacob Cohen": 20,
+        "Sujal Choukse": 5,
+        "Yatharth Bajaj": 5
+      },
+      "check": "Serialize data and receipts. Apply earliest-deadline selection, round-robin ties, a one-second minimum gap, and the profile gate."
+    },
+    {
+      "id": "T17",
+      "statement": "Test the C4 Transport Adapter packet bounds and radio capacity.",
+      "owner": "Sujal Choukse",
+      "start": "2027-02-08",
+      "base_end": "2027-02-16",
+      "buffer_start": "2027-02-17",
+      "end": "2027-02-19",
+      "dependencies": [
+        "T13",
+        "T14"
+      ],
+      "critical": false,
+      "estimate": [
+        15,
+        25,
+        35
+      ],
+      "hours": {
+        "Jacob Cohen": 5,
+        "Sujal Choukse": 20,
+        "Yatharth Bajaj": 5
+      },
+      "check": "Measure complete payloads at 255 bytes and one byte above. Reserve receipt traffic. Record usable send rate and approved bench settings."
+    },
+    {
+      "id": "T18",
+      "statement": "Test the C2 Edge and C5 Hub delivery faults on the board.",
+      "owner": "Yatharth Bajaj",
+      "start": "2027-02-08",
+      "base_end": "2027-02-16",
+      "buffer_start": "2027-02-17",
+      "end": "2027-02-19",
+      "dependencies": [
+        "T12",
+        "T13",
+        "T15"
+      ],
+      "critical": false,
+      "estimate": [
+        15,
+        25,
+        35
+      ],
+      "hours": {
+        "Jacob Cohen": 5,
+        "Sujal Choukse": 5,
+        "Yatharth Bajaj": 20
+      },
+      "check": "Use the established TCP carrier for board tests. Check stored receipts, duplicates, signed rejection, disk failure, and lost responses before LoRa integration."
+    },
+    {
+      "id": "T19",
+      "statement": "Validate the C3 Node backlog recovery and board resource limits.",
+      "owner": "Jacob Cohen",
+      "start": "2027-03-01",
+      "base_end": "2027-03-10",
+      "buffer_start": "2027-03-11",
+      "end": "2027-03-12",
+      "dependencies": [
+        "T16",
+        "T17",
+        "T18",
+        "M6"
+      ],
+      "critical": true,
+      "estimate": [
+        15,
+        25,
+        35
+      ],
+      "hours": {
+        "Jacob Cohen": 20,
+        "Sujal Choukse": 5,
+        "Yatharth Bajaj": 5
+      },
+      "check": "Run integrated LoRa outage and restart tests. Check deadline-aware drain, no bursts, RAM, flash, power, and expiry under overload."
+    },
+    {
+      "id": "T20",
+      "statement": "Validate the C1 Sensor Driver and C6 Builder acceptance evidence.",
+      "owner": "Sujal Choukse",
+      "start": "2027-03-22",
+      "base_end": "2027-03-31",
+      "buffer_start": "2027-04-01",
+      "end": "2027-04-02",
+      "dependencies": [
+        "T19",
+        "T11",
+        "T14"
+      ],
+      "critical": true,
+      "estimate": [
+        15,
+        25,
+        35
+      ],
+      "hours": {
+        "Jacob Cohen": 5,
+        "Sujal Choukse": 20,
+        "Yatharth Bajaj": 5
+      },
+      "check": "Run US-01 to US-05 and all published acceptance checks. Record commands, logs, database counts, queue state, and the operator guide."
+    },
+    {
+      "id": "T21",
+      "statement": "Document the C2 Edge and C5 Hub release and final demonstration.",
+      "owner": "Yatharth Bajaj",
+      "start": "2027-04-05",
+      "base_end": "2027-04-14",
+      "buffer_start": "2027-04-15",
+      "end": "2027-04-16",
+      "dependencies": [
+        "T20"
+      ],
+      "critical": true,
+      "estimate": [
+        15,
+        25,
+        35
+      ],
+      "hours": {
+        "Jacob Cohen": 5,
+        "Sujal Choukse": 5,
+        "Yatharth Bajaj": 20
+      },
+      "check": "Freeze the integrated release. Rehearse the complete path. Package the report, source revision, known limits, and handoff record."
+    }
+  ],
+  "milestone_note": "Complete means that a source artifact exists. It does not claim a Canvas submission or instructor acceptance. Proposed course dates require a calendar check. Internal gates occur every one to three active weeks. The winter pause has no implementation work.",
+  "milestones": [
+    {
+      "id": "A1",
+      "date": "2026-09-07",
+      "name": "Assignment 1: team biographies",
+      "status": "Complete; repository evidence",
+      "check": "The three biographies identify the team. Check the files and the September 7 repository history. The official due date remains unconfirmed.",
+      "verifier": "Yatharth Bajaj",
+      "dependencies": []
+    },
+    {
+      "id": "A2",
+      "date": "2026-09-14",
+      "name": "Project description and advisor record",
+      "status": "Complete; repository evidence",
+      "check": "The project description names the team, topic, and advisor. Check the September 14 change and the September 11 meeting record. Assignment numbering requires the course calendar.",
+      "verifier": "Yatharth Bajaj",
+      "dependencies": []
+    },
+    {
+      "id": "A3",
+      "date": "2026-09-16",
+      "name": "Assignment 3: contract and constraints",
+      "status": "Complete; repository evidence",
+      "check": "The signed contract and constraints define roles and the $200 cap. Check the source files and approval image. The September 11 meeting still shows an older $1,000 cap.",
+      "verifier": "Jacob Cohen",
+      "dependencies": []
+    },
+    {
+      "id": "A4",
+      "date": "2026-09-25",
+      "name": "Assignment 4: user stories",
+      "status": "Complete; repository evidence",
+      "check": "The stories define five user needs and acceptance checks. Check the September 25 repository change and the current User_Stories files.",
+      "verifier": "Sujal Choukse",
+      "dependencies": []
+    },
+    {
+      "id": "A5",
+      "date": "2026-09-30",
+      "name": "Assignment 5: D0 design",
+      "status": "Complete; repository evidence",
+      "check": "D0 defines C1-C6 and I1-I9. Check the September 30 source and PDF. The D0 header also names the Assignment 4 collection.",
+      "verifier": "Jacob Cohen",
+      "dependencies": []
+    },
+    {
+      "id": "A6",
+      "date": "2026-10-06",
+      "name": "Assignment 6: D1 design",
+      "status": "Complete; dated artifact",
+      "check": "D1 defines the Node and Hub contracts and data model. Check its October 6 header and source history.",
+      "verifier": "Yatharth Bajaj",
+      "dependencies": []
+    },
+    {
+      "id": "A7",
+      "date": "2026-10-14",
+      "name": "Assignment 7: D2 and peer review",
+      "status": "Complete; dated artifact",
+      "check": "D2 closes the six component designs and records peer responses. Check the consolidated PDF and the October 14 repository change.",
+      "verifier": "Sujal Choukse",
+      "dependencies": []
+    },
+    {
+      "id": "A8",
+      "date": "2026-10-28",
+      "name": "Assignment 8: planning package",
+      "status": "Planned; supplied deadline",
+      "check": "The six required parts share task IDs, owners, dates, and totals. Each member submits the same full PDF by 11:59 p.m.",
+      "verifier": "Yatharth Bajaj",
+      "dependencies": [
+        "A7",
+        "B0"
+      ]
+    },
+    {
+      "id": "M1",
+      "date": "2026-11-06",
+      "name": "Protocol and hardware readiness",
+      "status": "Planned; internal gate",
+      "check": "T1-T3 checks pass. The team records the course calendar, co-op dates, sensor selection, second radio endpoint, and cost ledger.",
+      "verifier": "Sujal Choukse",
+      "dependencies": [
+        "T1",
+        "T2",
+        "T3"
+      ]
+    },
+    {
+      "id": "M2",
+      "date": "2026-11-20",
+      "name": "Durable desktop admission",
+      "status": "Planned; internal gate",
+      "check": "T4-T6 checks pass. A process restart preserves admitted work. An uncertain Edge admission keeps the original sample ID.",
+      "verifier": "Yatharth Bajaj",
+      "dependencies": [
+        "T4",
+        "T5",
+        "T6"
+      ]
+    },
+    {
+      "id": "W14",
+      "date": "2026-11-25",
+      "name": "Week 14 progress report",
+      "status": "Planned; provisional course target",
+      "check": "The report reproduces Table 1 and Table 2. It adds actual hours, evidence links, and revised dates. The team checks the official deadline at M1.",
+      "verifier": "Yatharth Bajaj",
+      "dependencies": [
+        "M2",
+        "B1"
+      ]
+    },
+    {
+      "id": "M3",
+      "date": "2026-12-05",
+      "name": "Fall implementation baseline",
+      "status": "Planned; major internal gate",
+      "check": "T7-T9 checks pass. Review the desktop delivery path, atomic configuration output, and signed permanent rejection before the exam pause.",
+      "verifier": "Sujal Choukse",
+      "dependencies": [
+        "T7",
+        "T8",
+        "T9",
+        "B2"
+      ]
+    },
+    {
+      "id": "M4",
+      "date": "2027-01-22",
+      "name": "Board sampling baseline",
+      "status": "Planned; internal gate",
+      "check": "T10-T12 checks pass. The board builds, the driver reads a real sensor, and the Hub decodes an approved reading.",
+      "verifier": "Yatharth Bajaj",
+      "dependencies": [
+        "T10",
+        "T11",
+        "T12"
+      ]
+    },
+    {
+      "id": "M5",
+      "date": "2027-02-05",
+      "name": "Board durability and configuration",
+      "status": "Planned; internal gate",
+      "check": "T13-T15 checks pass. Power interruption preserves accepted records. Invalid RTC state stops reliable admission. Profile checks reject unsafe configurations.",
+      "verifier": "Sujal Choukse",
+      "dependencies": [
+        "T13",
+        "T14",
+        "T15"
+      ]
+    },
+    {
+      "id": "M6",
+      "date": "2027-02-26",
+      "name": "Radio integration readiness",
+      "status": "Planned; major internal gate",
+      "check": "T16-T18 checks pass. The team checks the measured radio budget and fault evidence. LoRa integration starts only after the gate passes.",
+      "verifier": "Yatharth Bajaj",
+      "dependencies": [
+        "T16",
+        "T17",
+        "T18",
+        "B3"
+      ]
+    },
+    {
+      "id": "M7",
+      "date": "2027-03-12",
+      "name": "Integrated backlog proof",
+      "status": "Planned; internal gate",
+      "check": "T19 proves recovery within the remaining delivery window under the measured load. Record overload expiry separately from successful storage.",
+      "verifier": "Sujal Choukse",
+      "dependencies": [
+        "T19"
+      ]
+    },
+    {
+      "id": "M8",
+      "date": "2027-04-02",
+      "name": "Acceptance evidence complete",
+      "status": "Planned; internal gate",
+      "check": "T20 produces a repeatable evidence set for all five stories and six published acceptance checks. Jacob reviews failures and evidence.",
+      "verifier": "Jacob Cohen",
+      "dependencies": [
+        "T20"
+      ]
+    },
+    {
+      "id": "M9",
+      "date": "2027-04-23",
+      "name": "Final demonstration and handoff",
+      "status": "Planned; major internal target",
+      "check": "T21 and B4 produce a tagged release, full demonstration, report, and operator guide. The advisor checks the result. The course deadline requires confirmation.",
+      "verifier": "Jeffrey Gundler; Sujal Choukse",
+      "dependencies": [
+        "T21",
+        "B4"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "id": "B0",
+      "start": "2026-10-27",
+      "end": "2026-10-28",
+      "kind": "protected",
+      "purpose": "Check all six parts before A8. Keep the PDF upload margin. R7."
+    },
+    {
+      "id": "B1",
+      "start": "2026-11-23",
+      "end": "2026-11-24",
+      "kind": "protected",
+      "purpose": "Check the Week 14 tables and repair evidence before W14. No new feature work. R7."
+    },
+    {
+      "id": "H1",
+      "start": "2026-11-11",
+      "end": "2026-11-11",
+      "kind": "no work",
+      "purpose": "Veterans Day. The task windows retain the holiday. R6."
+    },
+    {
+      "id": "H2",
+      "start": "2026-11-26",
+      "end": "2026-11-29",
+      "kind": "no work",
+      "purpose": "Thanksgiving break. R6."
+    },
+    {
+      "id": "B2",
+      "start": "2026-12-05",
+      "end": "2026-12-05",
+      "kind": "protected",
+      "purpose": "Hold review and repairs on December 5 before the M3 check at 5 p.m. Use the task reserve first. R7."
+    },
+    {
+      "id": "H3",
+      "start": "2026-12-06",
+      "end": "2026-12-12",
+      "kind": "no work",
+      "purpose": "Fall exams. No implementation work. R6."
+    },
+    {
+      "id": "H4",
+      "start": "2026-12-13",
+      "end": "2027-01-10",
+      "kind": "no work",
+      "purpose": "Protected winter pause. No implementation work. R6."
+    },
+    {
+      "id": "H5",
+      "start": "2027-01-18",
+      "end": "2027-01-18",
+      "kind": "no work",
+      "purpose": "Martin Luther King Jr. holiday. R6."
+    },
+    {
+      "id": "B3",
+      "start": "2027-02-22",
+      "end": "2027-02-25",
+      "kind": "protected",
+      "purpose": "Repair firmware and radio integration blockers before M6. Keep the LoRa gate closed if evidence fails. R1-R4."
+    },
+    {
+      "id": "H6",
+      "start": "2027-03-15",
+      "end": "2027-03-21",
+      "kind": "no work",
+      "purpose": "Spring break. R6."
+    },
+    {
+      "id": "B4",
+      "start": "2027-04-19",
+      "end": "2027-04-22",
+      "kind": "protected",
+      "purpose": "Repair acceptance failures and rehearse before M9. No new feature work. R4, R7."
+    },
+    {
+      "id": "H7",
+      "start": "2027-04-24",
+      "end": "2027-04-29",
+      "kind": "no work",
+      "purpose": "Spring exams. Keep the final handoff before exams. R6."
+    }
+  ],
+  "schedule_notes": [
+    "Dates use YYYY-MM-DD and America/New_York. Each task spans one or two calendar weeks. Dependencies use finish-to-start order.",
+    "Table 1 separates the base finish, reserve window, and final completion. Every task reserves 20% of its expected effort. Table 2 includes that reserve.",
+    "The final calendar window holds the reserve hours. Its length follows member availability. A two-day window does not mean two full workdays.",
+    "The task windows exclude holidays from planned work. Protected blocks add schedule margin before each major gate. They do not replace task reserves.",
+    "T7-T9 use one-week windows and smaller estimates before fall exams. No task requires work during exams, the winter pause, or spring break.",
+    "R1-R4 control the board and radio gates. R5 controls the hardware decision at M1. R6 controls availability. R7 controls course dates and reports.",
+    "The asterisk marks the conservative release chain. The chain uses the fixed term dates and holiday pauses. It is not an automated slack calculation."
+  ],
+  "critical_path": "A8 -> T1 -> T4 -> T7 -> M3 -> winter pause -> T10 -> T13 -> T16 -> M6 -> T19 -> T20 -> T21 -> B4 -> M9. T8 and T9 also gate T10. T14 gates T16. T17 and T18 gate T19. These parallel branches have no spare wave before their next gate. A missed branch consumes the linked protected block or moves the next gate. Recalculate the dates after each gate. Never remove a required safety or durability check to keep a date.",
+  "effort_notes": [
+    "All cells give total member hours. P marks the single primary owner. The owner has the largest share in every row.",
+    "Expected hours = (O + 4M + P) / 6. The reserve equals 20% of expected hours. O, M, and P below name estimate inputs.",
+    "Eighteen tasks use 25 expected hours plus 5 reserve hours. T7-T9 use 15 expected hours plus 3 reserve hours.",
+    "The task total is 495 expected hours plus 99 reserve hours, or 594 planned hours. Each member has 198 task hours.",
+    "Task hours include coding, tests, review, and task records. Protected blocks add separate availability. Each member holds two hours per weekday in B0-B4.",
+    "The protected blocks contain 12 weekdays and one Saturday. Each member holds 26 extra hours, including two hours on December 5. Total capacity is 672 team hours."
+  ],
+  "workload": [
+    "Each member owns seven tasks. Equal totals do not imply equal risk. Jacob owns most firmware gates, so Sujal checks firmware evidence early.",
+    "Each standard wave assigns 30 task hours per member across its listed dates. T7-T9 assign 18 hours per member in one week. Confirm capacity before each wave.",
+    "At each Monday check, compare actual hours with the estimate. If one member exceeds the others by 10%, transfer a bounded test or record activity.",
+    "Keep the primary owner unchanged unless the team records a new decision. Regenerate the task list, timeline, and effort matrix after any ownership change.",
+    "Confirm co-op rotations and exam commitments at M1. If a member cannot reserve the planned hours, split support work and move the gate before work starts.",
+    "The short fall wave needs 18 hours per member. The team treats this as a workload risk. Use M1 to confirm capacity or move the fall gate."
+  ],
+  "phases": [
+    {
+      "id": "P1",
+      "name": "Define the implementation baseline",
+      "tasks": [
+        "T1",
+        "T2",
+        "T3"
+      ]
+    },
+    {
+      "id": "P2",
+      "name": "Build durable desktop delivery",
+      "tasks": [
+        "T4",
+        "T5",
+        "T6"
+      ]
+    },
+    {
+      "id": "P3",
+      "name": "Close the fall baseline",
+      "tasks": [
+        "T7",
+        "T8",
+        "T9"
+      ]
+    },
+    {
+      "id": "P4",
+      "name": "Bring up the field board",
+      "tasks": [
+        "T10",
+        "T11",
+        "T12"
+      ]
+    },
+    {
+      "id": "P5",
+      "name": "Protect board storage and configuration",
+      "tasks": [
+        "T13",
+        "T14",
+        "T15"
+      ]
+    },
+    {
+      "id": "P6",
+      "name": "Check the radio and delivery path",
+      "tasks": [
+        "T16",
+        "T17",
+        "T18"
+      ]
+    },
+    {
+      "id": "P7",
+      "name": "Prove and release the complete system",
+      "tasks": [
+        "T19",
+        "T20",
+        "T21"
+      ]
+    }
+  ],
+  "risk_note": "Likelihood: Low means unlikely; Medium means plausible; High means expected without control. Impact: High blocks a release gate or risks accepted data. Medium consumes a task reserve. Low needs a small correction. The team checks triggers each Monday and at each gate.",
+  "risks": [
+    {
+      "id": "R1",
+      "category": "Technical",
+      "risk": "ESP32 storage loses an accepted record.",
+      "likelihood": "Medium",
+      "impact": "High",
+      "strategy": "reduce",
+      "mitigation": "Inject power loss during admission and cleanup. Check recovery checksums and original deadlines. Disable reliable board release until the tests pass.",
+      "owner": "Jacob Cohen",
+      "trigger": "Any accepted record disappears, corrupts silently, or gains a new deadline.",
+      "response": "T13; B3 before M6; T19 before M7. A failure blocks reliable board release."
+    },
+    {
+      "id": "R2",
+      "category": "Technical",
+      "risk": "Radio capacity cannot drain the reference backlog.",
+      "likelihood": "High",
+      "impact": "High",
+      "strategy": "reduce",
+      "mitigation": "Measure encoder overhead, airtime, and receipt load. Reject an invalid profile. Reduce the approved sample load only through a recorded requirements change.",
+      "owner": "Jacob Cohen",
+      "trigger": "A complete frame exceeds 255 bytes, or the measured drain misses the oldest deadline.",
+      "response": "T14, T16, T17; B3 before M6. T19 checks 3,600 seconds including delivery and receipt."
+    },
+    {
+      "id": "R3",
+      "category": "Technical",
+      "risk": "The RTC gives an invalid recovery time.",
+      "likelihood": "Medium",
+      "impact": "High",
+      "strategy": "reduce",
+      "mitigation": "Use the battery-backed DS3231. Check the stop flag and stored acceptance time. Hold admission and replay when time is invalid.",
+      "owner": "Jacob Cohen",
+      "trigger": "The RTC is missing, stops, or reports time before a stored acceptance.",
+      "response": "T2 records RTC availability; T13 checks faults; B3 protects M6."
+    },
+    {
+      "id": "R4",
+      "category": "Technical",
+      "risk": "The integrated components disagree on delivery results.",
+      "likelihood": "Medium",
+      "impact": "High",
+      "strategy": "reduce",
+      "mitigation": "Use common v2 vectors. Test duplicate content, permanent rejection, lost receipts, wrong peers, and mixed versions. Require STORED after commit.",
+      "owner": "Yatharth Bajaj",
+      "trigger": "A FAILED message counts as stored, or a mixed-version peer accepts delivery.",
+      "response": "T1, T3, T9, T18; B3 before M6 and B4 before M9."
+    },
+    {
+      "id": "R5",
+      "category": "External",
+      "risk": "A second radio endpoint or sensor exceeds the budget.",
+      "likelihood": "Medium",
+      "impact": "High",
+      "strategy": "avoid",
+      "mitigation": "Check the inventory at M1. Reuse or borrow an approved endpoint. Obtain advisor approval before any purchase within the $200 cap.",
+      "owner": "Sujal Choukse",
+      "trigger": "No compatible second endpoint is available at M1, or the full parts cost exceeds $200.",
+      "response": "T2 and M1 decide equipment early. Keep TCP tests active. M6 cannot claim LoRa success without two endpoints."
+    },
+    {
+      "id": "R6",
+      "category": "Team",
+      "risk": "Co-op work, exams, or absence removes planned capacity.",
+      "likelihood": "Medium",
+      "impact": "High",
+      "strategy": "reduce",
+      "mitigation": "Record member availability at M1. Keep review partners. Assign a bounded support activity when one owner loses time.",
+      "owner": "Yatharth Bajaj",
+      "trigger": "A member loses one week, or cannot reserve the next task wave.",
+      "response": "H1-H7 block holiday and exam work. T7-T9 use smaller estimates. Replan the next gate at the Monday check."
+    },
+    {
+      "id": "R7",
+      "category": "External",
+      "risk": "A missing course date causes a late or incomplete submission.",
+      "likelihood": "Medium",
+      "impact": "High",
+      "strategy": "reduce",
+      "mitigation": "Check the syllabus and Week 1 calendar at M1. Add every missing graded deliverable. Record dates and the PDF check before each upload.",
+      "owner": "Yatharth Bajaj",
+      "trigger": "A course item or official date differs from this plan.",
+      "response": "A8 uses the supplied October 28 deadline. B1 protects W14. B2 and B4 protect major reports and handoff."
+    },
+    {
+      "id": "R8",
+      "category": "Technical",
+      "risk": "Hub disk failure prevents storage.",
+      "likelihood": "Medium",
+      "impact": "High",
+      "strategy": "reduce",
+      "mitigation": "Test rollback, low-space thresholds, and operator cleanup. Keep duplicate keys for at least 3,600 seconds. Never send STORED after a failed write.",
+      "owner": "Yatharth Bajaj",
+      "trigger": "Free space falls below 10%, reaches 5%, or any commit fails.",
+      "response": "T9, T18, T20; B4 protects M9. Keep field records until a valid result or expiry."
+    },
+    {
+      "id": "R9",
+      "category": "Team",
+      "risk": "The plan understates firmware effort.",
+      "likelihood": "Medium",
+      "impact": "High",
+      "strategy": "reduce",
+      "mitigation": "Compare actual hours each week. Review firmware evidence with Sujal. Move support work if the member totals differ by more than 10%.",
+      "owner": "Sujal Choukse",
+      "trigger": "A task consumes its base hours before its base finish, or a critical task misses completion.",
+      "response": "Use the task reserve first. B3 and B4 hold repairs. Move the next gate if the reserve cannot cover the work."
+    },
+    {
+      "id": "R10",
+      "category": "External",
+      "risk": "A dependency or board interface blocks the chosen carrier.",
+      "likelihood": "Medium",
+      "impact": "High",
+      "strategy": "reduce",
+      "mitigation": "Keep the exact SDK pin and reference-daemon test. Check direct SX1262 support early. Assess the recorded serial RNode option within budget.",
+      "owner": "Jacob Cohen",
+      "trigger": "The pinned carrier cannot build for the board, or reference packets fail to cross the carrier.",
+      "response": "T7 establishes interoperability. M1 checks the endpoint. T10 and T16 expose board limits before B3 and M6."
+    }
+  ]
+}
