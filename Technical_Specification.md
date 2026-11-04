@@ -3,7 +3,7 @@
 **Team:** Jacob Cohen, Sujal Choukse, Yatharth Bajaj\
 **Advisor:** Jeffrey Gundler\
 **Course:** CS Senior Design I, Assignment 9\
-**Version:** 1.0, October 30, 2026\
+**Version:** 1.1, November 4, 2026\
 **Requirements baseline:** Pulse Requirements Document, version 1.0, October 30, 2026
 
 ## 1. Version and Change Log
@@ -14,6 +14,7 @@
 | 0.2 | 2026-10-29 | Wrote the C1 and C6 interfaces, command-line tools, technology stack, and known constraints. | Sujal Choukse |
 | 0.3 | 2026-10-30 | Wrote the C2 and C5 interfaces, database schema, traceability matrix, and advisor review record. | Yatharth Bajaj |
 | 1.0 | 2026-10-30 | Marked NFR-01 and NFR-03 withdrawn in the matrix. Set each row's status from the Assignment 8 plan. Added the requirements baseline. Labeled the JSON example. Clarified the expiry and output-folder rules. | All team members |
+| 1.1 | 2026-11-04 | Expanded the existing Week 9 test-case anchors into numbered subcases for the Assignment 10 draft. No requirement, design, or implementation status changed. | Sujal Choukse (draft) |
 
 ## 2. Architecture Summary
 
@@ -168,27 +169,27 @@ Other limits: one Hub only, no fragmentation, no Java Hub on the ESP32, and no f
 
 | Req ID | Description | Design Component (D0/D1/D2) | Status | Test Case |
 | ------ | ----------- | --------------------------- | ------ | --------- |
-| REQ-01 | Deliver queued sample after an outage | D0 C2-C5; D1 A1, A2; D2 Figures 2-3 | Designed | TC-001 |
-| REQ-02 | One envelope per key; reject changed duplicates | D1 A2, Envelope key; D2 Section 2.5, EC-26 | In progress | TC-002 |
-| REQ-03 | Zero rows from unapproved senders | D1 I5; D2 trust table, EC-19, EC-38 | In progress | TC-003 |
+| REQ-01 | Deliver queued sample after an outage | D0 C2-C5; D1 A1, A2; D2 Figures 2-3 | Designed | TC-001.1, TC-001.2, TC-001.3 |
+| REQ-02 | One envelope per key; reject changed duplicates | D1 A2, Envelope key; D2 Section 2.5, EC-26 | In progress | TC-002.1, TC-002.2, TC-002.3 |
+| REQ-03 | Zero rows from unapproved senders | D1 I5; D2 trust table, EC-19, EC-38 | In progress | TC-003.1, TC-003.2, TC-003.3 |
 | REQ-04 | Valid and invalid config checks, file unchanged | D0 C6, I8; D2 Section 2.6, Figure 4 | Designed | TC-004 |
 | REQ-05 | List each driver once | D2 C1 registry, C6 `drivers`, EC-34 | Designed | TC-005 |
 | REQ-06 | Add a sensor with no protocol change | D2 C1 `SensorDriver`; D1 decoder registry, Sensor table | Designed | TC-006 |
 | REQ-07 | All-or-nothing config output | D2 C6, I9, Figure 4, EC-30 to EC-35 | Designed | TC-007 |
 | REQ-08 | Health and stale-state reports | D2 C2, C3, C5 health, EC-56, EC-60 | Designed | TC-008 |
 | NFR-01 | Withdrawn; see CON-01 | D1 local hosting (same as CON-01) | Designed | TC-009 |
-| NFR-02 | Signature, key file, and loopback checks | D1 I5; D2 trust table, EC-38, EC-39, EC-59 | In progress | TC-010 |
+| NFR-02 | Signature, key file, and loopback checks | D1 I5; D2 trust table, EC-38, EC-39, EC-59 | In progress | TC-010.1, TC-010.2, TC-010.3 |
 | NFR-03 | Withdrawn; see CON-05 | D2 C6 power-role check (same as CON-05) | Designed | TC-011 |
-| NFR-04 | 383-byte TCP and 255-byte LoRa limits | D2 C3 admission check, C4 frame check, EC-06, EC-20 | Designed | TC-012 |
-| NFR-05 | Latency and timing limits | D1 A1, A2; D2 Section 2.8, EC-02, EC-05, EC-13 | Designed | TC-013 |
+| NFR-04 | 383-byte TCP and 255-byte LoRa limits | D2 C3 admission check, C4 frame check, EC-06, EC-20 | Designed | TC-012.1, TC-012.2, TC-012.3 |
+| NFR-05 | Latency and timing limits | D1 A1, A2; D2 Section 2.8, EC-02, EC-05, EC-13 | Designed | TC-013.1, TC-013.2, TC-013.3 |
 | NFR-06 | Shared test vectors: Rust on Linux and ESP32, Java Hub on Linux | D1 Protobuf contract; D2 ESP32 queues | Planned | TC-014 |
 | NFR-07 | One transmission at a time, 1 s gap | D2 C4 radio scheduler, EC-58 | Planned | TC-015 |
-| NFR-08 | Durable admission and full recovery | D2 C3 spool, Figure 3, EC-15, EC-53, EC-54 | Designed | TC-016 |
+| NFR-08 | Durable admission and full recovery | D2 C3 spool, Figure 3, EC-15, EC-53, EC-54 | Designed | TC-016.1, TC-016.2, TC-016.3 |
 | NFR-09 | Fix a bad config in 5 minutes | D2 C6 validator and driver list, EC-33 | Designed | TC-017 |
 | CON-01 | $200 budget | D1 local hosting; D2 reused hardware | In progress | TC-009 |
 | CON-02 | Owned boards, one LoRa board, one sensor | D0 field device; D2 C1, C4 hardware checks | In progress | TC-018 |
-| CON-03 | Keys, signatures, loopback, duplicate checks | D1 A2, I5; D2 trust table, loopback check | Designed | TC-002, TC-003, TC-010 |
-| CON-04 | Keep readings through outages | D1 A1; D2 C2 held sample, C3 spool | Designed | TC-001, TC-016 |
+| CON-03 | Keys, signatures, loopback, duplicate checks | D1 A2, I5; D2 trust table, loopback check | Designed | TC-002.1-.3, TC-003.1-.3, TC-010.1-.3 |
+| CON-04 | Keep readings through outages | D1 A1; D2 C2 held sample, C3 spool | Designed | TC-001.1-.3, TC-016.1-.3 |
 | CON-05 | Battery devices do not forward | D2 C6 power-role check, C4 forwarding flag | Designed | TC-011 |
 
 ## 7. Advisor Review Record

@@ -15,7 +15,8 @@ Jeffrey Gundler advises the project.
 
 - [User stories](User_Stories.md)
 - [Requirements document](Requirements_Document.md) ([PDF](Requirements_Document.pdf))
-- [Technical specification](Technical_Specification.md) ([PDF](Technical_Specification.pdf))
+- [Technical specification](Technical_Specification.md) ([PDF, version 1.0](Technical_Specification.pdf))
+- [Test and validation plan draft](Test_Plan.md) ([PDF](Test_Plan.pdf))
 - [Design diagrams (D0, D1, D2)](documents/sd1/Design_Diagrams/README.md)
 
 ## 4. Assignment 8 plan
@@ -31,3 +32,8 @@ The team checks the proposed estimates and course dates before it adopts the pla
 ## 5. Earlier assignments
 
 - [Assignment folders](documents/sd1/assignments/)
+
+## Appendix: current submission sources
+
+- [Requirements Document](Requirements_Document.md) and [Technical Specification](Technical_Specification.md): Week 9 baseline and traceability matrix.
+- [Test Plan](Test_Plan.md): Week 10 draft, using the Week 9 requirement and test-case IDs.
