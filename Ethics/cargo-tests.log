@@ -1,0 +1,123 @@
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.09s
+     Running unittests src/lib.rs (target/debug/deps/pulse_builder-9d398cb6b8cbe999)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (target/debug/deps/pulse_builder-12d260455396805c)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/validate.rs (target/debug/deps/validate-32ac52e47605b206)
+
+running 11 tests
+test esp32_config_with_queue_carrier_is_valid ... ok
+test rejects_tcp_carrier_on_esp32 ... ok
+test rejects_queue_carrier_on_os_host ... ok
+test accepts_may_be_shared_by_many_peers ... ok
+test good_config_is_valid ... ok
+test rejects_bad_or_duplicated_trust ... ok
+test rejects_unavailable_driver ... ok
+test rejects_bad_interface_fields ... ok
+test rejects_the_reserved_node_aspect ... ok
+test rejects_unknown_sections_and_bad_ack ... ok
+test split_produces_owned_sections ... ok
+
+test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/debug/deps/pulse_edge-393d037f7df03eb5)
+
+running 1 test
+test driver::sim_env::tests::deterministic_per_sensor ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (target/debug/deps/pulse_edge-599d38f10ed4d798)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/debug/deps/pulse_node-07080e66b4837c36)
+
+running 7 tests
+test buffer::tests::awaiting_ack_lifecycle ... ok
+test buffer::tests::best_effort_drops_oldest_and_counts ... ok
+test buffer::tests::reliable_rejects_when_full ... ok
+test tests::receive_loop_continues_after_lag_and_stops_when_closed ... ok
+test config::tests::node_aspect_is_reserved_in_both_directions ... ok
+test identity::tests::keygen_then_load_round_trips ... ok
+test config::tests::one_provider_per_service_but_many_senders ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (target/debug/deps/pulse_node-00d1043d9274142f)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/e2e.rs (target/debug/deps/e2e-652b1bb540e629ae)
+
+running 14 tests
+test interop_rnsd_transit ... ignored, needs the Python reference implementation; run scripts/interop_rnsd.sh
+test reliable_publication_expires ... ok
+test publication_without_a_provider_is_refused ... ok
+test ack_received_completes_without_hub_storage ... ok
+test payload_boundary_is_the_reticulum_limit ... ok
+test ack_none_sends_once_and_reports_nothing ... ok
+test node_survives_receive_pressure ... ok
+test local_delivery_stays_off_interfaces ... ok
+test ingress_into_an_unauthorized_service_is_rejected ... ok
+test remote_delivery_with_stored_ack ... ok
+test reserved_node_service_is_refused ... ok
+test spoofed_origin_is_rejected ... ok
+test status_from_the_wrong_peer_is_ignored ... ok
+test transit_forwarding_bypasses_applications ... ok
+
+test result: ok. 13 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 16.51s
+
+     Running unittests src/lib.rs (target/debug/deps/pulse_protocol-81e2c7ba6b1f9af5)
+
+running 4 tests
+test framing::tests::rejects_oversized_before_allocating ... ok
+test framing::tests::split_feeds ... ok
+test framing::tests::roundtrip ... ok
+test hash::tests::stable_and_hex ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/vectors.rs (target/debug/deps/vectors-0604bf67fdc31daa)
+
+running 2 tests
+test committed_vectors_match_canonical_bytes ... ok
+test committed_bytes_parse_to_canonical_messages ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests pulse_builder
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests pulse_edge
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests pulse_node
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests pulse_protocol
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s

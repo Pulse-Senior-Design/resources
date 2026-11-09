@@ -1,0 +1,5431 @@
+[
+  {
+    "scope": "Rust lock",
+    "name": "aes",
+    "version": "0.8.4",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/RustCrypto/block-ciphers",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "aho-corasick",
+    "version": "1.1.5",
+    "license": "Unlicense OR MIT",
+    "source": "https://github.com/BurntSushi/aho-corasick",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "anstream",
+    "version": "1.0.0",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/rust-cli/anstyle",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "anstyle",
+    "version": "1.0.14",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/rust-cli/anstyle",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "anstyle-parse",
+    "version": "1.0.0",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/rust-cli/anstyle",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "anstyle-query",
+    "version": "1.1.5",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/rust-cli/anstyle",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "anstyle-wincon",
+    "version": "3.0.11",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://crates.io/crates/anstyle-wincon/3.0.11",
+    "evidence": "https://crates.io/api/v1/crates/anstyle-wincon/3.0.11"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "anyhow",
+    "version": "1.0.104",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/dtolnay/anyhow",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "autocfg",
+    "version": "1.5.1",
+    "license": "Apache-2.0 OR MIT",
+    "source": "https://github.com/cuviper/autocfg",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "bitflags",
+    "version": "1.3.2",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/bitflags/bitflags",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "bitflags",
+    "version": "2.13.1",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/bitflags/bitflags",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "block-buffer",
+    "version": "0.10.4",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/RustCrypto/utils",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "block-buffer",
+    "version": "0.12.1",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/RustCrypto/utils",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "block-padding",
+    "version": "0.3.3",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/RustCrypto/utils",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "bumpalo",
+    "version": "3.20.3",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://crates.io/crates/bumpalo/3.20.3",
+    "evidence": "https://crates.io/api/v1/crates/bumpalo/3.20.3"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "bytes",
+    "version": "1.12.1",
+    "license": "MIT",
+    "source": "https://github.com/tokio-rs/bytes",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "bzip2",
+    "version": "0.6.1",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/trifectatechfoundation/bzip2-rs",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "cbc",
+    "version": "0.1.2",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/RustCrypto/block-modes",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "cfg-if",
+    "version": "1.0.4",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/rust-lang/cfg-if",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "cfg_aliases",
+    "version": "0.2.2",
+    "license": "MIT",
+    "source": "https://github.com/katharostech/cfg_aliases",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "cipher",
+    "version": "0.4.4",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/RustCrypto/traits",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "clap",
+    "version": "4.6.6",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/clap-rs/clap",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "clap_builder",
+    "version": "4.6.6",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/clap-rs/clap",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "clap_derive",
+    "version": "4.6.4",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/clap-rs/clap",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "clap_lex",
+    "version": "1.1.0",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/clap-rs/clap",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "colorchoice",
+    "version": "1.0.5",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/rust-cli/anstyle",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "core-foundation",
+    "version": "0.10.1",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/servo/core-foundation-rs",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "core-foundation-sys",
+    "version": "0.8.7",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/servo/core-foundation-rs",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "cpufeatures",
+    "version": "0.2.17",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/RustCrypto/utils",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "cpufeatures",
+    "version": "0.3.1",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/RustCrypto/utils",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "crypto-common",
+    "version": "0.1.7",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/RustCrypto/traits",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "crypto-common",
+    "version": "0.2.2",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/RustCrypto/traits",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "curve25519-dalek",
+    "version": "5.0.0",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/dalek-cryptography/curve25519-dalek/tree/main/curve25519-dalek",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "curve25519-dalek-derive",
+    "version": "0.1.1",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://crates.io/crates/curve25519-dalek-derive/0.1.1",
+    "evidence": "https://crates.io/api/v1/crates/curve25519-dalek-derive/0.1.1"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "digest",
+    "version": "0.10.7",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/RustCrypto/traits",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "digest",
+    "version": "0.11.3",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/RustCrypto/traits",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "ed25519",
+    "version": "3.0.0",
+    "license": "Apache-2.0 OR MIT",
+    "source": "https://github.com/RustCrypto/signatures",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "ed25519-dalek",
+    "version": "3.0.0",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/dalek-cryptography/curve25519-dalek/tree/main/ed25519-dalek",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "either",
+    "version": "1.18.0",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/rayon-rs/either",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "embedded-hal",
+    "version": "1.0.0",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/rust-embedded/embedded-hal",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "equivalent",
+    "version": "1.0.2",
+    "license": "Apache-2.0 OR MIT",
+    "source": "https://github.com/indexmap-rs/equivalent",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "errno",
+    "version": "0.3.14",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/lambda-fairy/rust-errno",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "fastrand",
+    "version": "2.5.0",
+    "license": "Apache-2.0 OR MIT",
+    "source": "https://github.com/smol-rs/fastrand",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "fiat-crypto",
+    "version": "0.3.0",
+    "license": "MIT OR Apache-2.0 OR BSD-1-Clause",
+    "source": "https://crates.io/crates/fiat-crypto/0.3.0",
+    "evidence": "https://crates.io/api/v1/crates/fiat-crypto/0.3.0"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "fixedbitset",
+    "version": "0.5.7",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/petgraph/fixedbitset",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "futures-core",
+    "version": "0.3.34",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/rust-lang/futures-rs",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "futures-sink",
+    "version": "0.3.34",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/rust-lang/futures-rs",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "futures-task",
+    "version": "0.3.34",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://crates.io/crates/futures-task/0.3.34",
+    "evidence": "https://crates.io/api/v1/crates/futures-task/0.3.34"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "futures-util",
+    "version": "0.3.34",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://crates.io/crates/futures-util/0.3.34",
+    "evidence": "https://crates.io/api/v1/crates/futures-util/0.3.34"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "generic-array",
+    "version": "0.14.7",
+    "license": "MIT",
+    "source": "https://github.com/fizyk20/generic-array",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "getrandom",
+    "version": "0.2.17",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/rust-random/getrandom",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "getrandom",
+    "version": "0.4.3",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/rust-random/getrandom",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "gpio-cdev",
+    "version": "0.6.0",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/rust-embedded/gpio-cdev",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "hashbrown",
+    "version": "0.17.1",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/rust-lang/hashbrown",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "heck",
+    "version": "0.5.0",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/withoutboats/heck",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "hex",
+    "version": "0.4.3",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/KokaKiwi/rust-hex",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "hkdf",
+    "version": "0.12.4",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/RustCrypto/KDFs/",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "hmac",
+    "version": "0.12.1",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/RustCrypto/MACs",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "hybrid-array",
+    "version": "0.4.15",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/RustCrypto/hybrid-array",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "indexmap",
+    "version": "2.14.2",
+    "license": "Apache-2.0 OR MIT",
+    "source": "https://github.com/indexmap-rs/indexmap",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "inout",
+    "version": "0.1.4",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/RustCrypto/utils",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "io-kit-sys",
+    "version": "0.4.1",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/jtakakura/io-kit-rs",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "is_terminal_polyfill",
+    "version": "1.70.2",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/polyfill-rs/is_terminal_polyfill",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "itertools",
+    "version": "0.14.0",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/rust-itertools/itertools",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "itoa",
+    "version": "1.0.18",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/dtolnay/itoa",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "js-sys",
+    "version": "0.3.105",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://crates.io/crates/js-sys/0.3.105",
+    "evidence": "https://crates.io/api/v1/crates/js-sys/0.3.105"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "lazy_static",
+    "version": "1.5.0",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/rust-lang-nursery/lazy-static.rs",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "libbz2-rs-sys",
+    "version": "0.2.5",
+    "license": "bzip2-1.0.6",
+    "source": "https://github.com/trifectatechfoundation/libbzip2-rs",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "libc",
+    "version": "0.2.189",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/rust-lang/libc",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "linux-raw-sys",
+    "version": "0.12.1",
+    "license": "Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT",
+    "source": "https://crates.io/crates/linux-raw-sys/0.12.1",
+    "evidence": "https://crates.io/api/v1/crates/linux-raw-sys/0.12.1"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "lock_api",
+    "version": "0.4.14",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/Amanieu/parking_lot",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "log",
+    "version": "0.4.34",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/rust-lang/log",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "mach2",
+    "version": "0.4.3",
+    "license": "BSD-2-Clause OR MIT OR Apache-2.0",
+    "source": "https://github.com/JohnTitor/mach2",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "matchers",
+    "version": "0.2.0",
+    "license": "MIT",
+    "source": "https://github.com/hawkw/matchers",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "memchr",
+    "version": "2.8.3",
+    "license": "Unlicense OR MIT",
+    "source": "https://github.com/BurntSushi/memchr",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "mio",
+    "version": "1.2.3",
+    "license": "MIT",
+    "source": "https://github.com/tokio-rs/mio",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "mio-serial",
+    "version": "5.0.7",
+    "license": "MIT",
+    "source": "https://github.com/berkowski/mio-serial",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "multimap",
+    "version": "0.10.1",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/havarnov/multimap",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "nix",
+    "version": "0.26.4",
+    "license": "MIT",
+    "source": "https://github.com/nix-rust/nix",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "nix",
+    "version": "0.27.1",
+    "license": "MIT",
+    "source": "https://github.com/nix-rust/nix",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "nix",
+    "version": "0.31.3",
+    "license": "MIT",
+    "source": "https://github.com/nix-rust/nix",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "nu-ansi-term",
+    "version": "0.50.3",
+    "license": "MIT",
+    "source": "https://github.com/nushell/nu-ansi-term",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "num-traits",
+    "version": "0.2.19",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/rust-num/num-traits",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "once_cell",
+    "version": "1.21.4",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/matklad/once_cell",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "once_cell_polyfill",
+    "version": "1.70.2",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://crates.io/crates/once_cell_polyfill/1.70.2",
+    "evidence": "https://crates.io/api/v1/crates/once_cell_polyfill/1.70.2"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "parking_lot",
+    "version": "0.12.5",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/Amanieu/parking_lot",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "parking_lot_core",
+    "version": "0.9.12",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/Amanieu/parking_lot",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "petgraph",
+    "version": "0.7.1",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/petgraph/petgraph",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "pin-project-lite",
+    "version": "0.2.17",
+    "license": "Apache-2.0 OR MIT",
+    "source": "https://github.com/taiki-e/pin-project-lite",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "portable-atomic",
+    "version": "1.15.0",
+    "license": "Apache-2.0 OR MIT",
+    "source": "https://github.com/taiki-e/portable-atomic",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "ppv-lite86",
+    "version": "0.2.21",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/cryptocorrosion/cryptocorrosion",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "prettyplease",
+    "version": "0.2.37",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/dtolnay/prettyplease",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "proc-macro2",
+    "version": "1.0.107",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/dtolnay/proc-macro2",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "prost",
+    "version": "0.13.5",
+    "license": "Apache-2.0",
+    "source": "https://github.com/tokio-rs/prost",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "prost-build",
+    "version": "0.13.5",
+    "license": "Apache-2.0",
+    "source": "https://github.com/tokio-rs/prost",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "prost-derive",
+    "version": "0.13.5",
+    "license": "Apache-2.0",
+    "source": "https://github.com/tokio-rs/prost",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "prost-types",
+    "version": "0.13.5",
+    "license": "Apache-2.0",
+    "source": "https://github.com/tokio-rs/prost",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "protoc-bin-vendored",
+    "version": "3.2.0",
+    "license": "MIT",
+    "source": "https://github.com/stepancheg/rust-protoc-bin-vendored/",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "protoc-bin-vendored-linux-aarch_64",
+    "version": "3.2.0",
+    "license": "MIT",
+    "source": "https://github.com/stepancheg/rust-protoc-bin-vendored/",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "protoc-bin-vendored-linux-ppcle_64",
+    "version": "3.2.0",
+    "license": "MIT",
+    "source": "https://github.com/stepancheg/rust-protoc-bin-vendored/",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "protoc-bin-vendored-linux-s390_64",
+    "version": "3.2.0",
+    "license": "MIT",
+    "source": "https://github.com/stepancheg/rust-protoc-bin-vendored/",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "protoc-bin-vendored-linux-x86_32",
+    "version": "3.2.0",
+    "license": "MIT",
+    "source": "https://github.com/stepancheg/rust-protoc-bin-vendored/",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "protoc-bin-vendored-linux-x86_64",
+    "version": "3.2.0",
+    "license": "MIT",
+    "source": "https://github.com/stepancheg/rust-protoc-bin-vendored/",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "protoc-bin-vendored-macos-aarch_64",
+    "version": "3.2.0",
+    "license": "MIT",
+    "source": "https://github.com/stepancheg/rust-protoc-bin-vendored/",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "protoc-bin-vendored-macos-x86_64",
+    "version": "3.2.0",
+    "license": "MIT",
+    "source": "https://github.com/stepancheg/rust-protoc-bin-vendored/",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "protoc-bin-vendored-win32",
+    "version": "3.2.0",
+    "license": "MIT",
+    "source": "https://github.com/stepancheg/rust-protoc-bin-vendored/",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "quote",
+    "version": "1.0.47",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/dtolnay/quote",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "r-efi",
+    "version": "6.0.0",
+    "license": "MIT OR Apache-2.0 OR LGPL-2.1-or-later",
+    "source": "https://crates.io/crates/r-efi/6.0.0",
+    "evidence": "https://crates.io/api/v1/crates/r-efi/6.0.0"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "rand",
+    "version": "0.8.8",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/rust-random/rand",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "rand_chacha",
+    "version": "0.3.1",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/rust-random/rand",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "rand_core",
+    "version": "0.6.4",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/rust-random/rand",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "rand_core",
+    "version": "0.10.1",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/rust-random/rand_core",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "redox_syscall",
+    "version": "0.5.18",
+    "license": "MIT",
+    "source": "https://crates.io/crates/redox_syscall/0.5.18",
+    "evidence": "https://crates.io/api/v1/crates/redox_syscall/0.5.18"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "regex",
+    "version": "1.13.1",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/rust-lang/regex",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "regex-automata",
+    "version": "0.4.18",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/rust-lang/regex",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "regex-syntax",
+    "version": "0.8.11",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/rust-lang/regex",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "reticulum-sdk",
+    "version": "2.3.4",
+    "license": "MIT",
+    "source": "https://github.com/ReticulaLabs/reticulum-sdk",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "rmp",
+    "version": "0.8.15",
+    "license": "MIT",
+    "source": "https://github.com/3Hren/msgpack-rust",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "rmpv",
+    "version": "1.3.1",
+    "license": "MIT",
+    "source": "https://github.com/3Hren/msgpack-rust",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "rustc_version",
+    "version": "0.4.1",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/djc/rustc-version-rs",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "rustix",
+    "version": "1.1.4",
+    "license": "Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT",
+    "source": "https://github.com/bytecodealliance/rustix",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "rustversion",
+    "version": "1.0.23",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://crates.io/crates/rustversion/1.0.23",
+    "evidence": "https://crates.io/api/v1/crates/rustversion/1.0.23"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "scopeguard",
+    "version": "1.2.0",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/bluss/scopeguard",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "semver",
+    "version": "1.0.28",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/dtolnay/semver",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "serde",
+    "version": "1.0.229",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/serde-rs/serde",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "serde_core",
+    "version": "1.0.229",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/serde-rs/serde",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "serde_derive",
+    "version": "1.0.229",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/serde-rs/serde",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "serde_json",
+    "version": "1.0.151",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/serde-rs/json",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "serde_spanned",
+    "version": "0.6.9",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/toml-rs/toml",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "serialport",
+    "version": "4.10.1",
+    "license": "MPL-2.0",
+    "source": "https://github.com/serialport/serialport-rs",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "sha2",
+    "version": "0.10.9",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/RustCrypto/hashes",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "sha2",
+    "version": "0.11.0",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/RustCrypto/hashes",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "sharded-slab",
+    "version": "0.1.7",
+    "license": "MIT",
+    "source": "https://github.com/hawkw/sharded-slab",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "signal-hook-registry",
+    "version": "1.4.8",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/vorner/signal-hook",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "signature",
+    "version": "3.0.0",
+    "license": "Apache-2.0 OR MIT",
+    "source": "https://github.com/RustCrypto/traits",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "slab",
+    "version": "0.4.12",
+    "license": "MIT",
+    "source": "https://crates.io/crates/slab/0.4.12",
+    "evidence": "https://crates.io/api/v1/crates/slab/0.4.12"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "smallvec",
+    "version": "1.16.0",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/servo/rust-smallvec",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "socket2",
+    "version": "0.6.5",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/rust-lang/socket2",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "strsim",
+    "version": "0.11.1",
+    "license": "MIT",
+    "source": "https://github.com/rapidfuzz/strsim-rs",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "subtle",
+    "version": "2.6.1",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/dalek-cryptography/subtle",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "syn",
+    "version": "2.0.119",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/dtolnay/syn",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "syn",
+    "version": "3.0.5",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/dtolnay/syn",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "tempfile",
+    "version": "3.27.0",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/Stebalien/tempfile",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "thiserror",
+    "version": "1.0.69",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/dtolnay/thiserror",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "thiserror",
+    "version": "2.0.20",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://crates.io/crates/thiserror/2.0.20",
+    "evidence": "https://crates.io/api/v1/crates/thiserror/2.0.20"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "thiserror-impl",
+    "version": "1.0.69",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/dtolnay/thiserror",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "thiserror-impl",
+    "version": "2.0.20",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://crates.io/crates/thiserror-impl/2.0.20",
+    "evidence": "https://crates.io/api/v1/crates/thiserror-impl/2.0.20"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "thread_local",
+    "version": "1.1.10",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/Amanieu/thread_local-rs",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "tokio",
+    "version": "1.53.1",
+    "license": "MIT",
+    "source": "https://github.com/tokio-rs/tokio",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "tokio-macros",
+    "version": "2.7.2",
+    "license": "MIT",
+    "source": "https://github.com/tokio-rs/tokio",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "tokio-serial",
+    "version": "5.5.0",
+    "license": "MIT",
+    "source": "https://github.com/berkowski/tokio-serial",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "tokio-util",
+    "version": "0.7.19",
+    "license": "MIT",
+    "source": "https://github.com/tokio-rs/tokio",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "toml",
+    "version": "0.8.23",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/toml-rs/toml",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "toml_datetime",
+    "version": "0.6.11",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/toml-rs/toml",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "toml_edit",
+    "version": "0.22.27",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/toml-rs/toml",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "toml_write",
+    "version": "0.1.2",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/toml-rs/toml",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "tracing",
+    "version": "0.1.44",
+    "license": "MIT",
+    "source": "https://github.com/tokio-rs/tracing",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "tracing-attributes",
+    "version": "0.1.31",
+    "license": "MIT",
+    "source": "https://github.com/tokio-rs/tracing",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "tracing-core",
+    "version": "0.1.36",
+    "license": "MIT",
+    "source": "https://github.com/tokio-rs/tracing",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "tracing-log",
+    "version": "0.2.0",
+    "license": "MIT",
+    "source": "https://github.com/tokio-rs/tracing",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "tracing-subscriber",
+    "version": "0.3.23",
+    "license": "MIT",
+    "source": "https://github.com/tokio-rs/tracing",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "typenum",
+    "version": "1.20.1",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/paholg/typenum",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "unescaper",
+    "version": "0.1.10",
+    "license": "MIT OR GPL-3.0-only",
+    "source": "https://crates.io/crates/unescaper/0.1.10",
+    "evidence": "https://crates.io/api/v1/crates/unescaper/0.1.10"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "unicode-ident",
+    "version": "1.0.24",
+    "license": "(MIT OR Apache-2.0) AND Unicode-3.0",
+    "source": "https://github.com/dtolnay/unicode-ident",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "utf8parse",
+    "version": "0.2.2",
+    "license": "Apache-2.0 OR MIT",
+    "source": "https://github.com/alacritty/vte",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "uuid",
+    "version": "1.26.0",
+    "license": "Apache-2.0 OR MIT",
+    "source": "https://github.com/uuid-rs/uuid",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "valuable",
+    "version": "0.1.1",
+    "license": "MIT",
+    "source": "https://crates.io/crates/valuable/0.1.1",
+    "evidence": "https://crates.io/api/v1/crates/valuable/0.1.1"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "version_check",
+    "version": "0.9.5",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/SergioBenitez/version_check",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "wasi",
+    "version": "0.11.1+wasi-snapshot-preview1",
+    "license": "Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT",
+    "source": "https://github.com/bytecodealliance/wasi",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "wasm-bindgen",
+    "version": "0.2.128",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://crates.io/crates/wasm-bindgen/0.2.128",
+    "evidence": "https://crates.io/api/v1/crates/wasm-bindgen/0.2.128"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "wasm-bindgen-macro",
+    "version": "0.2.128",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://crates.io/crates/wasm-bindgen-macro/0.2.128",
+    "evidence": "https://crates.io/api/v1/crates/wasm-bindgen-macro/0.2.128"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "wasm-bindgen-macro-support",
+    "version": "0.2.128",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://crates.io/crates/wasm-bindgen-macro-support/0.2.128",
+    "evidence": "https://crates.io/api/v1/crates/wasm-bindgen-macro-support/0.2.128"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "wasm-bindgen-shared",
+    "version": "0.2.128",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://crates.io/crates/wasm-bindgen-shared/0.2.128",
+    "evidence": "https://crates.io/api/v1/crates/wasm-bindgen-shared/0.2.128"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "windows-link",
+    "version": "0.2.1",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/microsoft/windows-rs",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "windows-sys",
+    "version": "0.52.0",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://crates.io/crates/windows-sys/0.52.0",
+    "evidence": "https://crates.io/api/v1/crates/windows-sys/0.52.0"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "windows-sys",
+    "version": "0.61.2",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://crates.io/crates/windows-sys/0.61.2",
+    "evidence": "https://crates.io/api/v1/crates/windows-sys/0.61.2"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "windows-targets",
+    "version": "0.52.6",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://crates.io/crates/windows-targets/0.52.6",
+    "evidence": "https://crates.io/api/v1/crates/windows-targets/0.52.6"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "windows_aarch64_gnullvm",
+    "version": "0.52.6",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://crates.io/crates/windows_aarch64_gnullvm/0.52.6",
+    "evidence": "https://crates.io/api/v1/crates/windows_aarch64_gnullvm/0.52.6"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "windows_aarch64_msvc",
+    "version": "0.52.6",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://crates.io/crates/windows_aarch64_msvc/0.52.6",
+    "evidence": "https://crates.io/api/v1/crates/windows_aarch64_msvc/0.52.6"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "windows_i686_gnu",
+    "version": "0.52.6",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://crates.io/crates/windows_i686_gnu/0.52.6",
+    "evidence": "https://crates.io/api/v1/crates/windows_i686_gnu/0.52.6"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "windows_i686_gnullvm",
+    "version": "0.52.6",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://crates.io/crates/windows_i686_gnullvm/0.52.6",
+    "evidence": "https://crates.io/api/v1/crates/windows_i686_gnullvm/0.52.6"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "windows_i686_msvc",
+    "version": "0.52.6",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://crates.io/crates/windows_i686_msvc/0.52.6",
+    "evidence": "https://crates.io/api/v1/crates/windows_i686_msvc/0.52.6"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "windows_x86_64_gnu",
+    "version": "0.52.6",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://crates.io/crates/windows_x86_64_gnu/0.52.6",
+    "evidence": "https://crates.io/api/v1/crates/windows_x86_64_gnu/0.52.6"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "windows_x86_64_gnullvm",
+    "version": "0.52.6",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://crates.io/crates/windows_x86_64_gnullvm/0.52.6",
+    "evidence": "https://crates.io/api/v1/crates/windows_x86_64_gnullvm/0.52.6"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "windows_x86_64_msvc",
+    "version": "0.52.6",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://crates.io/crates/windows_x86_64_msvc/0.52.6",
+    "evidence": "https://crates.io/api/v1/crates/windows_x86_64_msvc/0.52.6"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "winnow",
+    "version": "0.7.15",
+    "license": "MIT",
+    "source": "https://github.com/winnow-rs/winnow",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "x25519-dalek",
+    "version": "3.0.0",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/dalek-cryptography/curve25519-dalek/tree/main/x25519-dalek",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "zerocopy",
+    "version": "0.8.57",
+    "license": "BSD-2-Clause OR Apache-2.0 OR MIT",
+    "source": "https://github.com/google/zerocopy",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "zerocopy-derive",
+    "version": "0.8.57",
+    "license": "BSD-2-Clause OR Apache-2.0 OR MIT",
+    "source": "https://crates.io/crates/zerocopy-derive/0.8.57",
+    "evidence": "https://crates.io/api/v1/crates/zerocopy-derive/0.8.57"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "zeroize",
+    "version": "1.9.0",
+    "license": "Apache-2.0 OR MIT",
+    "source": "https://github.com/RustCrypto/utils",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "Rust lock",
+    "name": "zmij",
+    "version": "1.0.23",
+    "license": "MIT",
+    "source": "https://github.com/dtolnay/zmij",
+    "evidence": "exact cached Cargo.toml"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@cloudflare/kv-asset-handler",
+    "version": "0.5.0",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/cloudflare/workers-sdk",
+    "evidence": "bun.lock or exact installed package"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@cloudflare/unenv-preset",
+    "version": "2.16.2",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/cloudflare/workers-sdk",
+    "evidence": "bun.lock or exact installed package"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@cloudflare/workerd-darwin-64",
+    "version": "1.20260926.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/cloudflare/workerd",
+    "evidence": "https://registry.npmjs.org/%40cloudflare%2Fworkerd-darwin-64/1.20260926.1"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@cloudflare/workerd-darwin-arm64",
+    "version": "1.20260926.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/cloudflare/workerd",
+    "evidence": "bun.lock or exact installed package"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@cloudflare/workerd-linux-64",
+    "version": "1.20260926.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/cloudflare/workerd",
+    "evidence": "https://registry.npmjs.org/%40cloudflare%2Fworkerd-linux-64/1.20260926.1"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@cloudflare/workerd-linux-arm64",
+    "version": "1.20260926.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/cloudflare/workerd",
+    "evidence": "https://registry.npmjs.org/%40cloudflare%2Fworkerd-linux-arm64/1.20260926.1"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@cloudflare/workerd-windows-64",
+    "version": "1.20260926.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/cloudflare/workerd",
+    "evidence": "https://registry.npmjs.org/%40cloudflare%2Fworkerd-windows-64/1.20260926.1"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@cspotcode/source-map-support",
+    "version": "0.8.1",
+    "license": "MIT",
+    "source": "https://github.com/cspotcode/node-source-map-support",
+    "evidence": "bun.lock or exact installed package"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@emnapi/runtime",
+    "version": "1.11.3",
+    "license": "MIT",
+    "source": "https://github.com/toyobayashi/emnapi",
+    "evidence": "https://registry.npmjs.org/%40emnapi%2Fruntime/1.11.3"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@esbuild/aix-ppc64",
+    "version": "0.28.1",
+    "license": "MIT",
+    "source": "https://github.com/evanw/esbuild",
+    "evidence": "https://registry.npmjs.org/%40esbuild%2Faix-ppc64/0.28.1"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@esbuild/android-arm",
+    "version": "0.28.1",
+    "license": "MIT",
+    "source": "https://github.com/evanw/esbuild",
+    "evidence": "https://registry.npmjs.org/%40esbuild%2Fandroid-arm/0.28.1"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@esbuild/android-arm64",
+    "version": "0.28.1",
+    "license": "MIT",
+    "source": "https://github.com/evanw/esbuild",
+    "evidence": "https://registry.npmjs.org/%40esbuild%2Fandroid-arm64/0.28.1"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@esbuild/android-x64",
+    "version": "0.28.1",
+    "license": "MIT",
+    "source": "https://github.com/evanw/esbuild",
+    "evidence": "https://registry.npmjs.org/%40esbuild%2Fandroid-x64/0.28.1"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@esbuild/darwin-arm64",
+    "version": "0.28.1",
+    "license": "MIT",
+    "source": "https://github.com/evanw/esbuild",
+    "evidence": "bun.lock or exact installed package"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@esbuild/darwin-x64",
+    "version": "0.28.1",
+    "license": "MIT",
+    "source": "https://github.com/evanw/esbuild",
+    "evidence": "https://registry.npmjs.org/%40esbuild%2Fdarwin-x64/0.28.1"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@esbuild/freebsd-arm64",
+    "version": "0.28.1",
+    "license": "MIT",
+    "source": "https://github.com/evanw/esbuild",
+    "evidence": "https://registry.npmjs.org/%40esbuild%2Ffreebsd-arm64/0.28.1"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@esbuild/freebsd-x64",
+    "version": "0.28.1",
+    "license": "MIT",
+    "source": "https://github.com/evanw/esbuild",
+    "evidence": "https://registry.npmjs.org/%40esbuild%2Ffreebsd-x64/0.28.1"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@esbuild/linux-arm",
+    "version": "0.28.1",
+    "license": "MIT",
+    "source": "https://github.com/evanw/esbuild",
+    "evidence": "https://registry.npmjs.org/%40esbuild%2Flinux-arm/0.28.1"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@esbuild/linux-arm64",
+    "version": "0.28.1",
+    "license": "MIT",
+    "source": "https://github.com/evanw/esbuild",
+    "evidence": "https://registry.npmjs.org/%40esbuild%2Flinux-arm64/0.28.1"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@esbuild/linux-ia32",
+    "version": "0.28.1",
+    "license": "MIT",
+    "source": "https://github.com/evanw/esbuild",
+    "evidence": "https://registry.npmjs.org/%40esbuild%2Flinux-ia32/0.28.1"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@esbuild/linux-loong64",
+    "version": "0.28.1",
+    "license": "MIT",
+    "source": "https://github.com/evanw/esbuild",
+    "evidence": "https://registry.npmjs.org/%40esbuild%2Flinux-loong64/0.28.1"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@esbuild/linux-mips64el",
+    "version": "0.28.1",
+    "license": "MIT",
+    "source": "https://github.com/evanw/esbuild",
+    "evidence": "https://registry.npmjs.org/%40esbuild%2Flinux-mips64el/0.28.1"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@esbuild/linux-ppc64",
+    "version": "0.28.1",
+    "license": "MIT",
+    "source": "https://github.com/evanw/esbuild",
+    "evidence": "https://registry.npmjs.org/%40esbuild%2Flinux-ppc64/0.28.1"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@esbuild/linux-riscv64",
+    "version": "0.28.1",
+    "license": "MIT",
+    "source": "https://github.com/evanw/esbuild",
+    "evidence": "https://registry.npmjs.org/%40esbuild%2Flinux-riscv64/0.28.1"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@esbuild/linux-s390x",
+    "version": "0.28.1",
+    "license": "MIT",
+    "source": "https://github.com/evanw/esbuild",
+    "evidence": "https://registry.npmjs.org/%40esbuild%2Flinux-s390x/0.28.1"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@esbuild/linux-x64",
+    "version": "0.28.1",
+    "license": "MIT",
+    "source": "https://github.com/evanw/esbuild",
+    "evidence": "https://registry.npmjs.org/%40esbuild%2Flinux-x64/0.28.1"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@esbuild/netbsd-arm64",
+    "version": "0.28.1",
+    "license": "MIT",
+    "source": "https://github.com/evanw/esbuild",
+    "evidence": "https://registry.npmjs.org/%40esbuild%2Fnetbsd-arm64/0.28.1"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@esbuild/netbsd-x64",
+    "version": "0.28.1",
+    "license": "MIT",
+    "source": "https://github.com/evanw/esbuild",
+    "evidence": "https://registry.npmjs.org/%40esbuild%2Fnetbsd-x64/0.28.1"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@esbuild/openbsd-arm64",
+    "version": "0.28.1",
+    "license": "MIT",
+    "source": "https://github.com/evanw/esbuild",
+    "evidence": "https://registry.npmjs.org/%40esbuild%2Fopenbsd-arm64/0.28.1"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@esbuild/openbsd-x64",
+    "version": "0.28.1",
+    "license": "MIT",
+    "source": "https://github.com/evanw/esbuild",
+    "evidence": "https://registry.npmjs.org/%40esbuild%2Fopenbsd-x64/0.28.1"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@esbuild/openharmony-arm64",
+    "version": "0.28.1",
+    "license": "MIT",
+    "source": "https://github.com/evanw/esbuild",
+    "evidence": "https://registry.npmjs.org/%40esbuild%2Fopenharmony-arm64/0.28.1"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@esbuild/sunos-x64",
+    "version": "0.28.1",
+    "license": "MIT",
+    "source": "https://github.com/evanw/esbuild",
+    "evidence": "https://registry.npmjs.org/%40esbuild%2Fsunos-x64/0.28.1"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@esbuild/win32-arm64",
+    "version": "0.28.1",
+    "license": "MIT",
+    "source": "https://github.com/evanw/esbuild",
+    "evidence": "https://registry.npmjs.org/%40esbuild%2Fwin32-arm64/0.28.1"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@esbuild/win32-ia32",
+    "version": "0.28.1",
+    "license": "MIT",
+    "source": "https://github.com/evanw/esbuild",
+    "evidence": "https://registry.npmjs.org/%40esbuild%2Fwin32-ia32/0.28.1"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@esbuild/win32-x64",
+    "version": "0.28.1",
+    "license": "MIT",
+    "source": "https://github.com/evanw/esbuild",
+    "evidence": "https://registry.npmjs.org/%40esbuild%2Fwin32-x64/0.28.1"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@img/colour",
+    "version": "1.1.0",
+    "license": "MIT",
+    "source": "https://github.com/lovell/colour",
+    "evidence": "bun.lock or exact installed package"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@img/sharp-darwin-arm64",
+    "version": "0.35.4",
+    "license": "Apache-2.0",
+    "source": "https://github.com/lovell/sharp",
+    "evidence": "bun.lock or exact installed package"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@img/sharp-darwin-x64",
+    "version": "0.35.4",
+    "license": "Apache-2.0",
+    "source": "https://github.com/lovell/sharp",
+    "evidence": "https://registry.npmjs.org/%40img%2Fsharp-darwin-x64/0.35.4"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@img/sharp-freebsd-wasm32",
+    "version": "0.35.4",
+    "license": "Apache-2.0",
+    "source": "https://github.com/lovell/sharp",
+    "evidence": "https://registry.npmjs.org/%40img%2Fsharp-freebsd-wasm32/0.35.4"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@img/sharp-libvips-darwin-arm64",
+    "version": "1.3.3",
+    "license": "LGPL-3.0-or-later",
+    "source": "https://github.com/lovell/sharp-libvips",
+    "evidence": "bun.lock or exact installed package"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@img/sharp-libvips-darwin-x64",
+    "version": "1.3.3",
+    "license": "LGPL-3.0-or-later",
+    "source": "https://github.com/lovell/sharp-libvips",
+    "evidence": "https://registry.npmjs.org/%40img%2Fsharp-libvips-darwin-x64/1.3.3"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@img/sharp-libvips-linux-arm",
+    "version": "1.3.3",
+    "license": "LGPL-3.0-or-later",
+    "source": "https://github.com/lovell/sharp-libvips",
+    "evidence": "https://registry.npmjs.org/%40img%2Fsharp-libvips-linux-arm/1.3.3"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@img/sharp-libvips-linux-arm64",
+    "version": "1.3.3",
+    "license": "LGPL-3.0-or-later",
+    "source": "https://github.com/lovell/sharp-libvips",
+    "evidence": "https://registry.npmjs.org/%40img%2Fsharp-libvips-linux-arm64/1.3.3"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@img/sharp-libvips-linux-ppc64",
+    "version": "1.3.3",
+    "license": "LGPL-3.0-or-later",
+    "source": "https://github.com/lovell/sharp-libvips",
+    "evidence": "https://registry.npmjs.org/%40img%2Fsharp-libvips-linux-ppc64/1.3.3"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@img/sharp-libvips-linux-riscv64",
+    "version": "1.3.3",
+    "license": "LGPL-3.0-or-later",
+    "source": "https://github.com/lovell/sharp-libvips",
+    "evidence": "https://registry.npmjs.org/%40img%2Fsharp-libvips-linux-riscv64/1.3.3"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@img/sharp-libvips-linux-s390x",
+    "version": "1.3.3",
+    "license": "LGPL-3.0-or-later",
+    "source": "https://github.com/lovell/sharp-libvips",
+    "evidence": "https://registry.npmjs.org/%40img%2Fsharp-libvips-linux-s390x/1.3.3"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@img/sharp-libvips-linux-x64",
+    "version": "1.3.3",
+    "license": "LGPL-3.0-or-later",
+    "source": "https://github.com/lovell/sharp-libvips",
+    "evidence": "https://registry.npmjs.org/%40img%2Fsharp-libvips-linux-x64/1.3.3"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@img/sharp-libvips-linuxmusl-arm64",
+    "version": "1.3.3",
+    "license": "LGPL-3.0-or-later",
+    "source": "https://github.com/lovell/sharp-libvips",
+    "evidence": "https://registry.npmjs.org/%40img%2Fsharp-libvips-linuxmusl-arm64/1.3.3"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@img/sharp-libvips-linuxmusl-x64",
+    "version": "1.3.3",
+    "license": "LGPL-3.0-or-later",
+    "source": "https://github.com/lovell/sharp-libvips",
+    "evidence": "https://registry.npmjs.org/%40img%2Fsharp-libvips-linuxmusl-x64/1.3.3"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@img/sharp-linux-arm",
+    "version": "0.35.4",
+    "license": "Apache-2.0",
+    "source": "https://github.com/lovell/sharp",
+    "evidence": "https://registry.npmjs.org/%40img%2Fsharp-linux-arm/0.35.4"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@img/sharp-linux-arm64",
+    "version": "0.35.4",
+    "license": "Apache-2.0",
+    "source": "https://github.com/lovell/sharp",
+    "evidence": "https://registry.npmjs.org/%40img%2Fsharp-linux-arm64/0.35.4"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@img/sharp-linux-ppc64",
+    "version": "0.35.4",
+    "license": "Apache-2.0",
+    "source": "https://github.com/lovell/sharp",
+    "evidence": "https://registry.npmjs.org/%40img%2Fsharp-linux-ppc64/0.35.4"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@img/sharp-linux-riscv64",
+    "version": "0.35.4",
+    "license": "Apache-2.0",
+    "source": "https://github.com/lovell/sharp",
+    "evidence": "https://registry.npmjs.org/%40img%2Fsharp-linux-riscv64/0.35.4"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@img/sharp-linux-s390x",
+    "version": "0.35.4",
+    "license": "Apache-2.0",
+    "source": "https://github.com/lovell/sharp",
+    "evidence": "https://registry.npmjs.org/%40img%2Fsharp-linux-s390x/0.35.4"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@img/sharp-linux-x64",
+    "version": "0.35.4",
+    "license": "Apache-2.0",
+    "source": "https://github.com/lovell/sharp",
+    "evidence": "https://registry.npmjs.org/%40img%2Fsharp-linux-x64/0.35.4"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@img/sharp-linuxmusl-arm64",
+    "version": "0.35.4",
+    "license": "Apache-2.0",
+    "source": "https://github.com/lovell/sharp",
+    "evidence": "https://registry.npmjs.org/%40img%2Fsharp-linuxmusl-arm64/0.35.4"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@img/sharp-linuxmusl-x64",
+    "version": "0.35.4",
+    "license": "Apache-2.0",
+    "source": "https://github.com/lovell/sharp",
+    "evidence": "https://registry.npmjs.org/%40img%2Fsharp-linuxmusl-x64/0.35.4"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@img/sharp-wasm32",
+    "version": "0.35.4",
+    "license": "Apache-2.0 AND LGPL-3.0-or-later AND MIT",
+    "source": "https://github.com/lovell/sharp",
+    "evidence": "https://registry.npmjs.org/%40img%2Fsharp-wasm32/0.35.4"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@img/sharp-webcontainers-wasm32",
+    "version": "0.35.4",
+    "license": "Apache-2.0",
+    "source": "https://github.com/lovell/sharp",
+    "evidence": "https://registry.npmjs.org/%40img%2Fsharp-webcontainers-wasm32/0.35.4"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@img/sharp-win32-arm64",
+    "version": "0.35.4",
+    "license": "Apache-2.0 AND LGPL-3.0-or-later",
+    "source": "https://github.com/lovell/sharp",
+    "evidence": "https://registry.npmjs.org/%40img%2Fsharp-win32-arm64/0.35.4"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@img/sharp-win32-ia32",
+    "version": "0.35.4",
+    "license": "Apache-2.0 AND LGPL-3.0-or-later",
+    "source": "https://github.com/lovell/sharp",
+    "evidence": "https://registry.npmjs.org/%40img%2Fsharp-win32-ia32/0.35.4"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@img/sharp-win32-x64",
+    "version": "0.35.4",
+    "license": "Apache-2.0 AND LGPL-3.0-or-later",
+    "source": "https://github.com/lovell/sharp",
+    "evidence": "https://registry.npmjs.org/%40img%2Fsharp-win32-x64/0.35.4"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@jridgewell/resolve-uri",
+    "version": "3.1.2",
+    "license": "MIT",
+    "source": "https://github.com/jridgewell/resolve-uri",
+    "evidence": "bun.lock or exact installed package"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@jridgewell/sourcemap-codec",
+    "version": "1.6.0",
+    "license": "MIT",
+    "source": "https://github.com/jridgewell/sourcemaps",
+    "evidence": "bun.lock or exact installed package"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@jridgewell/trace-mapping",
+    "version": "0.3.9",
+    "license": "MIT",
+    "source": "https://github.com/jridgewell/trace-mapping",
+    "evidence": "bun.lock or exact installed package"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@oxc-project/types",
+    "version": "0.151.0",
+    "license": "MIT",
+    "source": "https://github.com/oxc-project/oxc",
+    "evidence": "bun.lock or exact installed package"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@poppinss/colors",
+    "version": "4.1.6",
+    "license": "MIT",
+    "source": "https://github.com/poppinss/colors",
+    "evidence": "bun.lock or exact installed package"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@poppinss/dumper",
+    "version": "0.6.5",
+    "license": "MIT",
+    "source": "https://github.com/poppinss/dumper",
+    "evidence": "bun.lock or exact installed package"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@poppinss/exception",
+    "version": "1.2.3",
+    "license": "MIT",
+    "source": "https://github.com/poppinss/exception",
+    "evidence": "bun.lock or exact installed package"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@rolldown/binding-android-arm-eabi",
+    "version": "1.2.11",
+    "license": "MIT",
+    "source": "https://github.com/rolldown/rolldown",
+    "evidence": "https://registry.npmjs.org/%40rolldown%2Fbinding-android-arm-eabi/1.2.11"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@rolldown/binding-android-arm64",
+    "version": "1.2.11",
+    "license": "MIT",
+    "source": "https://github.com/rolldown/rolldown",
+    "evidence": "https://registry.npmjs.org/%40rolldown%2Fbinding-android-arm64/1.2.11"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@rolldown/binding-darwin-arm64",
+    "version": "1.2.11",
+    "license": "MIT",
+    "source": "https://github.com/rolldown/rolldown",
+    "evidence": "bun.lock or exact installed package"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@rolldown/binding-darwin-x64",
+    "version": "1.2.11",
+    "license": "MIT",
+    "source": "https://github.com/rolldown/rolldown",
+    "evidence": "https://registry.npmjs.org/%40rolldown%2Fbinding-darwin-x64/1.2.11"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@rolldown/binding-freebsd-x64",
+    "version": "1.2.11",
+    "license": "MIT",
+    "source": "https://github.com/rolldown/rolldown",
+    "evidence": "https://registry.npmjs.org/%40rolldown%2Fbinding-freebsd-x64/1.2.11"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@rolldown/binding-linux-arm-gnueabihf",
+    "version": "1.2.11",
+    "license": "MIT",
+    "source": "https://github.com/rolldown/rolldown",
+    "evidence": "https://registry.npmjs.org/%40rolldown%2Fbinding-linux-arm-gnueabihf/1.2.11"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@rolldown/binding-linux-arm64-gnu",
+    "version": "1.2.11",
+    "license": "MIT",
+    "source": "https://github.com/rolldown/rolldown",
+    "evidence": "https://registry.npmjs.org/%40rolldown%2Fbinding-linux-arm64-gnu/1.2.11"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@rolldown/binding-linux-arm64-musl",
+    "version": "1.2.11",
+    "license": "MIT",
+    "source": "https://github.com/rolldown/rolldown",
+    "evidence": "https://registry.npmjs.org/%40rolldown%2Fbinding-linux-arm64-musl/1.2.11"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@rolldown/binding-linux-ppc64-gnu",
+    "version": "1.2.11",
+    "license": "MIT",
+    "source": "https://github.com/rolldown/rolldown",
+    "evidence": "https://registry.npmjs.org/%40rolldown%2Fbinding-linux-ppc64-gnu/1.2.11"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@rolldown/binding-linux-s390x-gnu",
+    "version": "1.2.11",
+    "license": "MIT",
+    "source": "https://github.com/rolldown/rolldown",
+    "evidence": "https://registry.npmjs.org/%40rolldown%2Fbinding-linux-s390x-gnu/1.2.11"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@rolldown/binding-linux-x64-gnu",
+    "version": "1.2.11",
+    "license": "MIT",
+    "source": "https://github.com/rolldown/rolldown",
+    "evidence": "https://registry.npmjs.org/%40rolldown%2Fbinding-linux-x64-gnu/1.2.11"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@rolldown/binding-linux-x64-musl",
+    "version": "1.2.11",
+    "license": "MIT",
+    "source": "https://github.com/rolldown/rolldown",
+    "evidence": "https://registry.npmjs.org/%40rolldown%2Fbinding-linux-x64-musl/1.2.11"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@rolldown/binding-openharmony-arm64",
+    "version": "1.2.11",
+    "license": "MIT",
+    "source": "https://github.com/rolldown/rolldown",
+    "evidence": "https://registry.npmjs.org/%40rolldown%2Fbinding-openharmony-arm64/1.2.11"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@rolldown/binding-win32-arm64-msvc",
+    "version": "1.2.11",
+    "license": "MIT",
+    "source": "https://github.com/rolldown/rolldown",
+    "evidence": "https://registry.npmjs.org/%40rolldown%2Fbinding-win32-arm64-msvc/1.2.11"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@rolldown/binding-win32-x64-msvc",
+    "version": "1.2.11",
+    "license": "MIT",
+    "source": "https://github.com/rolldown/rolldown",
+    "evidence": "https://registry.npmjs.org/%40rolldown%2Fbinding-win32-x64-msvc/1.2.11"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@rolldown/pluginutils",
+    "version": "1.0.1",
+    "license": "MIT",
+    "source": "https://github.com/rolldown/plugins",
+    "evidence": "bun.lock or exact installed package"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@sindresorhus/is",
+    "version": "7.2.0",
+    "license": "MIT",
+    "source": "sindresorhus/is",
+    "evidence": "bun.lock or exact installed package"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@speed-highlight/core",
+    "version": "1.2.24",
+    "license": "CC0-1.0",
+    "source": "https://github.com/speed-highlight/core",
+    "evidence": "bun.lock or exact installed package"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "@vitejs/plugin-react",
+    "version": "6.1.1",
+    "license": "MIT",
+    "source": "https://github.com/vitejs/vite-plugin-react",
+    "evidence": "bun.lock or exact installed package"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "blake3-wasm",
+    "version": "2.1.5",
+    "license": "MIT",
+    "source": "https://github.com/connor4312/blake3",
+    "evidence": "bun.lock or exact installed package"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "cookie",
+    "version": "1.1.1",
+    "license": "MIT",
+    "source": "jshttp/cookie",
+    "evidence": "bun.lock or exact installed package"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "detect-libc",
+    "version": "2.1.2",
+    "license": "Apache-2.0",
+    "source": "https://github.com/lovell/detect-libc",
+    "evidence": "bun.lock or exact installed package"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "error-stack-parser-es",
+    "version": "1.0.5",
+    "license": "MIT",
+    "source": "https://github.com/antfu/error-stack-parser-es",
+    "evidence": "bun.lock or exact installed package"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "esbuild",
+    "version": "0.28.1",
+    "license": "MIT",
+    "source": "https://github.com/evanw/esbuild",
+    "evidence": "bun.lock or exact installed package"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "fdir",
+    "version": "6.5.0",
+    "license": "MIT",
+    "source": "https://github.com/thecodrr/fdir",
+    "evidence": "bun.lock or exact installed package"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "fsevents",
+    "version": "2.3.3",
+    "license": "MIT",
+    "source": "https://github.com/fsevents/fsevents",
+    "evidence": "bun.lock or exact installed package"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "kleur",
+    "version": "4.1.5",
+    "license": "MIT",
+    "source": "lukeed/kleur",
+    "evidence": "bun.lock or exact installed package"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "lightningcss",
+    "version": "1.33.0",
+    "license": "MPL-2.0",
+    "source": "https://github.com/parcel-bundler/lightningcss",
+    "evidence": "bun.lock or exact installed package"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "lightningcss-android-arm64",
+    "version": "1.33.0",
+    "license": "MPL-2.0",
+    "source": "https://github.com/parcel-bundler/lightningcss",
+    "evidence": "https://registry.npmjs.org/lightningcss-android-arm64/1.33.0"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "lightningcss-darwin-arm64",
+    "version": "1.33.0",
+    "license": "MPL-2.0",
+    "source": "https://github.com/parcel-bundler/lightningcss",
+    "evidence": "bun.lock or exact installed package"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "lightningcss-darwin-x64",
+    "version": "1.33.0",
+    "license": "MPL-2.0",
+    "source": "https://github.com/parcel-bundler/lightningcss",
+    "evidence": "https://registry.npmjs.org/lightningcss-darwin-x64/1.33.0"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "lightningcss-freebsd-x64",
+    "version": "1.33.0",
+    "license": "MPL-2.0",
+    "source": "https://github.com/parcel-bundler/lightningcss",
+    "evidence": "https://registry.npmjs.org/lightningcss-freebsd-x64/1.33.0"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "lightningcss-linux-arm-gnueabihf",
+    "version": "1.33.0",
+    "license": "MPL-2.0",
+    "source": "https://github.com/parcel-bundler/lightningcss",
+    "evidence": "https://registry.npmjs.org/lightningcss-linux-arm-gnueabihf/1.33.0"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "lightningcss-linux-arm64-gnu",
+    "version": "1.33.0",
+    "license": "MPL-2.0",
+    "source": "https://github.com/parcel-bundler/lightningcss",
+    "evidence": "https://registry.npmjs.org/lightningcss-linux-arm64-gnu/1.33.0"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "lightningcss-linux-arm64-musl",
+    "version": "1.33.0",
+    "license": "MPL-2.0",
+    "source": "https://github.com/parcel-bundler/lightningcss",
+    "evidence": "https://registry.npmjs.org/lightningcss-linux-arm64-musl/1.33.0"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "lightningcss-linux-x64-gnu",
+    "version": "1.33.0",
+    "license": "MPL-2.0",
+    "source": "https://github.com/parcel-bundler/lightningcss",
+    "evidence": "https://registry.npmjs.org/lightningcss-linux-x64-gnu/1.33.0"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "lightningcss-linux-x64-musl",
+    "version": "1.33.0",
+    "license": "MPL-2.0",
+    "source": "https://github.com/parcel-bundler/lightningcss",
+    "evidence": "https://registry.npmjs.org/lightningcss-linux-x64-musl/1.33.0"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "lightningcss-win32-arm64-msvc",
+    "version": "1.33.0",
+    "license": "MPL-2.0",
+    "source": "https://github.com/parcel-bundler/lightningcss",
+    "evidence": "https://registry.npmjs.org/lightningcss-win32-arm64-msvc/1.33.0"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "lightningcss-win32-x64-msvc",
+    "version": "1.33.0",
+    "license": "MPL-2.0",
+    "source": "https://github.com/parcel-bundler/lightningcss",
+    "evidence": "https://registry.npmjs.org/lightningcss-win32-x64-msvc/1.33.0"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "miniflare",
+    "version": "5.20260926.0-alpha",
+    "license": "MIT",
+    "source": "https://github.com/cloudflare/workers-sdk",
+    "evidence": "bun.lock or exact installed package"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "nanoid",
+    "version": "3.3.19",
+    "license": "MIT",
+    "source": "ai/nanoid",
+    "evidence": "bun.lock or exact installed package"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "path-to-regexp",
+    "version": "6.3.0",
+    "license": "MIT",
+    "source": "https://github.com/pillarjs/path-to-regexp",
+    "evidence": "bun.lock or exact installed package"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "pathe",
+    "version": "2.0.3",
+    "license": "MIT",
+    "source": "unjs/pathe",
+    "evidence": "bun.lock or exact installed package"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "picocolors",
+    "version": "1.1.1",
+    "license": "ISC",
+    "source": "alexeyraspopov/picocolors",
+    "evidence": "bun.lock or exact installed package"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "picomatch",
+    "version": "4.0.7",
+    "license": "MIT",
+    "source": "micromatch/picomatch",
+    "evidence": "bun.lock or exact installed package"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "postcss",
+    "version": "8.5.28",
+    "license": "MIT",
+    "source": "postcss/postcss",
+    "evidence": "bun.lock or exact installed package"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "react",
+    "version": "19.3.0",
+    "license": "MIT",
+    "source": "https://github.com/react/react",
+    "evidence": "bun.lock or exact installed package"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "react-dom",
+    "version": "19.3.0",
+    "license": "MIT",
+    "source": "https://github.com/react/react",
+    "evidence": "bun.lock or exact installed package"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "rolldown",
+    "version": "1.2.11",
+    "license": "MIT",
+    "source": "https://github.com/rolldown/rolldown",
+    "evidence": "bun.lock or exact installed package"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "scheduler",
+    "version": "0.28.0",
+    "license": "MIT",
+    "source": "https://github.com/react/react",
+    "evidence": "bun.lock or exact installed package"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "semver",
+    "version": "7.8.5",
+    "license": "ISC",
+    "source": "https://github.com/npm/node-semver",
+    "evidence": "bun.lock or exact installed package"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "sharp",
+    "version": "0.35.4",
+    "license": "Apache-2.0",
+    "source": "https://github.com/lovell/sharp",
+    "evidence": "bun.lock or exact installed package"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "source-map-js",
+    "version": "1.2.1",
+    "license": "BSD-3-Clause",
+    "source": "7rulnik/source-map-js",
+    "evidence": "bun.lock or exact installed package"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "supports-color",
+    "version": "10.2.2",
+    "license": "MIT",
+    "source": "chalk/supports-color",
+    "evidence": "bun.lock or exact installed package"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "tinyglobby",
+    "version": "0.2.17",
+    "license": "MIT",
+    "source": "https://github.com/SuperchupuDev/tinyglobby",
+    "evidence": "bun.lock or exact installed package"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "tslib",
+    "version": "2.8.1",
+    "license": "0BSD",
+    "source": "https://github.com/Microsoft/tslib",
+    "evidence": "https://registry.npmjs.org/tslib/2.8.1"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "undici",
+    "version": "7.29.0",
+    "license": "MIT",
+    "source": "https://github.com/nodejs/undici",
+    "evidence": "bun.lock or exact installed package"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "unenv",
+    "version": "2.0.0-rc.24",
+    "license": "MIT",
+    "source": "unjs/unenv",
+    "evidence": "bun.lock or exact installed package"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "vite",
+    "version": "8.3.1",
+    "license": "MIT",
+    "source": "https://github.com/vitejs/vite",
+    "evidence": "bun.lock or exact installed package"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "workerd",
+    "version": "1.20260926.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/cloudflare/workerd",
+    "evidence": "bun.lock or exact installed package"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "wrangler",
+    "version": "4.143.0",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/cloudflare/workers-sdk",
+    "evidence": "bun.lock or exact installed package"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "ws",
+    "version": "8.21.0",
+    "license": "MIT",
+    "source": "https://github.com/websockets/ws",
+    "evidence": "bun.lock or exact installed package"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "youch",
+    "version": "4.1.0-beta.10",
+    "license": "MIT",
+    "source": "https://github.com/poppinss/youch",
+    "evidence": "bun.lock or exact installed package"
+  },
+  {
+    "scope": "landing-page lock",
+    "name": "youch-core",
+    "version": "0.3.3",
+    "license": "MIT",
+    "source": "https://github.com/poppinss/youch-core",
+    "evidence": "bun.lock or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@babel/code-frame",
+    "version": "7.29.7",
+    "license": "MIT",
+    "source": "https://github.com/babel/babel",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@babel/compat-data",
+    "version": "7.29.7",
+    "license": "MIT",
+    "source": "https://github.com/babel/babel",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@babel/core",
+    "version": "7.29.7",
+    "license": "MIT",
+    "source": "https://github.com/babel/babel",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@babel/generator",
+    "version": "7.29.8",
+    "license": "MIT",
+    "source": "https://github.com/babel/babel",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@babel/helper-compilation-targets",
+    "version": "7.29.7",
+    "license": "MIT",
+    "source": "https://github.com/babel/babel",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@babel/helper-globals",
+    "version": "7.29.7",
+    "license": "MIT",
+    "source": "https://github.com/babel/babel",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@babel/helper-module-imports",
+    "version": "7.29.7",
+    "license": "MIT",
+    "source": "https://github.com/babel/babel",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@babel/helper-module-transforms",
+    "version": "7.29.7",
+    "license": "MIT",
+    "source": "https://github.com/babel/babel",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@babel/helper-string-parser",
+    "version": "7.29.7",
+    "license": "MIT",
+    "source": "https://github.com/babel/babel",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@babel/helper-validator-identifier",
+    "version": "7.29.7",
+    "license": "MIT",
+    "source": "https://github.com/babel/babel",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@babel/helper-validator-option",
+    "version": "7.29.7",
+    "license": "MIT",
+    "source": "https://github.com/babel/babel",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@babel/helpers",
+    "version": "7.29.7",
+    "license": "MIT",
+    "source": "https://github.com/babel/babel",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@babel/parser",
+    "version": "7.29.9",
+    "license": "MIT",
+    "source": "https://github.com/babel/babel",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@babel/template",
+    "version": "7.29.7",
+    "license": "MIT",
+    "source": "https://github.com/babel/babel",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@babel/traverse",
+    "version": "7.29.8",
+    "license": "MIT",
+    "source": "https://github.com/babel/babel",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@babel/types",
+    "version": "7.29.8",
+    "license": "MIT",
+    "source": "https://github.com/babel/babel",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@cacheable/memory",
+    "version": "2.2.0",
+    "license": "MIT",
+    "source": "https://github.com/jaredwray/cacheable",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@cacheable/utils",
+    "version": "2.5.0",
+    "license": "MIT",
+    "source": "https://github.com/jaredwray/cacheable",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@esbuild/aix-ppc64",
+    "version": "0.28.2",
+    "license": "MIT",
+    "source": "https://www.npmjs.com/package/@esbuild/aix-ppc64/v/0.28.2",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@esbuild/android-arm",
+    "version": "0.28.2",
+    "license": "MIT",
+    "source": "https://www.npmjs.com/package/@esbuild/android-arm/v/0.28.2",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@esbuild/android-arm64",
+    "version": "0.28.2",
+    "license": "MIT",
+    "source": "https://www.npmjs.com/package/@esbuild/android-arm64/v/0.28.2",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@esbuild/android-x64",
+    "version": "0.28.2",
+    "license": "MIT",
+    "source": "https://www.npmjs.com/package/@esbuild/android-x64/v/0.28.2",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@esbuild/darwin-arm64",
+    "version": "0.28.2",
+    "license": "MIT",
+    "source": "https://github.com/evanw/esbuild",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@esbuild/darwin-x64",
+    "version": "0.28.2",
+    "license": "MIT",
+    "source": "https://www.npmjs.com/package/@esbuild/darwin-x64/v/0.28.2",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@esbuild/freebsd-arm64",
+    "version": "0.28.2",
+    "license": "MIT",
+    "source": "https://www.npmjs.com/package/@esbuild/freebsd-arm64/v/0.28.2",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@esbuild/freebsd-x64",
+    "version": "0.28.2",
+    "license": "MIT",
+    "source": "https://www.npmjs.com/package/@esbuild/freebsd-x64/v/0.28.2",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@esbuild/linux-arm",
+    "version": "0.28.2",
+    "license": "MIT",
+    "source": "https://www.npmjs.com/package/@esbuild/linux-arm/v/0.28.2",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@esbuild/linux-arm64",
+    "version": "0.28.2",
+    "license": "MIT",
+    "source": "https://www.npmjs.com/package/@esbuild/linux-arm64/v/0.28.2",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@esbuild/linux-ia32",
+    "version": "0.28.2",
+    "license": "MIT",
+    "source": "https://www.npmjs.com/package/@esbuild/linux-ia32/v/0.28.2",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@esbuild/linux-loong64",
+    "version": "0.28.2",
+    "license": "MIT",
+    "source": "https://www.npmjs.com/package/@esbuild/linux-loong64/v/0.28.2",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@esbuild/linux-mips64el",
+    "version": "0.28.2",
+    "license": "MIT",
+    "source": "https://www.npmjs.com/package/@esbuild/linux-mips64el/v/0.28.2",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@esbuild/linux-ppc64",
+    "version": "0.28.2",
+    "license": "MIT",
+    "source": "https://www.npmjs.com/package/@esbuild/linux-ppc64/v/0.28.2",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@esbuild/linux-riscv64",
+    "version": "0.28.2",
+    "license": "MIT",
+    "source": "https://www.npmjs.com/package/@esbuild/linux-riscv64/v/0.28.2",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@esbuild/linux-s390x",
+    "version": "0.28.2",
+    "license": "MIT",
+    "source": "https://www.npmjs.com/package/@esbuild/linux-s390x/v/0.28.2",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@esbuild/linux-x64",
+    "version": "0.28.2",
+    "license": "MIT",
+    "source": "https://www.npmjs.com/package/@esbuild/linux-x64/v/0.28.2",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@esbuild/netbsd-arm64",
+    "version": "0.28.2",
+    "license": "MIT",
+    "source": "https://www.npmjs.com/package/@esbuild/netbsd-arm64/v/0.28.2",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@esbuild/netbsd-x64",
+    "version": "0.28.2",
+    "license": "MIT",
+    "source": "https://www.npmjs.com/package/@esbuild/netbsd-x64/v/0.28.2",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@esbuild/openbsd-arm64",
+    "version": "0.28.2",
+    "license": "MIT",
+    "source": "https://www.npmjs.com/package/@esbuild/openbsd-arm64/v/0.28.2",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@esbuild/openbsd-x64",
+    "version": "0.28.2",
+    "license": "MIT",
+    "source": "https://www.npmjs.com/package/@esbuild/openbsd-x64/v/0.28.2",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@esbuild/openharmony-arm64",
+    "version": "0.28.2",
+    "license": "MIT",
+    "source": "https://www.npmjs.com/package/@esbuild/openharmony-arm64/v/0.28.2",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@esbuild/sunos-x64",
+    "version": "0.28.2",
+    "license": "MIT",
+    "source": "https://www.npmjs.com/package/@esbuild/sunos-x64/v/0.28.2",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@esbuild/win32-arm64",
+    "version": "0.28.2",
+    "license": "MIT",
+    "source": "https://www.npmjs.com/package/@esbuild/win32-arm64/v/0.28.2",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@esbuild/win32-ia32",
+    "version": "0.28.2",
+    "license": "MIT",
+    "source": "https://www.npmjs.com/package/@esbuild/win32-ia32/v/0.28.2",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@esbuild/win32-x64",
+    "version": "0.28.2",
+    "license": "MIT",
+    "source": "https://www.npmjs.com/package/@esbuild/win32-x64/v/0.28.2",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@eslint-community/eslint-utils",
+    "version": "4.10.1",
+    "license": "MIT",
+    "source": "https://github.com/eslint-community/eslint-utils",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "eslint-visitor-keys",
+    "version": "3.4.3",
+    "license": "Apache-2.0",
+    "source": "eslint/eslint-visitor-keys",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@eslint-community/regexpp",
+    "version": "4.12.2",
+    "license": "MIT",
+    "source": "https://github.com/eslint-community/regexpp",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@eslint/config-array",
+    "version": "0.23.5",
+    "license": "Apache-2.0",
+    "source": "https://github.com/eslint/rewrite",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@eslint/config-helpers",
+    "version": "0.7.0",
+    "license": "Apache-2.0",
+    "source": "https://github.com/eslint/rewrite",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@eslint/core",
+    "version": "1.2.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/eslint/rewrite",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@eslint/js",
+    "version": "10.0.1",
+    "license": "MIT",
+    "source": "https://github.com/eslint/eslint",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@eslint/object-schema",
+    "version": "3.0.5",
+    "license": "Apache-2.0",
+    "source": "https://github.com/eslint/rewrite",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@eslint/plugin-kit",
+    "version": "0.7.3",
+    "license": "Apache-2.0",
+    "source": "https://github.com/eslint/rewrite",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@humanfs/core",
+    "version": "0.19.2",
+    "license": "Apache-2.0",
+    "source": "https://github.com/humanwhocodes/humanfs",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@humanfs/node",
+    "version": "0.16.8",
+    "license": "Apache-2.0",
+    "source": "https://github.com/humanwhocodes/humanfs",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@humanfs/types",
+    "version": "0.15.0",
+    "license": "Apache-2.0",
+    "source": "https://github.com/humanwhocodes/humanfs",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@humanwhocodes/module-importer",
+    "version": "1.0.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/humanwhocodes/module-importer",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@humanwhocodes/retry",
+    "version": "0.4.3",
+    "license": "Apache-2.0",
+    "source": "https://github.com/humanwhocodes/retry",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@jridgewell/gen-mapping",
+    "version": "0.3.13",
+    "license": "MIT",
+    "source": "https://github.com/jridgewell/sourcemaps",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@jridgewell/remapping",
+    "version": "2.3.5",
+    "license": "MIT",
+    "source": "https://github.com/jridgewell/sourcemaps",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@jridgewell/resolve-uri",
+    "version": "3.1.2",
+    "license": "MIT",
+    "source": "https://github.com/jridgewell/resolve-uri",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@jridgewell/sourcemap-codec",
+    "version": "1.6.0",
+    "license": "MIT",
+    "source": "https://github.com/jridgewell/sourcemaps",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@jridgewell/trace-mapping",
+    "version": "0.3.31",
+    "license": "MIT",
+    "source": "https://github.com/jridgewell/sourcemaps",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@keyv/bigmap",
+    "version": "1.3.1",
+    "license": "MIT",
+    "source": "https://github.com/jaredwray/keyv",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@keyv/serialize",
+    "version": "1.1.1",
+    "license": "MIT",
+    "source": "https://github.com/jaredwray/keyv",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@napi-rs/lzma-linux-x64-gnu",
+    "version": "1.5.1",
+    "license": "MIT",
+    "source": "https://www.npmjs.com/package/@napi-rs/lzma-linux-x64-gnu/v/1.5.1",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@radix-ui/react-compose-refs",
+    "version": "1.1.5",
+    "license": "MIT",
+    "source": "https://github.com/radix-ui/primitives",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@radix-ui/react-icons",
+    "version": "1.3.2",
+    "license": "MIT",
+    "source": "https://www.npmjs.com/package/@radix-ui/react-icons/v/1.3.2",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@radix-ui/react-slot",
+    "version": "1.3.3",
+    "license": "MIT",
+    "source": "https://github.com/radix-ui/primitives",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@rolldown/pluginutils",
+    "version": "1.0.1",
+    "license": "MIT",
+    "source": "https://github.com/rolldown/plugins",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@rollup/rollup-android-arm-eabi",
+    "version": "4.63.5",
+    "license": "MIT",
+    "source": "https://www.npmjs.com/package/@rollup/rollup-android-arm-eabi/v/4.63.5",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@rollup/rollup-android-arm64",
+    "version": "4.63.5",
+    "license": "MIT",
+    "source": "https://www.npmjs.com/package/@rollup/rollup-android-arm64/v/4.63.5",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@rollup/rollup-darwin-arm64",
+    "version": "4.63.5",
+    "license": "MIT",
+    "source": "https://github.com/rollup/rollup",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@rollup/rollup-darwin-x64",
+    "version": "4.63.5",
+    "license": "MIT",
+    "source": "https://www.npmjs.com/package/@rollup/rollup-darwin-x64/v/4.63.5",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@rollup/rollup-freebsd-arm64",
+    "version": "4.63.5",
+    "license": "MIT",
+    "source": "https://www.npmjs.com/package/@rollup/rollup-freebsd-arm64/v/4.63.5",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@rollup/rollup-freebsd-x64",
+    "version": "4.63.5",
+    "license": "MIT",
+    "source": "https://www.npmjs.com/package/@rollup/rollup-freebsd-x64/v/4.63.5",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@rollup/rollup-linux-arm-gnueabihf",
+    "version": "4.63.5",
+    "license": "MIT",
+    "source": "https://www.npmjs.com/package/@rollup/rollup-linux-arm-gnueabihf/v/4.63.5",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@rollup/rollup-linux-arm-musleabihf",
+    "version": "4.63.5",
+    "license": "MIT",
+    "source": "https://www.npmjs.com/package/@rollup/rollup-linux-arm-musleabihf/v/4.63.5",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@rollup/rollup-linux-arm64-gnu",
+    "version": "4.63.5",
+    "license": "MIT",
+    "source": "https://www.npmjs.com/package/@rollup/rollup-linux-arm64-gnu/v/4.63.5",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@rollup/rollup-linux-arm64-musl",
+    "version": "4.63.5",
+    "license": "MIT",
+    "source": "https://www.npmjs.com/package/@rollup/rollup-linux-arm64-musl/v/4.63.5",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@rollup/rollup-linux-loong64-gnu",
+    "version": "4.63.5",
+    "license": "MIT",
+    "source": "https://www.npmjs.com/package/@rollup/rollup-linux-loong64-gnu/v/4.63.5",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@rollup/rollup-linux-loong64-musl",
+    "version": "4.63.5",
+    "license": "MIT",
+    "source": "https://www.npmjs.com/package/@rollup/rollup-linux-loong64-musl/v/4.63.5",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@rollup/rollup-linux-ppc64-gnu",
+    "version": "4.63.5",
+    "license": "MIT",
+    "source": "https://www.npmjs.com/package/@rollup/rollup-linux-ppc64-gnu/v/4.63.5",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@rollup/rollup-linux-ppc64-musl",
+    "version": "4.63.5",
+    "license": "MIT",
+    "source": "https://www.npmjs.com/package/@rollup/rollup-linux-ppc64-musl/v/4.63.5",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@rollup/rollup-linux-riscv64-gnu",
+    "version": "4.63.5",
+    "license": "MIT",
+    "source": "https://www.npmjs.com/package/@rollup/rollup-linux-riscv64-gnu/v/4.63.5",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@rollup/rollup-linux-riscv64-musl",
+    "version": "4.63.5",
+    "license": "MIT",
+    "source": "https://www.npmjs.com/package/@rollup/rollup-linux-riscv64-musl/v/4.63.5",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@rollup/rollup-linux-s390x-gnu",
+    "version": "4.63.5",
+    "license": "MIT",
+    "source": "https://www.npmjs.com/package/@rollup/rollup-linux-s390x-gnu/v/4.63.5",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@rollup/rollup-linux-x64-gnu",
+    "version": "4.63.5",
+    "license": "MIT",
+    "source": "https://www.npmjs.com/package/@rollup/rollup-linux-x64-gnu/v/4.63.5",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@rollup/rollup-linux-x64-musl",
+    "version": "4.63.5",
+    "license": "MIT",
+    "source": "https://www.npmjs.com/package/@rollup/rollup-linux-x64-musl/v/4.63.5",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@rollup/rollup-openbsd-x64",
+    "version": "4.63.5",
+    "license": "MIT",
+    "source": "https://www.npmjs.com/package/@rollup/rollup-openbsd-x64/v/4.63.5",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@rollup/rollup-openharmony-arm64",
+    "version": "4.63.5",
+    "license": "MIT",
+    "source": "https://www.npmjs.com/package/@rollup/rollup-openharmony-arm64/v/4.63.5",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@rollup/rollup-win32-arm64-msvc",
+    "version": "4.63.5",
+    "license": "MIT",
+    "source": "https://www.npmjs.com/package/@rollup/rollup-win32-arm64-msvc/v/4.63.5",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@rollup/rollup-win32-ia32-msvc",
+    "version": "4.63.5",
+    "license": "MIT",
+    "source": "https://www.npmjs.com/package/@rollup/rollup-win32-ia32-msvc/v/4.63.5",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@rollup/rollup-win32-x64-gnu",
+    "version": "4.63.5",
+    "license": "MIT",
+    "source": "https://www.npmjs.com/package/@rollup/rollup-win32-x64-gnu/v/4.63.5",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@rollup/rollup-win32-x64-msvc",
+    "version": "4.63.5",
+    "license": "MIT",
+    "source": "https://www.npmjs.com/package/@rollup/rollup-win32-x64-msvc/v/4.63.5",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@swc/core",
+    "version": "1.16.2",
+    "license": "Apache-2.0",
+    "source": "https://github.com/swc-project/swc",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@swc/core-darwin-arm64",
+    "version": "1.16.2",
+    "license": "Apache-2.0 AND MIT",
+    "source": "https://github.com/swc-project/swc",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@swc/core-darwin-x64",
+    "version": "1.16.2",
+    "license": "Apache-2.0 AND MIT",
+    "source": "https://www.npmjs.com/package/@swc/core-darwin-x64/v/1.16.2",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@swc/core-linux-arm-gnueabihf",
+    "version": "1.16.2",
+    "license": "Apache-2.0",
+    "source": "https://www.npmjs.com/package/@swc/core-linux-arm-gnueabihf/v/1.16.2",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@swc/core-linux-arm64-gnu",
+    "version": "1.16.2",
+    "license": "Apache-2.0 AND MIT",
+    "source": "https://www.npmjs.com/package/@swc/core-linux-arm64-gnu/v/1.16.2",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@swc/core-linux-arm64-musl",
+    "version": "1.16.2",
+    "license": "Apache-2.0 AND MIT",
+    "source": "https://www.npmjs.com/package/@swc/core-linux-arm64-musl/v/1.16.2",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@swc/core-linux-ppc64-gnu",
+    "version": "1.16.2",
+    "license": "Apache-2.0 AND MIT",
+    "source": "https://www.npmjs.com/package/@swc/core-linux-ppc64-gnu/v/1.16.2",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@swc/core-linux-s390x-gnu",
+    "version": "1.16.2",
+    "license": "Apache-2.0 AND MIT",
+    "source": "https://www.npmjs.com/package/@swc/core-linux-s390x-gnu/v/1.16.2",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@swc/core-linux-x64-gnu",
+    "version": "1.16.2",
+    "license": "Apache-2.0 AND MIT",
+    "source": "https://www.npmjs.com/package/@swc/core-linux-x64-gnu/v/1.16.2",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@swc/core-linux-x64-musl",
+    "version": "1.16.2",
+    "license": "Apache-2.0 AND MIT",
+    "source": "https://www.npmjs.com/package/@swc/core-linux-x64-musl/v/1.16.2",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@swc/core-win32-arm64-msvc",
+    "version": "1.16.2",
+    "license": "Apache-2.0 AND MIT",
+    "source": "https://www.npmjs.com/package/@swc/core-win32-arm64-msvc/v/1.16.2",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@swc/core-win32-ia32-msvc",
+    "version": "1.16.2",
+    "license": "Apache-2.0 AND MIT",
+    "source": "https://www.npmjs.com/package/@swc/core-win32-ia32-msvc/v/1.16.2",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@swc/core-win32-x64-msvc",
+    "version": "1.16.2",
+    "license": "Apache-2.0 AND MIT",
+    "source": "https://www.npmjs.com/package/@swc/core-win32-x64-msvc/v/1.16.2",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@swc/counter",
+    "version": "0.1.3",
+    "license": "Apache-2.0",
+    "source": "https://github.com/swc-project/pkgs",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@swc/types",
+    "version": "0.1.28",
+    "license": "Apache-2.0",
+    "source": "https://github.com/swc-project/swc",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@tailwindcss/node",
+    "version": "4.3.3",
+    "license": "MIT",
+    "source": "https://github.com/tailwindlabs/tailwindcss",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@tailwindcss/oxide",
+    "version": "4.3.3",
+    "license": "MIT",
+    "source": "https://github.com/tailwindlabs/tailwindcss",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@tailwindcss/oxide-android-arm64",
+    "version": "4.3.3",
+    "license": "MIT",
+    "source": "https://www.npmjs.com/package/@tailwindcss/oxide-android-arm64/v/4.3.3",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@tailwindcss/oxide-darwin-arm64",
+    "version": "4.3.3",
+    "license": "MIT",
+    "source": "https://github.com/tailwindlabs/tailwindcss",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@tailwindcss/oxide-darwin-x64",
+    "version": "4.3.3",
+    "license": "MIT",
+    "source": "https://www.npmjs.com/package/@tailwindcss/oxide-darwin-x64/v/4.3.3",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@tailwindcss/oxide-freebsd-x64",
+    "version": "4.3.3",
+    "license": "MIT",
+    "source": "https://www.npmjs.com/package/@tailwindcss/oxide-freebsd-x64/v/4.3.3",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@tailwindcss/oxide-linux-arm-gnueabihf",
+    "version": "4.3.3",
+    "license": "MIT",
+    "source": "https://www.npmjs.com/package/@tailwindcss/oxide-linux-arm-gnueabihf/v/4.3.3",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@tailwindcss/oxide-linux-arm64-gnu",
+    "version": "4.3.3",
+    "license": "MIT",
+    "source": "https://www.npmjs.com/package/@tailwindcss/oxide-linux-arm64-gnu/v/4.3.3",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@tailwindcss/oxide-linux-arm64-musl",
+    "version": "4.3.3",
+    "license": "MIT",
+    "source": "https://www.npmjs.com/package/@tailwindcss/oxide-linux-arm64-musl/v/4.3.3",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@tailwindcss/oxide-linux-x64-gnu",
+    "version": "4.3.3",
+    "license": "MIT",
+    "source": "https://www.npmjs.com/package/@tailwindcss/oxide-linux-x64-gnu/v/4.3.3",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@tailwindcss/oxide-linux-x64-musl",
+    "version": "4.3.3",
+    "license": "MIT",
+    "source": "https://www.npmjs.com/package/@tailwindcss/oxide-linux-x64-musl/v/4.3.3",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@tailwindcss/oxide-wasm32-wasi",
+    "version": "4.3.3",
+    "license": "MIT",
+    "source": "https://www.npmjs.com/package/@tailwindcss/oxide-wasm32-wasi/v/4.3.3",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@tailwindcss/oxide-win32-arm64-msvc",
+    "version": "4.3.3",
+    "license": "MIT",
+    "source": "https://www.npmjs.com/package/@tailwindcss/oxide-win32-arm64-msvc/v/4.3.3",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@tailwindcss/oxide-win32-x64-msvc",
+    "version": "4.3.3",
+    "license": "MIT",
+    "source": "https://www.npmjs.com/package/@tailwindcss/oxide-win32-x64-msvc/v/4.3.3",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@tailwindcss/vite",
+    "version": "4.3.3",
+    "license": "MIT",
+    "source": "https://github.com/tailwindlabs/tailwindcss",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@types/esrecurse",
+    "version": "4.3.1",
+    "license": "MIT",
+    "source": "https://github.com/DefinitelyTyped/DefinitelyTyped",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@types/estree",
+    "version": "1.0.9",
+    "license": "MIT",
+    "source": "https://github.com/DefinitelyTyped/DefinitelyTyped",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@types/json-schema",
+    "version": "7.0.15",
+    "license": "MIT",
+    "source": "https://github.com/DefinitelyTyped/DefinitelyTyped",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@types/node",
+    "version": "25.9.8",
+    "license": "MIT",
+    "source": "https://github.com/DefinitelyTyped/DefinitelyTyped",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@types/react",
+    "version": "19.3.0",
+    "license": "MIT",
+    "source": "https://github.com/DefinitelyTyped/DefinitelyTyped",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@types/react-dom",
+    "version": "19.3.0",
+    "license": "MIT",
+    "source": "https://github.com/DefinitelyTyped/DefinitelyTyped",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@typescript-eslint/eslint-plugin",
+    "version": "8.70.1",
+    "license": "MIT",
+    "source": "https://github.com/typescript-eslint/typescript-eslint",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "ignore",
+    "version": "7.0.10",
+    "license": "MIT",
+    "source": "https://github.com/kaelzhang/node-ignore",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@typescript-eslint/parser",
+    "version": "8.70.1",
+    "license": "MIT",
+    "source": "https://github.com/typescript-eslint/typescript-eslint",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@typescript-eslint/project-service",
+    "version": "8.70.1",
+    "license": "MIT",
+    "source": "https://github.com/typescript-eslint/typescript-eslint",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@typescript-eslint/scope-manager",
+    "version": "8.70.1",
+    "license": "MIT",
+    "source": "https://github.com/typescript-eslint/typescript-eslint",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@typescript-eslint/tsconfig-utils",
+    "version": "8.70.1",
+    "license": "MIT",
+    "source": "https://github.com/typescript-eslint/typescript-eslint",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@typescript-eslint/type-utils",
+    "version": "8.70.1",
+    "license": "MIT",
+    "source": "https://github.com/typescript-eslint/typescript-eslint",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@typescript-eslint/types",
+    "version": "8.70.1",
+    "license": "MIT",
+    "source": "https://github.com/typescript-eslint/typescript-eslint",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@typescript-eslint/typescript-estree",
+    "version": "8.70.1",
+    "license": "MIT",
+    "source": "https://github.com/typescript-eslint/typescript-eslint",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "semver",
+    "version": "7.8.5",
+    "license": "ISC",
+    "source": "https://github.com/npm/node-semver",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@typescript-eslint/utils",
+    "version": "8.70.1",
+    "license": "MIT",
+    "source": "https://github.com/typescript-eslint/typescript-eslint",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@typescript-eslint/visitor-keys",
+    "version": "8.70.1",
+    "license": "MIT",
+    "source": "https://github.com/typescript-eslint/typescript-eslint",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "@vitejs/plugin-react-swc",
+    "version": "4.3.3",
+    "license": "MIT",
+    "source": "https://github.com/vitejs/vite-plugin-react",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "acorn",
+    "version": "8.18.0",
+    "license": "MIT",
+    "source": "https://github.com/acornjs/acorn",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "acorn-jsx",
+    "version": "5.3.2",
+    "license": "MIT",
+    "source": "https://github.com/acornjs/acorn-jsx",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "ajv",
+    "version": "6.15.0",
+    "license": "MIT",
+    "source": "https://github.com/ajv-validator/ajv",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "balanced-match",
+    "version": "4.0.4",
+    "license": "MIT",
+    "source": "https://github.com/juliangruber/balanced-match",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "baseline-browser-mapping",
+    "version": "2.11.26",
+    "license": "Apache-2.0",
+    "source": "https://github.com/web-platform-dx/baseline-browser-mapping",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "brace-expansion",
+    "version": "5.0.12",
+    "license": "MIT",
+    "source": "https://github.com/juliangruber/brace-expansion",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "browserslist",
+    "version": "4.29.1",
+    "license": "MIT",
+    "source": "browserslist/browserslist",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "cacheable",
+    "version": "2.5.0",
+    "license": "MIT",
+    "source": "https://github.com/jaredwray/cacheable",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "caniuse-lite",
+    "version": "1.0.30001812",
+    "license": "CC-BY-4.0",
+    "source": "browserslist/caniuse-lite",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "class-variance-authority",
+    "version": "0.7.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/joe-bell/cva",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "clsx",
+    "version": "2.1.1",
+    "license": "MIT",
+    "source": "lukeed/clsx",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "convert-source-map",
+    "version": "2.0.0",
+    "license": "MIT",
+    "source": "https://github.com/thlorenz/convert-source-map",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "cookie",
+    "version": "1.1.1",
+    "license": "MIT",
+    "source": "jshttp/cookie",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "cross-spawn",
+    "version": "7.0.6",
+    "license": "MIT",
+    "source": "git@github.com:moxystudio/node-cross-spawn",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "csstype",
+    "version": "3.2.3",
+    "license": "MIT",
+    "source": "https://github.com/frenic/csstype",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "debug",
+    "version": "4.4.3",
+    "license": "MIT",
+    "source": "https://github.com/debug-js/debug",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "deep-is",
+    "version": "0.1.4",
+    "license": "MIT",
+    "source": "http://github.com/thlorenz/deep-is",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "detect-libc",
+    "version": "2.1.2",
+    "license": "Apache-2.0",
+    "source": "https://github.com/lovell/detect-libc",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "electron-to-chromium",
+    "version": "1.5.439",
+    "license": "ISC",
+    "source": "https://github.com/Kilian/electron-to-chromium",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "enhanced-resolve",
+    "version": "5.25.1",
+    "license": "MIT",
+    "source": "https://github.com/webpack/enhanced-resolve",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "esbuild",
+    "version": "0.28.2",
+    "license": "MIT",
+    "source": "https://github.com/evanw/esbuild",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "escalade",
+    "version": "3.2.0",
+    "license": "MIT",
+    "source": "lukeed/escalade",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "escape-string-regexp",
+    "version": "4.0.0",
+    "license": "MIT",
+    "source": "sindresorhus/escape-string-regexp",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "eslint",
+    "version": "10.11.0",
+    "license": "MIT",
+    "source": "eslint/eslint",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "eslint-plugin-react-hooks",
+    "version": "7.1.1",
+    "license": "MIT",
+    "source": "https://github.com/facebook/react",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "eslint-plugin-react-refresh",
+    "version": "0.5.7",
+    "license": "MIT",
+    "source": "github:ArnaudBarre/eslint-plugin-react-refresh",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "eslint-scope",
+    "version": "9.1.2",
+    "license": "BSD-2-Clause",
+    "source": "https://github.com/eslint/js",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "eslint-visitor-keys",
+    "version": "5.0.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/eslint/js",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "espree",
+    "version": "11.2.0",
+    "license": "BSD-2-Clause",
+    "source": "https://github.com/eslint/js",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "esquery",
+    "version": "1.7.0",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/estools/esquery",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "esrecurse",
+    "version": "4.3.0",
+    "license": "BSD-2-Clause",
+    "source": "https://github.com/estools/esrecurse",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "estraverse",
+    "version": "5.3.0",
+    "license": "BSD-2-Clause",
+    "source": "http://github.com/estools/estraverse",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "esutils",
+    "version": "2.0.3",
+    "license": "BSD-2-Clause",
+    "source": "http://github.com/estools/esutils",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "fast-deep-equal",
+    "version": "3.1.3",
+    "license": "MIT",
+    "source": "https://github.com/epoberezkin/fast-deep-equal",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "fast-json-stable-stringify",
+    "version": "2.1.0",
+    "license": "MIT",
+    "source": "https://github.com/epoberezkin/fast-json-stable-stringify",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "fast-levenshtein",
+    "version": "2.0.6",
+    "license": "MIT",
+    "source": "https://github.com/hiddentao/fast-levenshtein",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "fdir",
+    "version": "6.5.0",
+    "license": "MIT",
+    "source": "https://github.com/thecodrr/fdir",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "file-entry-cache",
+    "version": "11.1.5",
+    "license": "MIT",
+    "source": "https://github.com/jaredwray/cacheable",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "find-up",
+    "version": "5.0.0",
+    "license": "MIT",
+    "source": "sindresorhus/find-up",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "flat-cache",
+    "version": "6.1.23",
+    "license": "MIT",
+    "source": "https://github.com/jaredwray/cacheable",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "flatted",
+    "version": "3.4.4",
+    "license": "ISC",
+    "source": "https://github.com/WebReflection/flatted",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "fsevents",
+    "version": "2.3.3",
+    "license": "MIT",
+    "source": "https://github.com/fsevents/fsevents",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "gensync",
+    "version": "1.0.0-beta.2",
+    "license": "MIT",
+    "source": "https://github.com/loganfsmyth/gensync",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "glob-parent",
+    "version": "6.0.2",
+    "license": "ISC",
+    "source": "gulpjs/glob-parent",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "globals",
+    "version": "17.12.0",
+    "license": "MIT",
+    "source": "sindresorhus/globals",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "graceful-fs",
+    "version": "4.2.11",
+    "license": "ISC",
+    "source": "https://github.com/isaacs/node-graceful-fs",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "hashery",
+    "version": "1.5.1",
+    "license": "MIT",
+    "source": "https://github.com/jaredwray/hashery",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "hermes-estree",
+    "version": "0.25.1",
+    "license": "MIT",
+    "source": "git@github.com:facebook/hermes",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "hermes-parser",
+    "version": "0.25.1",
+    "license": "MIT",
+    "source": "git@github.com:facebook/hermes",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "hookified",
+    "version": "1.15.1",
+    "license": "MIT",
+    "source": "https://github.com/jaredwray/hookified",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "ignore",
+    "version": "5.3.2",
+    "license": "MIT",
+    "source": "git@github.com:kaelzhang/node-ignore",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "imurmurhash",
+    "version": "0.1.4",
+    "license": "MIT",
+    "source": "https://github.com/jensyt/imurmurhash-js",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "is-extglob",
+    "version": "2.1.1",
+    "license": "MIT",
+    "source": "jonschlinkert/is-extglob",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "is-glob",
+    "version": "4.0.3",
+    "license": "MIT",
+    "source": "micromatch/is-glob",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "isexe",
+    "version": "2.0.0",
+    "license": "ISC",
+    "source": "https://github.com/isaacs/isexe",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "jiti",
+    "version": "2.7.0",
+    "license": "MIT",
+    "source": "unjs/jiti",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "js-tokens",
+    "version": "4.0.0",
+    "license": "MIT",
+    "source": "lydell/js-tokens",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "jsesc",
+    "version": "3.1.0",
+    "license": "MIT",
+    "source": "https://github.com/mathiasbynens/jsesc",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "json-schema-traverse",
+    "version": "0.4.1",
+    "license": "MIT",
+    "source": "https://github.com/epoberezkin/json-schema-traverse",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "json-stable-stringify-without-jsonify",
+    "version": "1.0.1",
+    "license": "MIT",
+    "source": "https://github.com/samn/json-stable-stringify",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "json5",
+    "version": "2.2.3",
+    "license": "MIT",
+    "source": "https://github.com/json5/json5",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "keyv",
+    "version": "5.6.0",
+    "license": "MIT",
+    "source": "https://github.com/jaredwray/keyv",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "levn",
+    "version": "0.4.1",
+    "license": "MIT",
+    "source": "https://github.com/gkz/levn",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "lightningcss",
+    "version": "1.32.0",
+    "license": "MPL-2.0",
+    "source": "https://github.com/parcel-bundler/lightningcss",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "lightningcss-android-arm64",
+    "version": "1.32.0",
+    "license": "MPL-2.0",
+    "source": "https://www.npmjs.com/package/lightningcss-android-arm64/v/1.32.0",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "lightningcss-darwin-arm64",
+    "version": "1.32.0",
+    "license": "MPL-2.0",
+    "source": "https://github.com/parcel-bundler/lightningcss",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "lightningcss-darwin-x64",
+    "version": "1.32.0",
+    "license": "MPL-2.0",
+    "source": "https://www.npmjs.com/package/lightningcss-darwin-x64/v/1.32.0",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "lightningcss-freebsd-x64",
+    "version": "1.32.0",
+    "license": "MPL-2.0",
+    "source": "https://www.npmjs.com/package/lightningcss-freebsd-x64/v/1.32.0",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "lightningcss-linux-arm-gnueabihf",
+    "version": "1.32.0",
+    "license": "MPL-2.0",
+    "source": "https://www.npmjs.com/package/lightningcss-linux-arm-gnueabihf/v/1.32.0",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "lightningcss-linux-arm64-gnu",
+    "version": "1.32.0",
+    "license": "MPL-2.0",
+    "source": "https://www.npmjs.com/package/lightningcss-linux-arm64-gnu/v/1.32.0",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "lightningcss-linux-arm64-musl",
+    "version": "1.32.0",
+    "license": "MPL-2.0",
+    "source": "https://www.npmjs.com/package/lightningcss-linux-arm64-musl/v/1.32.0",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "lightningcss-linux-x64-gnu",
+    "version": "1.32.0",
+    "license": "MPL-2.0",
+    "source": "https://www.npmjs.com/package/lightningcss-linux-x64-gnu/v/1.32.0",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "lightningcss-linux-x64-musl",
+    "version": "1.32.0",
+    "license": "MPL-2.0",
+    "source": "https://www.npmjs.com/package/lightningcss-linux-x64-musl/v/1.32.0",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "lightningcss-win32-arm64-msvc",
+    "version": "1.32.0",
+    "license": "MPL-2.0",
+    "source": "https://www.npmjs.com/package/lightningcss-win32-arm64-msvc/v/1.32.0",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "lightningcss-win32-x64-msvc",
+    "version": "1.32.0",
+    "license": "MPL-2.0",
+    "source": "https://www.npmjs.com/package/lightningcss-win32-x64-msvc/v/1.32.0",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "locate-path",
+    "version": "6.0.0",
+    "license": "MIT",
+    "source": "sindresorhus/locate-path",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "lru-cache",
+    "version": "5.1.1",
+    "license": "ISC",
+    "source": "https://github.com/isaacs/node-lru-cache",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "lucide-react",
+    "version": "0.574.0",
+    "license": "ISC",
+    "source": "https://github.com/lucide-icons/lucide",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "magic-string",
+    "version": "0.30.21",
+    "license": "MIT",
+    "source": "https://github.com/Rich-Harris/magic-string",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "minimatch",
+    "version": "10.2.6",
+    "license": "BlueOak-1.0.0",
+    "source": "git@github.com:isaacs/minimatch",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "ms",
+    "version": "2.1.3",
+    "license": "MIT",
+    "source": "vercel/ms",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "nanoid",
+    "version": "3.3.19",
+    "license": "MIT",
+    "source": "ai/nanoid",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "natural-compare",
+    "version": "1.4.0",
+    "license": "MIT",
+    "source": "https://github.com/litejs/natural-compare-lite",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "node-releases",
+    "version": "2.0.57",
+    "license": "MIT",
+    "source": "https://github.com/chicoxyzzy/node-releases",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "optionator",
+    "version": "0.9.4",
+    "license": "MIT",
+    "source": "https://github.com/gkz/optionator",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "p-limit",
+    "version": "3.1.0",
+    "license": "MIT",
+    "source": "sindresorhus/p-limit",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "p-locate",
+    "version": "5.0.0",
+    "license": "MIT",
+    "source": "sindresorhus/p-locate",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "path-exists",
+    "version": "4.0.0",
+    "license": "MIT",
+    "source": "sindresorhus/path-exists",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "path-key",
+    "version": "3.1.1",
+    "license": "MIT",
+    "source": "sindresorhus/path-key",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "picocolors",
+    "version": "1.1.1",
+    "license": "ISC",
+    "source": "alexeyraspopov/picocolors",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "picomatch",
+    "version": "4.0.7",
+    "license": "MIT",
+    "source": "micromatch/picomatch",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "postcss",
+    "version": "8.5.28",
+    "license": "MIT",
+    "source": "postcss/postcss",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "prelude-ls",
+    "version": "1.2.1",
+    "license": "MIT",
+    "source": "https://github.com/gkz/prelude-ls",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "punycode",
+    "version": "2.3.1",
+    "license": "MIT",
+    "source": "https://github.com/mathiasbynens/punycode.js",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "qified",
+    "version": "0.10.1",
+    "license": "MIT",
+    "source": "https://github.com/jaredwray/qified",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "hookified",
+    "version": "2.2.0",
+    "license": "MIT",
+    "source": "https://github.com/jaredwray/hookified",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "react",
+    "version": "19.3.0",
+    "license": "MIT",
+    "source": "https://github.com/react/react",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "react-dom",
+    "version": "19.3.0",
+    "license": "MIT",
+    "source": "https://github.com/react/react",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "react-router",
+    "version": "7.18.4",
+    "license": "MIT",
+    "source": "https://github.com/remix-run/react-router",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "rollup",
+    "version": "4.63.5",
+    "license": "MIT",
+    "source": "https://github.com/rollup/rollup",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "scheduler",
+    "version": "0.28.0",
+    "license": "MIT",
+    "source": "https://github.com/react/react",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "semver",
+    "version": "6.3.1",
+    "license": "ISC",
+    "source": "https://github.com/npm/node-semver",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "set-cookie-parser",
+    "version": "2.7.2",
+    "license": "MIT",
+    "source": "nfriedly/set-cookie-parser",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "shebang-command",
+    "version": "2.0.0",
+    "license": "MIT",
+    "source": "kevva/shebang-command",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "shebang-regex",
+    "version": "3.0.0",
+    "license": "MIT",
+    "source": "sindresorhus/shebang-regex",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "source-map-js",
+    "version": "1.2.1",
+    "license": "BSD-3-Clause",
+    "source": "7rulnik/source-map-js",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "tailwind-merge",
+    "version": "3.7.0",
+    "license": "MIT",
+    "source": "https://github.com/dcastil/tailwind-merge",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "tailwindcss",
+    "version": "4.3.3",
+    "license": "MIT",
+    "source": "https://github.com/tailwindlabs/tailwindcss",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "tapable",
+    "version": "2.3.3",
+    "license": "MIT",
+    "source": "http://github.com/webpack/tapable",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "tinyglobby",
+    "version": "0.2.17",
+    "license": "MIT",
+    "source": "https://github.com/SuperchupuDev/tinyglobby",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "ts-api-utils",
+    "version": "2.5.0",
+    "license": "MIT",
+    "source": "https://github.com/JoshuaKGoldberg/ts-api-utils",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "tw-animate-css",
+    "version": "1.4.0",
+    "license": "MIT",
+    "source": "Wombosvideo/tw-animate-css",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "type-check",
+    "version": "0.4.0",
+    "license": "MIT",
+    "source": "https://github.com/gkz/type-check",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "typescript",
+    "version": "5.9.3",
+    "license": "Apache-2.0",
+    "source": "https://github.com/microsoft/TypeScript",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "typescript-eslint",
+    "version": "8.70.1",
+    "license": "MIT",
+    "source": "https://github.com/typescript-eslint/typescript-eslint",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "undici-types",
+    "version": "7.24.6",
+    "license": "MIT",
+    "source": "https://github.com/nodejs/undici",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "update-browserslist-db",
+    "version": "1.3.3",
+    "license": "MIT",
+    "source": "browserslist/update-db",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "uri-js",
+    "version": "4.4.1",
+    "license": "BSD-2-Clause",
+    "source": "http://github.com/garycourt/uri-js",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "vite",
+    "version": "7.3.6",
+    "license": "MIT",
+    "source": "https://github.com/vitejs/vite",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "which",
+    "version": "2.0.2",
+    "license": "ISC",
+    "source": "https://github.com/isaacs/node-which",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "word-wrap",
+    "version": "1.2.5",
+    "license": "MIT",
+    "source": "jonschlinkert/word-wrap",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "yallist",
+    "version": "3.1.1",
+    "license": "ISC",
+    "source": "https://github.com/isaacs/yallist",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "yocto-queue",
+    "version": "0.1.0",
+    "license": "MIT",
+    "source": "sindresorhus/yocto-queue",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "zod",
+    "version": "4.6.5",
+    "license": "MIT",
+    "source": "https://github.com/colinhacks/zod",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "pitch-page-jacob lock",
+    "name": "zod-validation-error",
+    "version": "4.0.2",
+    "license": "MIT",
+    "source": "https://github.com/causaly/zod-validation-error",
+    "evidence": "package-lock.json or exact installed package"
+  },
+  {
+    "scope": "Java catalog",
+    "name": "ch.qos.logback:logback-classic",
+    "version": "1.5.18",
+    "license": "EPL-1.0 OR LGPL-2.1-only",
+    "source": "https://central.sonatype.com/artifact/ch.qos.logback/logback-classic/1.5.18",
+    "evidence": "https://repo.maven.apache.org/maven2/ch/qos/logback/logback-parent/1.5.18/logback-parent-1.5.18.pom",
+    "license_names": [
+      "Eclipse Public License - v 1.0",
+      "GNU Lesser General Public License"
+    ]
+  },
+  {
+    "scope": "Java catalog",
+    "name": "com.auth0:java-jwt",
+    "version": "4.5.0",
+    "license": "MIT",
+    "source": "https://central.sonatype.com/artifact/com.auth0/java-jwt/4.5.0",
+    "evidence": "https://repo.maven.apache.org/maven2/com/auth0/java-jwt/4.5.0/java-jwt-4.5.0.pom",
+    "license_names": [
+      "The MIT License (MIT)"
+    ]
+  },
+  {
+    "scope": "Java catalog",
+    "name": "com.github.ben-manes.caffeine:caffeine",
+    "version": "3.2.2",
+    "license": "Apache-2.0",
+    "source": "https://central.sonatype.com/artifact/com.github.ben-manes.caffeine/caffeine/3.2.2",
+    "evidence": "https://repo.maven.apache.org/maven2/com/github/ben-manes/caffeine/caffeine/3.2.2/caffeine-3.2.2.pom",
+    "license_names": [
+      "Apache License, Version 2.0"
+    ]
+  },
+  {
+    "scope": "Java catalog",
+    "name": "com.google.code.gson:gson",
+    "version": "2.13.1",
+    "license": "Apache-2.0",
+    "source": "https://central.sonatype.com/artifact/com.google.code.gson/gson/2.13.1",
+    "evidence": "https://repo.maven.apache.org/maven2/com/google/code/gson/gson/2.13.1/gson-2.13.1.pom",
+    "license_names": [
+      "Apache-2.0"
+    ]
+  },
+  {
+    "scope": "Java catalog",
+    "name": "com.google.protobuf:protobuf-java",
+    "version": "4.32.1",
+    "license": "BSD-3-Clause",
+    "source": "https://central.sonatype.com/artifact/com.google.protobuf/protobuf-java/4.32.1",
+    "evidence": "https://repo.maven.apache.org/maven2/com/google/protobuf/protobuf-parent/4.32.1/protobuf-parent-4.32.1.pom",
+    "license_names": [
+      "BSD-3-Clause"
+    ]
+  },
+  {
+    "scope": "Java catalog",
+    "name": "org.slf4j:slf4j-api",
+    "version": "2.0.16",
+    "license": "MIT",
+    "source": "https://central.sonatype.com/artifact/org.slf4j/slf4j-api/2.0.16",
+    "evidence": "https://repo.maven.apache.org/maven2/org/slf4j/slf4j-bom/2.0.16/slf4j-bom-2.0.16.pom",
+    "license_names": [
+      "MIT License"
+    ]
+  },
+  {
+    "scope": "Java catalog",
+    "name": "com.squareup.okhttp3:okhttp",
+    "version": "5.3.0",
+    "license": "Apache-2.0",
+    "source": "https://central.sonatype.com/artifact/com.squareup.okhttp3/okhttp/5.3.0",
+    "evidence": "https://repo.maven.apache.org/maven2/com/squareup/okhttp3/okhttp/5.3.0/okhttp-5.3.0.pom",
+    "license_names": [
+      "The Apache Software License, Version 2.0"
+    ]
+  },
+  {
+    "scope": "Java catalog",
+    "name": "com.squareup.okhttp3:logging-interceptor",
+    "version": "5.3.0",
+    "license": "Apache-2.0",
+    "source": "https://central.sonatype.com/artifact/com.squareup.okhttp3/logging-interceptor/5.3.0",
+    "evidence": "https://repo.maven.apache.org/maven2/com/squareup/okhttp3/logging-interceptor/5.3.0/logging-interceptor-5.3.0.pom",
+    "license_names": [
+      "The Apache Software License, Version 2.0"
+    ]
+  },
+  {
+    "scope": "Java catalog",
+    "name": "io.grpc:grpc-protobuf",
+    "version": "1.77.0",
+    "license": "Apache-2.0",
+    "source": "https://central.sonatype.com/artifact/io.grpc/grpc-protobuf/1.77.0",
+    "evidence": "https://repo.maven.apache.org/maven2/io/grpc/grpc-protobuf/1.77.0/grpc-protobuf-1.77.0.pom",
+    "license_names": [
+      "Apache 2.0"
+    ]
+  },
+  {
+    "scope": "Java catalog",
+    "name": "io.grpc:grpc-services",
+    "version": "1.77.0",
+    "license": "Apache-2.0",
+    "source": "https://central.sonatype.com/artifact/io.grpc/grpc-services/1.77.0",
+    "evidence": "https://repo.maven.apache.org/maven2/io/grpc/grpc-services/1.77.0/grpc-services-1.77.0.pom",
+    "license_names": [
+      "Apache 2.0"
+    ]
+  },
+  {
+    "scope": "Java catalog",
+    "name": "jakarta.persistence:jakarta.persistence-api",
+    "version": "3.1.0",
+    "license": "EPL-2.0 OR BSD-3-Clause",
+    "source": "https://central.sonatype.com/artifact/jakarta.persistence/jakarta.persistence-api/3.1.0",
+    "evidence": "https://repo.maven.apache.org/maven2/jakarta/persistence/jakarta.persistence-api/3.1.0/jakarta.persistence-api-3.1.0.pom",
+    "license_names": [
+      "Eclipse Public License v. 2.0",
+      "Eclipse Distribution License v. 1.0"
+    ]
+  },
+  {
+    "scope": "Java catalog",
+    "name": "org.hibernate.orm:hibernate-core",
+    "version": "6.6.29.Final",
+    "license": "LGPL-2.1-or-later",
+    "source": "https://central.sonatype.com/artifact/org.hibernate.orm/hibernate-core/6.6.29.Final",
+    "evidence": "https://repo.maven.apache.org/maven2/org/hibernate/orm/hibernate-core/6.6.29.Final/hibernate-core-6.6.29.Final.pom",
+    "license_names": [
+      "GNU Library General Public License v2.1 or later"
+    ]
+  },
+  {
+    "scope": "Java catalog",
+    "name": "org.liquibase:liquibase-core",
+    "version": "4.33.0",
+    "license": "Apache-2.0",
+    "source": "https://central.sonatype.com/artifact/org.liquibase/liquibase-core/4.33.0",
+    "evidence": "https://repo.maven.apache.org/maven2/org/liquibase/liquibase-core/4.33.0/liquibase-core-4.33.0.pom",
+    "license_names": [
+      "Apache License, Version 2.0"
+    ]
+  },
+  {
+    "scope": "Java catalog",
+    "name": "org.postgresql:postgresql",
+    "version": "42.7.4",
+    "license": "BSD-2-Clause",
+    "source": "https://central.sonatype.com/artifact/org.postgresql/postgresql/42.7.4",
+    "evidence": "https://repo.maven.apache.org/maven2/org/postgresql/postgresql/42.7.4/postgresql-42.7.4.pom",
+    "license_names": [
+      "BSD-2-Clause"
+    ]
+  },
+  {
+    "scope": "Java catalog",
+    "name": "org.xerial:sqlite-jdbc",
+    "version": "3.49.1.0",
+    "license": "Apache-2.0 AND BSD-2-Clause",
+    "source": "https://central.sonatype.com/artifact/org.xerial/sqlite-jdbc/3.49.1.0",
+    "evidence": "https://repo.maven.apache.org/maven2/org/xerial/sqlite-jdbc/3.49.1.0/sqlite-jdbc-3.49.1.0.pom; bundled native notices: https://github.com/xerial/sqlite-jdbc/blob/3.49.1.0/LICENSE",
+    "license_names": [
+      "The Apache Software License, Version 2.0"
+    ]
+  },
+  {
+    "scope": "Java catalog",
+    "name": "junit:junit",
+    "version": "4.13.2",
+    "license": "EPL-1.0",
+    "source": "https://central.sonatype.com/artifact/junit/junit/4.13.2",
+    "evidence": "https://repo.maven.apache.org/maven2/junit/junit/4.13.2/junit-4.13.2.pom",
+    "license_names": [
+      "Eclipse Public License 1.0"
+    ]
+  },
+  {
+    "scope": "Java catalog",
+    "name": "org.mapstruct:mapstruct",
+    "version": "1.6.3",
+    "license": "Apache-2.0",
+    "source": "https://central.sonatype.com/artifact/org.mapstruct/mapstruct/1.6.3",
+    "evidence": "https://repo.maven.apache.org/maven2/org/mapstruct/mapstruct/1.6.3/mapstruct-1.6.3.pom",
+    "license_names": [
+      "The Apache Software License, Version 2.0"
+    ]
+  },
+  {
+    "scope": "Java catalog",
+    "name": "org.mapstruct:mapstruct-processor",
+    "version": "1.6.3",
+    "license": "Apache-2.0",
+    "source": "https://central.sonatype.com/artifact/org.mapstruct/mapstruct-processor/1.6.3",
+    "evidence": "https://repo.maven.apache.org/maven2/org/mapstruct/mapstruct-processor/1.6.3/mapstruct-processor-1.6.3.pom",
+    "license_names": [
+      "The Apache Software License, Version 2.0"
+    ]
+  },
+  {
+    "scope": "Java catalog",
+    "name": "org.springframework.boot:spring-boot",
+    "version": "3.5.8",
+    "license": "Apache-2.0",
+    "source": "https://central.sonatype.com/artifact/org.springframework.boot/spring-boot/3.5.8",
+    "evidence": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot/3.5.8/spring-boot-3.5.8.pom",
+    "license_names": [
+      "Apache License, Version 2.0"
+    ]
+  },
+  {
+    "scope": "Java catalog",
+    "name": "org.springframework.boot:spring-boot-autoconfigure",
+    "version": "3.5.8",
+    "license": "Apache-2.0",
+    "source": "https://central.sonatype.com/artifact/org.springframework.boot/spring-boot-autoconfigure/3.5.8",
+    "evidence": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-autoconfigure/3.5.8/spring-boot-autoconfigure-3.5.8.pom",
+    "license_names": [
+      "Apache License, Version 2.0"
+    ]
+  },
+  {
+    "scope": "Java catalog",
+    "name": "org.springframework.boot:spring-boot-configuration-processor",
+    "version": "3.5.8",
+    "license": "Apache-2.0",
+    "source": "https://central.sonatype.com/artifact/org.springframework.boot/spring-boot-configuration-processor/3.5.8",
+    "evidence": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-configuration-processor/3.5.8/spring-boot-configuration-processor-3.5.8.pom",
+    "license_names": [
+      "Apache License, Version 2.0"
+    ]
+  },
+  {
+    "scope": "Java catalog",
+    "name": "org.springframework.boot:spring-boot-loader",
+    "version": "3.5.8",
+    "license": "Apache-2.0",
+    "source": "https://central.sonatype.com/artifact/org.springframework.boot/spring-boot-loader/3.5.8",
+    "evidence": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-loader/3.5.8/spring-boot-loader-3.5.8.pom",
+    "license_names": [
+      "Apache License, Version 2.0"
+    ]
+  },
+  {
+    "scope": "Java catalog",
+    "name": "org.springframework.boot:spring-boot-loader-tools",
+    "version": "3.5.8",
+    "license": "Apache-2.0",
+    "source": "https://central.sonatype.com/artifact/org.springframework.boot/spring-boot-loader-tools/3.5.8",
+    "evidence": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-loader-tools/3.5.8/spring-boot-loader-tools-3.5.8.pom",
+    "license_names": [
+      "Apache License, Version 2.0"
+    ]
+  },
+  {
+    "scope": "Java catalog",
+    "name": "org.springframework.boot:spring-boot-actuator",
+    "version": "3.5.8",
+    "license": "Apache-2.0",
+    "source": "https://central.sonatype.com/artifact/org.springframework.boot/spring-boot-actuator/3.5.8",
+    "evidence": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-actuator/3.5.8/spring-boot-actuator-3.5.8.pom",
+    "license_names": [
+      "Apache License, Version 2.0"
+    ]
+  },
+  {
+    "scope": "Java catalog",
+    "name": "org.springframework.boot:spring-boot-actuator-autoconfigure",
+    "version": "3.5.8",
+    "license": "Apache-2.0",
+    "source": "https://central.sonatype.com/artifact/org.springframework.boot/spring-boot-actuator-autoconfigure/3.5.8",
+    "evidence": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-actuator-autoconfigure/3.5.8/spring-boot-actuator-autoconfigure-3.5.8.pom",
+    "license_names": [
+      "Apache License, Version 2.0"
+    ]
+  },
+  {
+    "scope": "Java catalog",
+    "name": "org.springframework.boot:spring-boot-starter",
+    "version": "3.5.8",
+    "license": "Apache-2.0",
+    "source": "https://central.sonatype.com/artifact/org.springframework.boot/spring-boot-starter/3.5.8",
+    "evidence": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter/3.5.8/spring-boot-starter-3.5.8.pom",
+    "license_names": [
+      "Apache License, Version 2.0"
+    ]
+  },
+  {
+    "scope": "Java catalog",
+    "name": "org.springframework.boot:spring-boot-starter-actuator",
+    "version": "3.5.8",
+    "license": "Apache-2.0",
+    "source": "https://central.sonatype.com/artifact/org.springframework.boot/spring-boot-starter-actuator/3.5.8",
+    "evidence": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-actuator/3.5.8/spring-boot-starter-actuator-3.5.8.pom",
+    "license_names": [
+      "Apache License, Version 2.0"
+    ]
+  },
+  {
+    "scope": "Java catalog",
+    "name": "org.springframework.boot:spring-boot-starter-cache",
+    "version": "3.5.8",
+    "license": "Apache-2.0",
+    "source": "https://central.sonatype.com/artifact/org.springframework.boot/spring-boot-starter-cache/3.5.8",
+    "evidence": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-cache/3.5.8/spring-boot-starter-cache-3.5.8.pom",
+    "license_names": [
+      "Apache License, Version 2.0"
+    ]
+  },
+  {
+    "scope": "Java catalog",
+    "name": "org.springframework.boot:spring-boot-starter-data-jpa",
+    "version": "3.5.8",
+    "license": "Apache-2.0",
+    "source": "https://central.sonatype.com/artifact/org.springframework.boot/spring-boot-starter-data-jpa/3.5.8",
+    "evidence": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-data-jpa/3.5.8/spring-boot-starter-data-jpa-3.5.8.pom",
+    "license_names": [
+      "Apache License, Version 2.0"
+    ]
+  },
+  {
+    "scope": "Java catalog",
+    "name": "org.springframework.boot:spring-boot-starter-freemarker",
+    "version": "3.5.8",
+    "license": "Apache-2.0",
+    "source": "https://central.sonatype.com/artifact/org.springframework.boot/spring-boot-starter-freemarker/3.5.8",
+    "evidence": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-freemarker/3.5.8/spring-boot-starter-freemarker-3.5.8.pom",
+    "license_names": [
+      "Apache License, Version 2.0"
+    ]
+  },
+  {
+    "scope": "Java catalog",
+    "name": "org.springframework.boot:spring-boot-starter-jdbc",
+    "version": "3.5.8",
+    "license": "Apache-2.0",
+    "source": "https://central.sonatype.com/artifact/org.springframework.boot/spring-boot-starter-jdbc/3.5.8",
+    "evidence": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-jdbc/3.5.8/spring-boot-starter-jdbc-3.5.8.pom",
+    "license_names": [
+      "Apache License, Version 2.0"
+    ]
+  },
+  {
+    "scope": "Java catalog",
+    "name": "org.springframework.boot:spring-boot-starter-jetty",
+    "version": "3.5.8",
+    "license": "Apache-2.0",
+    "source": "https://central.sonatype.com/artifact/org.springframework.boot/spring-boot-starter-jetty/3.5.8",
+    "evidence": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-jetty/3.5.8/spring-boot-starter-jetty-3.5.8.pom",
+    "license_names": [
+      "Apache License, Version 2.0"
+    ]
+  },
+  {
+    "scope": "Java catalog",
+    "name": "org.springframework.boot:spring-boot-starter-logging",
+    "version": "3.5.8",
+    "license": "Apache-2.0",
+    "source": "https://central.sonatype.com/artifact/org.springframework.boot/spring-boot-starter-logging/3.5.8",
+    "evidence": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-logging/3.5.8/spring-boot-starter-logging-3.5.8.pom",
+    "license_names": [
+      "Apache License, Version 2.0"
+    ]
+  },
+  {
+    "scope": "Java catalog",
+    "name": "org.springframework.boot:spring-boot-starter-oauth2-client",
+    "version": "3.5.8",
+    "license": "Apache-2.0",
+    "source": "https://central.sonatype.com/artifact/org.springframework.boot/spring-boot-starter-oauth2-client/3.5.8",
+    "evidence": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-oauth2-client/3.5.8/spring-boot-starter-oauth2-client-3.5.8.pom",
+    "license_names": [
+      "Apache License, Version 2.0"
+    ]
+  },
+  {
+    "scope": "Java catalog",
+    "name": "org.springframework.boot:spring-boot-starter-oauth2-resource-server",
+    "version": "3.5.8",
+    "license": "Apache-2.0",
+    "source": "https://central.sonatype.com/artifact/org.springframework.boot/spring-boot-starter-oauth2-resource-server/3.5.8",
+    "evidence": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-oauth2-resource-server/3.5.8/spring-boot-starter-oauth2-resource-server-3.5.8.pom",
+    "license_names": [
+      "Apache License, Version 2.0"
+    ]
+  },
+  {
+    "scope": "Java catalog",
+    "name": "org.springframework.boot:spring-boot-starter-security",
+    "version": "3.5.8",
+    "license": "Apache-2.0",
+    "source": "https://central.sonatype.com/artifact/org.springframework.boot/spring-boot-starter-security/3.5.8",
+    "evidence": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-security/3.5.8/spring-boot-starter-security-3.5.8.pom",
+    "license_names": [
+      "Apache License, Version 2.0"
+    ]
+  },
+  {
+    "scope": "Java catalog",
+    "name": "org.springframework.boot:spring-boot-starter-test",
+    "version": "3.5.8",
+    "license": "Apache-2.0",
+    "source": "https://central.sonatype.com/artifact/org.springframework.boot/spring-boot-starter-test/3.5.8",
+    "evidence": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-test/3.5.8/spring-boot-starter-test-3.5.8.pom",
+    "license_names": [
+      "Apache License, Version 2.0"
+    ]
+  },
+  {
+    "scope": "Java catalog",
+    "name": "org.springframework.boot:spring-boot-starter-thymeleaf",
+    "version": "3.5.8",
+    "license": "Apache-2.0",
+    "source": "https://central.sonatype.com/artifact/org.springframework.boot/spring-boot-starter-thymeleaf/3.5.8",
+    "evidence": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-thymeleaf/3.5.8/spring-boot-starter-thymeleaf-3.5.8.pom",
+    "license_names": [
+      "Apache License, Version 2.0"
+    ]
+  },
+  {
+    "scope": "Java catalog",
+    "name": "org.springframework.boot:spring-boot-starter-validation",
+    "version": "3.5.8",
+    "license": "Apache-2.0",
+    "source": "https://central.sonatype.com/artifact/org.springframework.boot/spring-boot-starter-validation/3.5.8",
+    "evidence": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-validation/3.5.8/spring-boot-starter-validation-3.5.8.pom",
+    "license_names": [
+      "Apache License, Version 2.0"
+    ]
+  },
+  {
+    "scope": "Java catalog",
+    "name": "org.springframework.boot:spring-boot-starter-web",
+    "version": "3.5.8",
+    "license": "Apache-2.0",
+    "source": "https://central.sonatype.com/artifact/org.springframework.boot/spring-boot-starter-web/3.5.8",
+    "evidence": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-web/3.5.8/spring-boot-starter-web-3.5.8.pom",
+    "license_names": [
+      "Apache License, Version 2.0"
+    ]
+  },
+  {
+    "scope": "Java catalog",
+    "name": "org.springframework.boot:spring-boot-test",
+    "version": "3.5.8",
+    "license": "Apache-2.0",
+    "source": "https://central.sonatype.com/artifact/org.springframework.boot/spring-boot-test/3.5.8",
+    "evidence": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-test/3.5.8/spring-boot-test-3.5.8.pom",
+    "license_names": [
+      "Apache License, Version 2.0"
+    ]
+  },
+  {
+    "scope": "Java catalog",
+    "name": "org.springframework.boot:spring-boot-test-autoconfigure",
+    "version": "3.5.8",
+    "license": "Apache-2.0",
+    "source": "https://central.sonatype.com/artifact/org.springframework.boot/spring-boot-test-autoconfigure/3.5.8",
+    "evidence": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-test-autoconfigure/3.5.8/spring-boot-test-autoconfigure-3.5.8.pom",
+    "license_names": [
+      "Apache License, Version 2.0"
+    ]
+  },
+  {
+    "scope": "Java catalog",
+    "name": "org.springframework.cloud:spring-cloud-starter-gateway-server-webmvc",
+    "version": "4.3.2",
+    "license": "Apache-2.0",
+    "source": "https://central.sonatype.com/artifact/org.springframework.cloud/spring-cloud-starter-gateway-server-webmvc/4.3.2",
+    "evidence": "https://repo.maven.apache.org/maven2/org/springframework/cloud/spring-cloud-starter-gateway-server-webmvc/4.3.2/spring-cloud-starter-gateway-server-webmvc-4.3.2.pom",
+    "license_names": [
+      "Apache License, Version 2.0"
+    ]
+  },
+  {
+    "scope": "Java catalog",
+    "name": "org.springframework.grpc:spring-grpc-spring-boot-starter",
+    "version": "0.12.0",
+    "license": "Apache-2.0",
+    "source": "https://central.sonatype.com/artifact/org.springframework.grpc/spring-grpc-spring-boot-starter/0.12.0",
+    "evidence": "https://repo.maven.apache.org/maven2/org/springframework/grpc/spring-grpc-spring-boot-starter/0.12.0/spring-grpc-spring-boot-starter-0.12.0.pom",
+    "license_names": [
+      "Apache 2.0"
+    ]
+  },
+  {
+    "scope": "Java catalog",
+    "name": "org.springframework.statemachine:spring-statemachine-core",
+    "version": "4.0.1",
+    "license": "Apache-2.0",
+    "source": "https://central.sonatype.com/artifact/org.springframework.statemachine/spring-statemachine-core/4.0.1",
+    "evidence": "https://repo.maven.apache.org/maven2/org/springframework/statemachine/spring-statemachine-core/4.0.1/spring-statemachine-core-4.0.1.pom",
+    "license_names": [
+      "Apache License, Version 2.0"
+    ]
+  },
+  {
+    "scope": "Java catalog",
+    "name": "org.springframework:spring-aop",
+    "version": "6.1.14",
+    "license": "Apache-2.0",
+    "source": "https://central.sonatype.com/artifact/org.springframework/spring-aop/6.1.14",
+    "evidence": "https://repo.maven.apache.org/maven2/org/springframework/spring-aop/6.1.14/spring-aop-6.1.14.pom",
+    "license_names": [
+      "Apache License, Version 2.0"
+    ]
+  },
+  {
+    "scope": "Java catalog",
+    "name": "org.springframework:spring-aspects",
+    "version": "6.1.14",
+    "license": "Apache-2.0",
+    "source": "https://central.sonatype.com/artifact/org.springframework/spring-aspects/6.1.14",
+    "evidence": "https://repo.maven.apache.org/maven2/org/springframework/spring-aspects/6.1.14/spring-aspects-6.1.14.pom",
+    "license_names": [
+      "Apache License, Version 2.0"
+    ]
+  },
+  {
+    "scope": "Java catalog",
+    "name": "org.springframework:spring-beans",
+    "version": "6.1.14",
+    "license": "Apache-2.0",
+    "source": "https://central.sonatype.com/artifact/org.springframework/spring-beans/6.1.14",
+    "evidence": "https://repo.maven.apache.org/maven2/org/springframework/spring-beans/6.1.14/spring-beans-6.1.14.pom",
+    "license_names": [
+      "Apache License, Version 2.0"
+    ]
+  },
+  {
+    "scope": "Java catalog",
+    "name": "org.springframework:spring-context",
+    "version": "6.1.14",
+    "license": "Apache-2.0",
+    "source": "https://central.sonatype.com/artifact/org.springframework/spring-context/6.1.14",
+    "evidence": "https://repo.maven.apache.org/maven2/org/springframework/spring-context/6.1.14/spring-context-6.1.14.pom",
+    "license_names": [
+      "Apache License, Version 2.0"
+    ]
+  },
+  {
+    "scope": "Java catalog",
+    "name": "org.springframework:spring-context-support",
+    "version": "6.1.14",
+    "license": "Apache-2.0",
+    "source": "https://central.sonatype.com/artifact/org.springframework/spring-context-support/6.1.14",
+    "evidence": "https://repo.maven.apache.org/maven2/org/springframework/spring-context-support/6.1.14/spring-context-support-6.1.14.pom",
+    "license_names": [
+      "Apache License, Version 2.0"
+    ]
+  },
+  {
+    "scope": "Java catalog",
+    "name": "org.springframework:spring-core",
+    "version": "6.1.14",
+    "license": "Apache-2.0",
+    "source": "https://central.sonatype.com/artifact/org.springframework/spring-core/6.1.14",
+    "evidence": "https://repo.maven.apache.org/maven2/org/springframework/spring-core/6.1.14/spring-core-6.1.14.pom",
+    "license_names": [
+      "Apache License, Version 2.0"
+    ]
+  },
+  {
+    "scope": "Java catalog",
+    "name": "org.springframework:spring-expression",
+    "version": "6.1.14",
+    "license": "Apache-2.0",
+    "source": "https://central.sonatype.com/artifact/org.springframework/spring-expression/6.1.14",
+    "evidence": "https://repo.maven.apache.org/maven2/org/springframework/spring-expression/6.1.14/spring-expression-6.1.14.pom",
+    "license_names": [
+      "Apache License, Version 2.0"
+    ]
+  },
+  {
+    "scope": "Java catalog",
+    "name": "org.springframework:spring-jdbc",
+    "version": "6.1.14",
+    "license": "Apache-2.0",
+    "source": "https://central.sonatype.com/artifact/org.springframework/spring-jdbc/6.1.14",
+    "evidence": "https://repo.maven.apache.org/maven2/org/springframework/spring-jdbc/6.1.14/spring-jdbc-6.1.14.pom",
+    "license_names": [
+      "Apache License, Version 2.0"
+    ]
+  },
+  {
+    "scope": "Java catalog",
+    "name": "org.springframework:spring-test",
+    "version": "6.1.14",
+    "license": "Apache-2.0",
+    "source": "https://central.sonatype.com/artifact/org.springframework/spring-test/6.1.14",
+    "evidence": "https://repo.maven.apache.org/maven2/org/springframework/spring-test/6.1.14/spring-test-6.1.14.pom",
+    "license_names": [
+      "Apache License, Version 2.0"
+    ]
+  },
+  {
+    "scope": "Java catalog",
+    "name": "org.springframework:spring-tx",
+    "version": "6.1.14",
+    "license": "Apache-2.0",
+    "source": "https://central.sonatype.com/artifact/org.springframework/spring-tx/6.1.14",
+    "evidence": "https://repo.maven.apache.org/maven2/org/springframework/spring-tx/6.1.14/spring-tx-6.1.14.pom",
+    "license_names": [
+      "Apache License, Version 2.0"
+    ]
+  },
+  {
+    "scope": "Java catalog",
+    "name": "org.springframework:spring-web",
+    "version": "6.1.14",
+    "license": "Apache-2.0",
+    "source": "https://central.sonatype.com/artifact/org.springframework/spring-web/6.1.14",
+    "evidence": "https://repo.maven.apache.org/maven2/org/springframework/spring-web/6.1.14/spring-web-6.1.14.pom",
+    "license_names": [
+      "Apache License, Version 2.0"
+    ]
+  },
+  {
+    "scope": "Java catalog",
+    "name": "org.springframework:spring-webmvc",
+    "version": "6.1.14",
+    "license": "Apache-2.0",
+    "source": "https://central.sonatype.com/artifact/org.springframework/spring-webmvc/6.1.14",
+    "evidence": "https://repo.maven.apache.org/maven2/org/springframework/spring-webmvc/6.1.14/spring-webmvc-6.1.14.pom",
+    "license_names": [
+      "Apache License, Version 2.0"
+    ]
+  },
+  {
+    "scope": "Bazel direct",
+    "name": "rules_spring",
+    "version": "2.6.3",
+    "license": "Apache-2.0",
+    "source": "https://github.com/salesforce/rules_spring",
+    "evidence": "https://raw.githubusercontent.com/salesforce/rules_spring/2.6.3/LICENSE.txt"
+  },
+  {
+    "scope": "Bazel direct",
+    "name": "rules_jvm_external",
+    "version": "6.10",
+    "license": "Apache-2.0",
+    "source": "https://github.com/bazel-contrib/rules_jvm_external",
+    "evidence": "https://raw.githubusercontent.com/bazel-contrib/rules_jvm_external/6.10/LICENSE"
+  },
+  {
+    "scope": "Bazel direct",
+    "name": "rules_java",
+    "version": "8.16.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/bazelbuild/rules_java",
+    "evidence": "https://raw.githubusercontent.com/bazelbuild/rules_java/8.16.1/LICENSE"
+  },
+  {
+    "scope": "Bazel direct",
+    "name": "rules_proto_grpc_java",
+    "version": "5.8.0",
+    "license": "Apache-2.0",
+    "source": "https://github.com/rules-proto-grpc/rules_proto_grpc",
+    "evidence": "https://raw.githubusercontent.com/rules-proto-grpc/rules_proto_grpc/5.8.0/LICENSE"
+  },
+  {
+    "scope": "Bazel direct",
+    "name": "protobuf",
+    "version": "32.1",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/protocolbuffers/protobuf",
+    "evidence": "https://raw.githubusercontent.com/protocolbuffers/protobuf/v32.1/LICENSE"
+  },
+  {
+    "scope": "Bazel direct",
+    "name": "rules_oci",
+    "version": "2.2.6",
+    "license": "Apache-2.0",
+    "source": "https://github.com/bazel-contrib/rules_oci",
+    "evidence": "https://raw.githubusercontent.com/bazel-contrib/rules_oci/v2.2.6/LICENSE"
+  },
+  {
+    "scope": "Bazel direct",
+    "name": "rules_pkg",
+    "version": "1.1.0",
+    "license": "Apache-2.0",
+    "source": "https://github.com/bazelbuild/rules_pkg",
+    "evidence": "https://raw.githubusercontent.com/bazelbuild/rules_pkg/1.1.0/LICENSE"
+  }
+]

@@ -1,0 +1,159 @@
+{
+  "date": "2026-11-09",
+  "scope": "All local refs; unique reachable blobs. No reflogs, unreachable objects, remote-only refs, or ignored files. Values omitted.",
+  "patterns": {
+    "private-key-header": "-----BEGIN (?:RSA |EC |OPENSSH |DSA )?PRIVATE KEY-----",
+    "aws-key": "(?:AKIA|ASIA)[A-Z0-9]{16}",
+    "github-token": "(?:gh[pousr]_[A-Za-z0-9]{30,}|github_pat_[A-Za-z0-9_]{40,})",
+    "openai-token": "sk-(?:proj-)?[A-Za-z0-9_-]{32,}",
+    "credential-assignment": "(?i)(?:password|api[_-]?key|secret|access[_-]?token)\\s*[:=]\\s*[\"'][^\"'\\r\\n]{8,}[\"']"
+  },
+  "repositories": {
+    "resources": {
+      "revision": "dd44701c03c687c567c0c550322f7946a1dd5551",
+      "commits": 37,
+      "unique_blobs": 90,
+      "matches": [],
+      "credential_path_candidates": []
+    },
+    "monorepo": {
+      "revision": "c845c4e440d5767e20f0f9cb5da4c1e112c9a8ef",
+      "commits": 65,
+      "unique_blobs": 669,
+      "matches": [
+        {
+          "path": "services/keycloak/k8s/overlays/dev/secret.yaml",
+          "object": "38a1d31a12623dc416f5355d6dadfbb7fc42e008",
+          "rule": "credential-assignment",
+          "classification": [
+            "development default or candidate; live use unknown"
+          ],
+          "present_at_HEAD": false
+        },
+        {
+          "path": "services/service-a/k8s/base/secret.yaml",
+          "object": "16c04ecb788e0585a736cce6313fef890a477a15",
+          "rule": "credential-assignment",
+          "classification": [
+            "development default or candidate; live use unknown"
+          ],
+          "present_at_HEAD": false
+        },
+        {
+          "path": "services/service-b/k8s/base/secret.yaml",
+          "object": "fcef3e640d6cd1a983eaf5e6b92c4f49a496f65f",
+          "rule": "credential-assignment",
+          "classification": [
+            "development default or candidate; live use unknown"
+          ],
+          "present_at_HEAD": false
+        },
+        {
+          "path": "services/keycloak/k8s/base/secret.yaml",
+          "object": "163852a0cf19ef5c0c8f5968ae8256ffb03161e4",
+          "rule": "credential-assignment",
+          "classification": [
+            "development default or candidate; live use unknown"
+          ],
+          "present_at_HEAD": false
+        },
+        {
+          "path": "services/service-a/k8s/base/secret.yaml",
+          "object": "c8a73c1d15b6046543e0d9b0a6e73987105a9c6a",
+          "rule": "credential-assignment",
+          "classification": [
+            "development default or candidate; live use unknown"
+          ],
+          "present_at_HEAD": false
+        },
+        {
+          "path": "build_defs/k8s/postgres/postgres.bzl",
+          "object": "37463266237f3b73fc7b49b288965b562e87c3c9",
+          "rule": "credential-assignment",
+          "classification": [
+            "development default or candidate; live use unknown"
+          ],
+          "present_at_HEAD": false
+        },
+        {
+          "path": "services/gateway/traefik/EXAMPLES.md",
+          "object": "553823d3d227ca49d8a6406c5288b447e0439d05",
+          "rule": "github-token",
+          "classification": [
+            "explicit example/placeholder"
+          ],
+          "present_at_HEAD": false
+        },
+        {
+          "path": "services/gateway/traefik/EXAMPLES.md",
+          "object": "553823d3d227ca49d8a6406c5288b447e0439d05",
+          "rule": "credential-assignment",
+          "classification": [
+            "development default or candidate; live use unknown"
+          ],
+          "present_at_HEAD": false
+        },
+        {
+          "path": "services/gateway/values/values.yaml",
+          "object": "c6701b6f6381fba2021e55ee2ed9e4ce0c5e4e9a",
+          "rule": "credential-assignment",
+          "classification": [
+            "development default or candidate; live use unknown"
+          ],
+          "present_at_HEAD": false
+        }
+      ],
+      "credential_path_candidates": [
+        {
+          "path": "services/keycloak/k8s/overlays/dev/secret.yaml",
+          "object": "38a1d31a12623dc416f5355d6dadfbb7fc42e008"
+        },
+        {
+          "path": "services/service-a/k8s/base/secret.yaml",
+          "object": "16c04ecb788e0585a736cce6313fef890a477a15"
+        },
+        {
+          "path": "services/service-b/k8s/base/secret.yaml",
+          "object": "fcef3e640d6cd1a983eaf5e6b92c4f49a496f65f"
+        },
+        {
+          "path": "bazel_config/credentials/docker/.gitignore",
+          "object": "d344ba6b06cb4611d3a27589d8f48b22c832b048"
+        },
+        {
+          "path": "bazel_config/credentials/docker/.gitignore",
+          "object": "10eef79d9008f2ceefcce624bd7d42c29e850121"
+        },
+        {
+          "path": "services/keycloak/k8s/base/secret.yaml",
+          "object": "163852a0cf19ef5c0c8f5968ae8256ffb03161e4"
+        },
+        {
+          "path": "services/service-a/k8s/base/secret.yaml",
+          "object": "c8a73c1d15b6046543e0d9b0a6e73987105a9c6a"
+        }
+      ]
+    },
+    "architecture-development": {
+      "revision": "585d04a483744b52dea88d07dd901aac2063e303",
+      "commits": 2,
+      "unique_blobs": 2,
+      "matches": [],
+      "credential_path_candidates": []
+    },
+    "landing-page": {
+      "revision": "0d4a20553501429c8986e397f3d2c5d1edcf7c40",
+      "commits": 6,
+      "unique_blobs": 29,
+      "matches": [],
+      "credential_path_candidates": []
+    },
+    "pitch-page-jacob": {
+      "revision": "4961f1420cfbe6edfedcfd7c4557f05cf46a9e92",
+      "commits": 15,
+      "unique_blobs": 62,
+      "matches": [],
+      "credential_path_candidates": []
+    }
+  }
+}
