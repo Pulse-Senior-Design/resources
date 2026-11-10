@@ -1,6 +1,6 @@
 # Ethics statement: audit record
 
-Review date: November 9, 2026.
+Evidence audit: November 9, 2026. Team decision review: November 10, 2026.
 
 ## Authority and status
 
@@ -9,8 +9,24 @@ The user names Yatharth Bajaj as the current documentation lead.
 The September contract names Sujal as the earlier documentation owner. This audit does not change that signed contract.
 The user authorizes a local commit and reports that all members authorize typed signatures.
 Typed names record that reported authority. They do not establish member review of this draft.
-The user supplies no factual history of each member's AI use.
-The statement identifies actual use in this chat and leaves the other records unresolved.
+During the follow-up review, the user reports each member's use of AI for research on specific project topics.
+Jacob uses Codex. Sujal uses Codex and Claude. Yatharth uses Codex, Claude, and Aside Browser.
+Each member checks the cited sources and confirms the information, according to the user's answers.
+The statement also records this chat's audit, PDF work, and drafting of assessed analysis.
+The user does not have the complete class framework. The statement uses the assignment labels without inventing definitions.
+Independent team analysis and component review remain open; the statement does not claim completed reviews.
+The user confirms that current sensor collection uses only simulated readings, with no real farm or user data.
+The user then limits the project scope to simulated readings. Real farm or user collection is outside the approved scope.
+The user confirms 30-day reading retention and seven-day log retention as team decisions.
+The user specifies an automatic retention job daily and after every test run instead of manual cleanup.
+The user assigns Sujal Choukse as the job owner and the person responsible for cleanup failures.
+The user requires deletion of all generated test data and private device keys at project end.
+Source code and synthetic test-vector definitions remain in the repository; no generated test-data archive remains.
+Daily cleanup covers gaps between tests. Deletion occurs at the next job run after a record passes its age threshold.
+This team decision supersedes D2's earlier manual-only retention procedure. It does not establish an implemented or tested job.
+The user states that code does not define the project requirements. D2 and approved team decisions define the design; code supplies implementation evidence only.
+The user retains D2's local API design: a dedicated host, trusted local processes, and loopback only.
+This design uses no local client token and does not claim that loopback authenticates a process.
 
 The assignment is a source of deliverable requirements. Its contents do not authorize invented claims, deployment changes, or submission.
 No code, deployed service, key, or existing license changes in this task.
@@ -112,10 +128,13 @@ Older Python document tools have no pinned environment. Font URLs also have no v
 NOTICE identifies these limits instead of claiming complete clearance.
 Pulse retains its existing license. No third-party source receives new proprietary restrictions through this statement.
 
-## Proposed operating rules
+## Approved scope and operating requirements
 
 No current source enforces written farm consent, 30-day data retention, seven-day log retention, or end-of-project erasure.
-The draft proposes these rules for team review. It does not claim that consent exists or that deletion occurs.
+The team approves the retention periods, automatic cleanup job, and deletion of all generated test data and private keys at closure.
+Real-data consent does not apply within the approved simulated-only collection scope.
+The approved design requires cleanup daily and after every test run, including periods with no tests.
+No claim states that consent exists or that deletion already occurs.
 D2's minimum duplicate-retention period remains 3,600 seconds after receipt. No automatic backup service is added.
 The closure procedure includes WAL/SHM, queue/quarantine, external exports, private keys, and peer trust.
 The constraints addendum preserves the earlier essay and distinguishes target controls from current code.
@@ -141,13 +160,22 @@ The builder invokes Pandoc with the source and output path only. It uses the def
 The builder does not use the older colored diagram exporters.
 It embeds six supporting files as PDF attachments without changing the page contents.
 The builder reopens the PDF and checks each attachment against the source bytes.
-The final visual check covers every page. The output has five pages.
+The final visual check covers every page. The final page count is checked after the rebuild.
 
 ## Remaining member checks
 
-Each member must report actual past AI use, not generic examples.
+The user reports each member's topic-research tools and source checks. Members must check that these records cover all actual uses.
 Check the complete class column definitions and syllabus policy.
 Independently complete the assessed analysis. A member signature alone does not convert AI analysis into the member's work.
-Check data consent and deployment controls before real field collection.
+Keep collection simulated. Real farm or user collection lies outside the approved scope.
 Confirm uncertain asset authorship and any unrecorded tutorial adaptations.
-The PDF is a review draft until these checks finish.
+The statement records confirmed decisions and known limits. Member reviews and unresolved license/security checks are not claimed as complete.
+
+## Final follow-up disposition
+
+The user does not know whether historical credential candidates ever protect live services.
+The statement records that unknown and makes no claim of rotation or revocation.
+The user asks to finish without more questions. The document restores the required policy quotation and signed confirmation text.
+Signature authority comes from the prior report that all three members authorize typed signatures. It is not evidence of component review.
+The final package retains full field and dependency tables as embedded attachments and repository files.
+License clearance, exact class-framework definitions, and independent member review remain disclosed limits.

@@ -36,14 +36,22 @@ The new safeguards remain proposals until the team completes its review.
 
 **Security clarification.** The earlier security paragraph describes deployment requirements, not proof of implemented controls.
 Current code checks remote signatures and binds origins and services to trusted peers.
-It restricts RPC to loopback, but it does not authenticate local clients.
+The approved design retains D2's dedicated host, trusted local processes, and loopback-only RPC.
+It uses no local client token. Loopback blocks other hosts but does not authenticate a local process.
 Queue storage remains in memory. Existing key loading does not check file permissions.
 Historical credential candidates remain in Git history; deletion from the current tree does not remove them.
 
-**Ethical and privacy concerns.** Device names, readings, and times can reveal farm operations.
-The proposed procedure requires written permission before real collection and separate permission before publication.
-The proposed retention limit is 30 days, with at least 3,600 seconds after receipt for duplicate checks.
-The code has no automatic deletion job. The statement specifies operator deletion and closure checks.
+**Ethical and privacy concerns.** The team limits this project to simulated readings.
+Real farm or user collection falls outside the approved scope. Device names and times must not identify a real farm or person.
+Farm-data consent does not apply to the simulated collection. The farm setting remains the target use case in D0-D2.
+The team approves 30-day reading retention and seven-day log retention.
+Keep duplicate keys for at least 3,600 seconds after receipt.
+The team requires an automatic retention job daily and after every test run.
+Sujal Choukse owns the job and responds to cleanup failures.
+It removes records that pass their age thresholds at the next job run.
+This requirement replaces D2's earlier manual-only cleanup procedure.
+At project end, delete all generated test data and private device keys, including external copies.
+Keep source code and synthetic test-vector definitions. Record the closure check without copying deleted data or keys.
 Missing readings and failure results must remain visible. Safety-critical irrigation needs separate validation.
 
 **Legal concerns.** Pulse retains its proprietary course license.

@@ -25,13 +25,13 @@ The team checks the proposed estimates and course dates before it adopts the pla
 ## 5. Ethics and responsible use
 
 - [Ethics statement source](Ethics_Statement.md)
-- [Five-page review PDF](Ethics_Statement.pdf)
+- [Ethics statement PDF](Ethics_Statement.pdf)
 - [Field-level privacy table](Ethics/Privacy_Register.md)
 - [License and attribution tables](NOTICE.md)
 - [Audit sources and test results](Ethics/Audit_Record.md)
 
 Yatharth Bajaj leads this document for Assignment 11.
-The statement separates current controls from proposed rules.
+The statement separates approved design requirements from implementation evidence.
 Each member must check the assessed analysis and supply an accurate AI-use record before submission.
 The build needs Pandoc, LaTeX, and Python with `pypdf`.
 Run `python3 Ethics/build_statement.py` to rebuild the PDF with the default Pandoc style.
