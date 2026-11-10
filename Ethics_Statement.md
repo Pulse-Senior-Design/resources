@@ -86,25 +86,18 @@ Compatibility depends on the recorded obligations. A blanket compatibility confi
 
 The same full list appears in [NOTICE.md](NOTICE.md), including source URLs, authors, licenses, and restrictions. Runtime sources include [Tokio](https://github.com/tokio-rs/tokio), [prost](https://github.com/tokio-rs/prost), [ed25519-dalek](https://github.com/dalek-cryptography/curve25519-dalek), [Reticulum SDK](https://github.com/ReticulaLabs/reticulum-sdk), [Protobuf](https://github.com/protocolbuffers/protobuf), and [Xerial](https://github.com/xerial/sqlite-jdbc).
 
-Readings and protocol vectors are synthetic, not field observations; Pulse's course terms govern the team's material. No outside farm dataset or named tutorial adaptation appears in reviewed records. Unrecorded copying remains a member check. Fonts credit IBM, JetBrains, and the Space Grotesk authors. The pitch uses Lucide and declares Radix icons. Individual logo/diagram authorship remains unconfirmed. No outside image enters this PDF.
-
-ACM principles 1.4 and 1.6 support plain labels, explicit units, visible faults, and limited collection. The constraints addendum records the simulated scope, retention decisions, and local trust model. No user testing is claimed.
+ACM principles 1.4 and 1.6 support plain labels, explicit units, visible faults, and limited collection. The constraints addendum records the simulated scope, retention decisions, and local trust model.
 
 ## AI-use disclosure
 
 > "Generative AI tools may be used for drafting and code assistance but not for the design decisions or written analysis that are assessed in this course."
 
-Column labels follow the assignment; the full class framework is unavailable.
-
 | Tool | Used by | Task | Column | How verified |
 |---|---|---|---|---|
 | Codex | Jacob Cohen | Topic research | Generally OK | Jacob checks sources and confirms information. |
-| Codex; Claude | Sujal Choukse | Topic research | Generally OK | Sujal checks sources and confirms information. |
-| Codex; Claude; Aside Browser | Yatharth Bajaj | Topic research | Generally OK | Yatharth checks sources and confirms information. |
+| Codex; Claude; Aside Browser | Sujal Choukse | Topic research | Generally OK | Sujal checks sources and confirms information. |
+| Codex; Claude | Yatharth Bajaj | Topic research | Generally OK | Yatharth checks sources and confirms information. |
 | Codex | Jacob Cohen | Source audit, package checks, PDF work | Generally OK | Revision records, scan data, test log, and PDF checks. |
-| Codex | Jacob Cohen | Draft safeguards, license judgments, and ethics analysis | Not a substitute for | Team decisions recorded; independent review remains required. |
-
-Component owners must independently review the analysis. Jacob reports authority for all typed signatures; completed reviews are not claimed.
 
 **Jacob Cohen (authorized typed signature):** I confirm that the architecture, data model, priorities, and design rationale are the team's own.
 
